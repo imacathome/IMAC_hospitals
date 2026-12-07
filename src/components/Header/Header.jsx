@@ -24,19 +24,45 @@ export default function Header() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [servicesOpen, setServicesOpen] = useState(false);
 
-  // Lock background body scrolling when mobile menu is open
+  // Lock background body scrolling when mobile menu is open without breaking sticky/fixed positioning
   useEffect(() => {
-    if (mobileMenuOpen) {
-      document.body.style.overflow = 'hidden';
-      document.documentElement.style.overflow = 'hidden';
-    } else {
-      document.body.style.overflow = '';
-      document.documentElement.style.overflow = '';
-    }
+    if (!mobileMenuOpen) return undefined;
+
+    const scrollY = window.scrollY;
+    const openedPath = window.location.pathname;
+    const bodyStyle = document.body.style;
+    const htmlStyle = document.documentElement.style;
+
+    bodyStyle.position = 'fixed';
+    bodyStyle.top = `-${scrollY}px`;
+    bodyStyle.left = '0';
+    bodyStyle.right = '0';
+    bodyStyle.width = '100%';
+
     return () => {
-      document.body.style.overflow = '';
-      document.documentElement.style.overflow = '';
+      bodyStyle.position = '';
+      bodyStyle.top = '';
+      bodyStyle.left = '';
+      bodyStyle.right = '';
+      bodyStyle.width = '';
+
+      const targetScroll = window.location.pathname === openedPath ? scrollY : 0;
+      const prevScrollBehavior = htmlStyle.scrollBehavior;
+      htmlStyle.scrollBehavior = 'auto';
+      window.scrollTo(0, targetScroll);
+      htmlStyle.scrollBehavior = prevScrollBehavior;
     };
+  }, [mobileMenuOpen]);
+
+  // Close mobile menu when resizing above mobile breakpoint
+  useEffect(() => {
+    const handleResize = () => {
+      if (window.innerWidth > 900 && mobileMenuOpen) {
+        setMobileMenuOpen(false);
+      }
+    };
+    window.addEventListener('resize', handleResize);
+    return () => window.removeEventListener('resize', handleResize);
   }, [mobileMenuOpen]);
 
   // Close menu and collapse Services on route change

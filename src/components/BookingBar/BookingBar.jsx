@@ -6,18 +6,22 @@ import { IconArrowRight } from '@/components/Icons';
 import { SERVICES, AREAS } from '@/data/siteData';
 import { useToast } from '@/components/Toast';
 import { submitPublicLead } from '@/lib/api';
+import PhoneInput from '@/components/PhoneInput';
+import { DEFAULT_COUNTRY_ISO, buildFullPhone } from '@/data/countryCodes';
 
 export default function BookingBar() {
   const { showToast } = useToast();
   const [service, setService] = useState(SERVICES[0]);
   const [area, setArea] = useState(AREAS[0]);
+  const [countryIso, setCountryIso] = useState(DEFAULT_COUNTRY_ISO);
   const [phone, setPhone] = useState('');
   const [submitting, setSubmitting] = useState(false);
 
   const handleSubmit = async (e) => {
     e.preventDefault();
-    if (!phone.trim()) {
-      alert('Please provide your mobile number so our coordinator can contact you.');
+    const { valid, phone: fullPhone, error } = buildFullPhone(countryIso, phone);
+    if (!valid) {
+      alert(error || 'Please provide your mobile number so our coordinator can contact you.');
       return;
     }
 
@@ -25,7 +29,7 @@ export default function BookingBar() {
     try {
       const res = await submitPublicLead({
         name: 'Quick Callback Enquiry',
-        phone: phone.trim(),
+        phone: fullPhone,
         service,
         area,
         source: 'Website form',
@@ -76,12 +80,12 @@ export default function BookingBar() {
 
         <div className="fld">
           <label>Mobile number</label>
-          <input
-            type="tel"
-            required
+          <PhoneInput
+            countryIso={countryIso}
+            onCountryChange={setCountryIso}
             value={phone}
-            onChange={(e) => setPhone(e.target.value)}
-            placeholder="+91"
+            onChange={setPhone}
+            required
             disabled={submitting}
           />
         </div>

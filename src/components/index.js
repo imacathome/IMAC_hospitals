@@ -33,6 +33,8 @@ export { default as JsonLd } from './JsonLd';
 export * from './JsonLd';
 export { default as MobileActionBar } from './MobileActionBar';
 export * from './MobileActionBar';
+export { default as PhoneInput } from './PhoneInput';
+export * from './PhoneInput';
 export { default as PhotoMosaic } from './PhotoMosaic';
 export * from './PhotoMosaic';
 export { default as PlansSection } from './PlansSection';

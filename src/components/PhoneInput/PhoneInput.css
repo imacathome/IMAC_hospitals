@@ -1,0 +1,61 @@
+.phone-input-wrap {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  min-width: 0;
+}
+
+.phone-cc {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+  padding-right: 8px;
+  border-right: 1px solid var(--line);
+  cursor: pointer;
+}
+
+.phone-cc.disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.phone-cc-display {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font: 600 14px var(--font-inter), sans-serif;
+  color: var(--forest);
+  white-space: nowrap;
+  padding: 3px 0;
+  pointer-events: none;
+}
+
+.phone-cc-flag {
+  font-size: 15px;
+  line-height: 1;
+}
+
+.phone-cc-chevron {
+  width: 13px;
+  height: 13px;
+  color: var(--teal);
+  flex-shrink: 0;
+}
+
+.fld .phone-cc-select {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  cursor: pointer;
+  padding: 0;
+  margin: 0;
+}
+
+.fld .phone-number-input {
+  flex: 1;
+  min-width: 0;
+}

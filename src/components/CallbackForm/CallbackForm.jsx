@@ -6,6 +6,8 @@ import { IconArrowRight } from '@/components/Icons';
 import { SERVICES, AREAS } from '@/data/siteData';
 import { useToast } from '@/components/Toast';
 import { submitPublicLead } from '@/lib/api';
+import PhoneInput from '@/components/PhoneInput';
+import { DEFAULT_COUNTRY_ISO, buildFullPhone } from '@/data/countryCodes';
 
 export default function CallbackForm({
   title = 'Request a callback',
@@ -14,6 +16,7 @@ export default function CallbackForm({
 }) {
   const { showToast } = useToast();
   const [fullName, setFullName] = useState('');
+  const [countryIso, setCountryIso] = useState(DEFAULT_COUNTRY_ISO);
   const [mobile, setMobile] = useState('');
   const [service, setService] = useState(defaultService);
   const [area, setArea] = useState(defaultArea);
@@ -22,8 +25,9 @@ export default function CallbackForm({
 
   const handleSubmit = async (e) => {
     e.preventDefault();
-    if (!mobile.trim()) {
-      alert('Please enter your mobile number so our care team can call you.');
+    const { valid, phone: fullPhone, error } = buildFullPhone(countryIso, mobile);
+    if (!valid) {
+      alert(error || 'Please enter your mobile number so our care team can call you.');
       return;
     }
 
@@ -31,7 +35,7 @@ export default function CallbackForm({
     try {
       const res = await submitPublicLead({
         name: fullName.trim() || 'Website Enquiry',
-        phone: mobile.trim(),
+        phone: fullPhone,
         service,
         area,
         source: 'Website form',
@@ -72,12 +76,12 @@ export default function CallbackForm({
 
         <div className="fld">
           <label>Mobile number *</label>
-          <input
-            type="tel"
-            required
+          <PhoneInput
+            countryIso={countryIso}
+            onCountryChange={setCountryIso}
             value={mobile}
-            onChange={(e) => setMobile(e.target.value)}
-            placeholder="+91 98765 43210"
+            onChange={setMobile}
+            required
             disabled={submitting}
           />
         </div>

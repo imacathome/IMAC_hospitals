@@ -205,6 +205,18 @@ nav.m .dd-trigger.on {
     height: 70px;
   }
 
+  header.nav.open {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    width: 100%;
+    z-index: 150;
+    background: var(--ivory);
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+  }
+
   /* Full Screen Mobile Overlay */
   header.nav.open nav.m {
     display: flex;
@@ -213,7 +225,8 @@ nav.m .dd-trigger.on {
     left: 0;
     right: 0;
     bottom: 0;
-    width: 100vw;
+    width: 100%;
+    height: calc(100vh - 70px);
     height: calc(100dvh - 70px);
     background: var(--ivory);
     flex-direction: column;
