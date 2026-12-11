@@ -20,7 +20,7 @@ export default function JsonLd({
       url: CONTACT_INFO.websiteUrl,
       telephone: CONTACT_INFO.phone,
       priceRange: '₹₹',
-      description: 'Professional, compassionate nurses and patient attendants at home across Mumbai, Thane, Navi Mumbai, Andheri, and Panvel.',
+      description: 'Professional, compassionate nurses and caretakers at home across Western Mumbai, Central Mumbai, and Navi Mumbai.',
       address: {
         '@type': 'PostalAddress',
         addressLocality: 'Mumbai',
@@ -28,11 +28,9 @@ export default function JsonLd({
         addressCountry: 'IN'
       },
       areaServed: [
-        { '@type': 'City', name: 'Mumbai' },
-        { '@type': 'City', name: 'Thane' },
-        { '@type': 'City', name: 'Navi Mumbai' },
-        { '@type': 'City', name: 'Andheri' },
-        { '@type': 'City', name: 'Panvel' }
+        { '@type': 'City', name: 'Western Mumbai' },
+        { '@type': 'City', name: 'Central Mumbai' },
+        { '@type': 'City', name: 'Navi Mumbai' }
       ],
       medicalSpecialty: [
         'Nursing',

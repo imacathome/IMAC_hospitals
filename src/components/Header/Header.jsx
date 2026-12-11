@@ -109,7 +109,7 @@ export default function Header() {
         <div className="w">
           <span>
             <IconPin />
-            Thane · Andheri · Mumbai · Navi Mumbai · Panvel
+            Western Mumbai · Central Mumbai · Navi Mumbai
           </span>
           <span>
             <IconClock />

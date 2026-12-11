@@ -15,6 +15,7 @@ export default function BookingBar() {
   const [area, setArea] = useState(AREAS[0]);
   const [countryIso, setCountryIso] = useState(DEFAULT_COUNTRY_ISO);
   const [phone, setPhone] = useState('');
+  const [message, setMessage] = useState('');
   const [submitting, setSubmitting] = useState(false);
 
   const handleSubmit = async (e) => {
@@ -33,7 +34,7 @@ export default function BookingBar() {
         service,
         area,
         source: 'Website form',
-        message: `Quick callback bar request for ${service} in ${area}`,
+        message: message.trim() || `Quick callback bar request for ${service} in ${area}`,
       });
       const ref = res?.response?.ref;
       showToast(
@@ -42,8 +43,9 @@ export default function BookingBar() {
           : `Request received! We will call you regarding ${service} in ${area}.`
       );
       setPhone('');
+      setMessage('');
     } catch (err) {
-      showToast(err.message || 'Could not submit request. Please call +91 74997 86044.');
+      showToast(err.message || 'Could not submit request. Please call +91 7499 786 044.');
     } finally {
       setSubmitting(false);
     }
@@ -86,6 +88,17 @@ export default function BookingBar() {
             value={phone}
             onChange={setPhone}
             required
+            disabled={submitting}
+          />
+        </div>
+
+        <div className="fld">
+          <label>Message (optional)</label>
+          <input
+            type="text"
+            value={message}
+            onChange={(e) => setMessage(e.target.value)}
+            placeholder="Patient needs or timing..."
             disabled={submitting}
           />
         </div>

@@ -132,7 +132,7 @@ export default async function BlogIndexPage({ searchParams }) {
       {/* Free Assessment CTA Banner */}
       <CtaSection
         title="Need personalized medical guidance for your loved one?"
-        subtitle="Speak directly with an IMAC care coordinator for a free assessment across Mumbai, Thane, Navi Mumbai and Panvel."
+        subtitle="Speak directly with an IMAC care coordinator for a free assessment across Western Mumbai, Central Mumbai and Navi Mumbai."
       />
     </>
   );

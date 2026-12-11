@@ -20,7 +20,7 @@ import {
   IconBed,
   IconPulse
 } from '@/components/Icons';
-import { AREAS, AREA_DETAILS, FAQS, getImageUrl } from '@/data/siteData';
+import { AREAS, AREA_DETAILS, CONTACT_INFO, FAQS, getImageUrl } from '@/data/siteData';
 
 export async function generateStaticParams() {
   return AREAS.map((area) => ({
@@ -106,7 +106,7 @@ export default async function AreaSlugPage({ params }) {
                 Call now
               </Link>
               <a
-                href="https://wa.me/919876543210"
+                href={`https://wa.me/${CONTACT_INFO.whatsapp}`}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="btn o"

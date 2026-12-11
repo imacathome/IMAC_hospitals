@@ -15,7 +15,7 @@ const data = SERVICE_DETAILS[1]; // Attendant
 
 export const metadata = {
   title: 'Patient Attendant at Home in Mumbai — Caretakers for Elderly & Bedridden | IMAC',
-  description: 'Verified male and female patient attendants at home in Mumbai, Thane, Navi Mumbai & Panvel. 12-hour shifts & 24-hour live-in caretakers with free replacement.',
+  description: 'Verified male and female caretakers at home in Western Mumbai, Central Mumbai & Navi Mumbai. 12-hour shifts & 24-hour live-in caretakers with free replacement.',
   keywords: [
     'patient attendant at home mumbai',
     'elderly caretaker thane',
@@ -89,8 +89,8 @@ export default function AttendantPage() {
           </div>
           <div>
             <CallbackForm
-              title="Book attendant at home"
-              defaultService="Attendant at home"
+              title="Book caretaker at home"
+              defaultService="Caretaker at home"
             />
           </div>
         </div>

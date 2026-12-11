@@ -88,3 +88,12 @@ export async function fetchPublicAreas() {
   const res = await publicFetch("/api/public/areas", { timeoutMs: 8000 });
   return res?.response || [];
 }
+
+export async function fetchPublicTestimonials() {
+  try {
+    const res = await publicFetch("/api/public/testimonials", { timeoutMs: 8000 });
+    return Array.isArray(res?.response) ? res.response : [];
+  } catch {
+    return [];
+  }
+}

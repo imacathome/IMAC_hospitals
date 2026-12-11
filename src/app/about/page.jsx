@@ -8,7 +8,7 @@ import { IconHeart, IconStar, IconShield, IconStethoscope, IconUsers } from '@/c
 
 export const metadata = {
   title: 'About Us — Compassionate Home Healthcare | IMAC At Home',
-  description: 'Learn about IMAC At Home. Our mission is to make quality, dignified home healthcare accessible across Mumbai, Thane, Navi Mumbai and Panvel.',
+  description: 'Learn about IMAC At Home. Our mission is to make quality, dignified home healthcare accessible across Western Mumbai, Central Mumbai and Navi Mumbai.',
   alternates: {
     canonical: 'https://imacathome.com/about',
   },

@@ -11,8 +11,8 @@ import { DEFAULT_COUNTRY_ISO, buildFullPhone } from '@/data/countryCodes';
 
 export default function CallbackForm({
   title = 'Request a callback',
-  defaultService = 'Nursing at home',
-  defaultArea = 'Thane'
+  defaultService = SERVICES[0],
+  defaultArea = AREAS[0]
 }) {
   const { showToast } = useToast();
   const [fullName, setFullName] = useState('');
@@ -20,6 +20,7 @@ export default function CallbackForm({
   const [mobile, setMobile] = useState('');
   const [service, setService] = useState(defaultService);
   const [area, setArea] = useState(defaultArea);
+  const [message, setMessage] = useState('');
   const [submitting, setSubmitting] = useState(false);
   const [submittedRef, setSubmittedRef] = useState('');
 
@@ -38,6 +39,7 @@ export default function CallbackForm({
         phone: fullPhone,
         service,
         area,
+        message: message.trim(),
         source: 'Website form',
       });
       const ref = res?.response?.ref || 'received';
@@ -47,11 +49,12 @@ export default function CallbackForm({
       );
       setFullName('');
       setMobile('');
+      setMessage('');
       setTimeout(() => {
         setSubmittedRef('');
       }, 5000);
     } catch (err) {
-      showToast(err.message || 'Could not submit request. Please call +91 74997 86044.');
+      showToast(err.message || 'Could not submit request. Please call +91 7499 786 044.');
     } finally {
       setSubmitting(false);
     }
@@ -110,6 +113,17 @@ export default function CallbackForm({
               <option key={a} value={a}>{a}</option>
             ))}
           </select>
+        </div>
+
+        <div className="fld">
+          <label>Message (optional)</label>
+          <textarea
+            rows={3}
+            value={message}
+            onChange={(e) => setMessage(e.target.value)}
+            placeholder="Share patient care needs, preferred timing, or questions..."
+            disabled={submitting}
+          />
         </div>
 
         <button type="submit" className="btn p" disabled={submitting}>

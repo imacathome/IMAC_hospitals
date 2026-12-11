@@ -1,0 +1,176 @@
+.tsec-head {
+  position: relative;
+  margin-bottom: 42px;
+}
+
+.tsec-nav {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.tsec-btn {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1px solid var(--line);
+  background: var(--ivory);
+  color: var(--forest);
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.tsec-btn:hover {
+  background: var(--forest);
+  border-color: var(--forest);
+  color: #fff;
+}
+
+.tsec-btn svg.i {
+  width: 20px;
+  height: 20px;
+}
+
+.tsec-track {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  padding: 4px 2px 14px;
+  scrollbar-width: none;
+}
+
+.tsec-track::-webkit-scrollbar {
+  display: none;
+}
+
+.tcard {
+  flex: 0 0 calc((100% - 40px) / 3);
+  scroll-snap-align: start;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: var(--r);
+  padding: 26px 24px;
+  box-shadow: var(--sh);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.sec.white .tcard {
+  background: var(--ivory);
+}
+
+.tcard-top {
+  display: flex;
+  align-items: center;
+  margin-bottom: 14px;
+}
+
+.tcard-quote-icon {
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  background: var(--mist);
+  color: var(--turq);
+  font: 700 28px/1 Georgia, serif;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding-top: 9px;
+}
+
+.tcard-quote {
+  font-size: 14.5px;
+  line-height: 1.65;
+  color: #4a504c;
+}
+
+.tcard-toggle {
+  margin-top: 8px;
+  background: none;
+  border: 0;
+  padding: 0;
+  font: 600 13.5px var(--font-poppins), sans-serif;
+  color: var(--teal);
+  cursor: pointer;
+}
+
+.tcard-toggle:hover {
+  text-decoration: underline;
+}
+
+.tcard-author {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+}
+
+.tcard-avatar {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: var(--forest);
+  color: var(--ochre);
+  font: 600 15px var(--font-poppins), sans-serif;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+
+.tcard-name {
+  font: 600 15px var(--font-poppins), sans-serif;
+  color: var(--forest);
+  line-height: 1.25;
+}
+
+.tcard-meta {
+  font-size: 12.5px;
+  color: #6b736e;
+  margin-top: 2px;
+}
+
+.tsec-empty {
+  max-width: 620px;
+  margin: 0 auto;
+  background: var(--ivory);
+  border: 1px dashed var(--line);
+  border-radius: var(--r);
+  padding: 28px 24px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  color: #5a625d;
+  font-size: 14.5px;
+}
+
+/* ---- Tablet: 601px – 900px ---- */
+@media (max-width: 900px) {
+  .tcard {
+    flex: 0 0 calc((100% - 16px) / 2);
+    padding: 22px 20px;
+  }
+}
+
+/* ---- Mobile: <= 600px ---- */
+@media (max-width: 600px) {
+  .tsec-head {
+    margin-bottom: 28px;
+  }
+  .tsec-nav {
+    justify-content: flex-start;
+  }
+  .tcard {
+    flex: 0 0 88%;
+    padding: 20px 18px;
+  }
+}

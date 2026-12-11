@@ -7,7 +7,7 @@ import { CONTACT_INFO, getImageUrl } from '@/data/siteData';
 
 export const metadata = {
   title: 'Contact Us — 24×7 Care Coordination | IMAC At Home',
-  description: 'Contact IMAC At Home for patient care assessments in Mumbai, Thane, Navi Mumbai, Andheri & Panvel. Call, WhatsApp, or request an instant callback.',
+  description: 'Contact IMAC At Home for patient care assessments in Western Mumbai, Central Mumbai & Navi Mumbai. Call, WhatsApp, or request an instant callback.',
   alternates: {
     canonical: 'https://imacathome.com/contact',
   },
@@ -102,7 +102,7 @@ export default function ContactPage() {
             <span className="eyebrow">Service area</span>
             <h2>Covering Mumbai Metropolitan Region</h2>
             <p className="lead" style={{ margin: '14px 0 20px' }}>
-              Thane · Andheri · Mumbai · Navi Mumbai · Panvel
+              Western Mumbai · Central Mumbai · Navi Mumbai
             </p>
             <Link href="/area" className="btn s">
               View local coverage

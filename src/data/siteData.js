@@ -55,9 +55,10 @@ export function getImageUrl(key, width = 900) {
 
 export const SERVICES = [
   'Nursing at home',
-  'Attendant at home',
-  'Equipment on rent',
-  'ICU setup at home'
+  'Caretaker at home',
+  'Medical Equipments',
+  'ICU setup at home',
+  'Physiotherapy'
 ];
 
 export const SERVICE_DETAILS = [
@@ -171,53 +172,35 @@ export const SERVICE_DETAILS = [
   }
 ];
 
-export const AREAS = ['Thane', 'Andheri', 'Mumbai', 'Navi Mumbai', 'Panvel'];
+export const AREAS = ['Western Mumbai', 'Central Mumbai', 'Navi Mumbai'];
 
 export const AREA_DETAILS = {
-  Thane: {
-    name: 'Thane',
-    slug: 'thane',
-    lead: 'Verified nurses for homes across Thane — from Ghodbunder Road to Naupada.',
-    localities: ['Ghodbunder Road', 'Hiranandani Estate', 'Majiwada', 'Naupada', 'Vartak Nagar', 'Kopri', 'Kalwa'],
-    hospitals: ['Jupiter Hospital', 'Bethany Hospital', 'Currae Hospital'],
-    imageKey: 'mum2',
-    metaDescription: 'Verified home nursing, patient attendants, ICU setup, and medical equipment rental across Thane including Ghodbunder Road, Majiwada, and Naupada.'
-  },
-  Andheri: {
-    name: 'Andheri',
-    slug: 'andheri',
-    lead: 'Home nursing across Andheri East & West, Lokhandwala and Versova.',
-    localities: ['Andheri West', 'Andheri East', 'Lokhandwala', 'Versova', 'Seven Bungalows', 'Jogeshwari', 'Vile Parle'],
-    hospitals: ['Kokilaben Dhirubhai Ambani Hospital', 'Nanavati Max', 'Seven Hills Hospital'],
+  'Western Mumbai': {
+    name: 'Western Mumbai',
+    slug: 'western-mumbai',
+    lead: 'Home nursing & caretakers across Bandra, Andheri, Juhu, Goregaon, Malad and Borivali.',
+    localities: ['Bandra', 'Khar', 'Santacruz', 'Vile Parle', 'Andheri West', 'Andheri East', 'Lokhandwala', 'Versova', 'Goregaon', 'Malad', 'Kandivali', 'Borivali'],
+    hospitals: ['Kokilaben Dhirubhai Ambani Hospital', 'Nanavati Max', 'Lilavati Hospital', 'Criticare Asia'],
     imageKey: 'mum1',
-    metaDescription: 'Doctor-led home healthcare and nurses at home in Andheri East & West, Lokhandwala, Versova, and Juhu. Transparent pricing and verified caregivers.'
+    metaDescription: 'Verified home nursing, caretakers, ICU setup, physiotherapy and medical equipment rental across Western Mumbai from Bandra to Borivali.'
   },
-  Mumbai: {
-    name: 'Mumbai',
-    slug: 'mumbai',
-    lead: 'Nursing care across Mumbai — Bandra to Borivali, Powai to Chembur.',
-    localities: ['Bandra', 'Powai', 'Chembur', 'Borivali', 'Malad', 'Goregaon', 'Mulund', 'Ghatkopar', 'Dadar'],
-    hospitals: ['Lilavati Hospital', 'Hinduja Hospital', 'Wockhardt Hospitals'],
+  'Central Mumbai': {
+    name: 'Central Mumbai',
+    slug: 'central-mumbai',
+    lead: 'Trusted nursing care across Dadar, Parel, Sion, Ghatkopar, Powai, Chembur and Mulund.',
+    localities: ['Dadar', 'Parel', 'Matunga', 'Sion', 'Kurla', 'Chembur', 'Ghatkopar', 'Vikhroli', 'Powai', 'Bhandup', 'Mulund'],
+    hospitals: ['Hinduja Hospital', 'KEM Hospital', 'Fortis Mulund', 'Hiranandani Hospital Powai'],
     imageKey: 'mum0',
-    metaDescription: 'Trusted nurses, attendants, and medical equipment on rent across South, Central, and Western Mumbai. Immediate coordinator assistance.'
+    metaDescription: 'Trusted nurses, caretakers, physiotherapy and medical equipment across Central Mumbai including Dadar, Sion, Ghatkopar, Powai, Chembur and Mulund.'
   },
   'Navi Mumbai': {
     name: 'Navi Mumbai',
     slug: 'navi-mumbai',
-    lead: 'Home nursing in Vashi, Nerul, Kharghar and across Navi Mumbai.',
-    localities: ['Vashi', 'Nerul', 'Sanpada', 'Airoli', 'Kopar Khairane', 'Belapur CBD', 'Seawoods'],
+    lead: 'Home nursing in Vashi, Nerul, Kharghar, Panvel and across Navi Mumbai.',
+    localities: ['Vashi', 'Nerul', 'Sanpada', 'Airoli', 'Kopar Khairane', 'Belapur CBD', 'Seawoods', 'Kharghar', 'Panvel'],
     hospitals: ['Apollo Hospital CBD', 'MGM Vashi', 'DY Patil Nerul', 'Fortis Vashi'],
     imageKey: 'mum2',
-    metaDescription: 'Home healthcare services in Navi Mumbai: Vashi, Nerul, Kharghar, Airoli. Qualified nurses and attendants for elderly and post-surgery care.'
-  },
-  Panvel: {
-    name: 'Panvel',
-    slug: 'panvel',
-    lead: 'Home nursing in Panvel, Kamothe, Kalamboli and nearby.',
-    localities: ['Old Panvel', 'New Panvel', 'Kamothe', 'Kalamboli', 'Khanda Colony', 'Kharghar border'],
-    hospitals: ['MGM Kamothe', 'ACTREC Kharghar', 'Lifeline Hospital Panvel'],
-    imageKey: 'mum1',
-    metaDescription: 'Quality home nursing, bedside attendants, and home ICU setup in Panvel, New Panvel, Kamothe, and Kalamboli.'
+    metaDescription: 'Home healthcare services in Navi Mumbai: Vashi, Nerul, Kharghar, Airoli and Panvel. Qualified nurses and caretakers for elderly and post-surgery care.'
   }
 };
 
@@ -226,6 +209,33 @@ export const HOW_IT_WORKS_STEPS = [
   { step: 2, title: 'Free assessment', desc: 'Your coordinator confirms needs, shifts and budget.' },
   { step: 3, title: 'Caregiver matched', desc: 'Profile shared before they arrive at your home.' },
   { step: 4, title: 'Care begins', desc: 'Regular updates; replace anytime if unhappy.' }
+];
+
+export const GUIDED_PROCESS_STEPS = [
+  {
+    step: 1,
+    icon: 'phone',
+    title: 'Book or call us',
+    desc: 'Tell us the care you need — book online in minutes or speak directly to our care coordinator.'
+  },
+  {
+    step: 2,
+    icon: 'file',
+    title: 'Clinical assessment',
+    desc: 'Our clinical team understands the patient’s condition and matches the right verified professional.'
+  },
+  {
+    step: 3,
+    icon: 'home',
+    title: 'Care begins at home',
+    desc: 'A background-verified nurse or caretaker arrives at your doorstep with a personalised care plan.'
+  },
+  {
+    step: 4,
+    icon: 'pulse',
+    title: 'Ongoing follow-up',
+    desc: 'Regular progress reviews keep the care plan on track — and adjust it as recovery advances.'
+  }
 ];
 
 export const HOME_CAROUSEL_SLIDES = [
@@ -260,7 +270,7 @@ export const HOME_PLANS = [
 
 export const FAQS = {
   home: [
-    { q: 'What services does IMAC At Home provide?', a: 'Nursing, patient attendants, medical equipment on rent and ICU setup at home across Thane, Andheri, Mumbai, Navi Mumbai and Panvel.' },
+    { q: 'What services does IMAC At Home provide?', a: 'Nursing, caretakers, medical equipments, physiotherapy and ICU setup at home across Western Mumbai, Central Mumbai and Navi Mumbai.' },
     { q: 'How does it work?', a: 'Call or message us, your care coordinator completes a free assessment, we match a verified caregiver and care begins at home.' },
     { q: 'Are your caregivers verified?', a: 'Yes. Every caregiver goes through identity, qualification and reference checks before placement.' },
     { q: 'What if I am not happy with the caregiver?', a: 'Tell your care coordinator and we will arrange a prompt replacement.' },
@@ -295,7 +305,7 @@ export const FAQS = {
     { q: 'How long does setup take?', a: 'Setup is typically completed within 12–24 hours following the home feasibility survey.' }
   ],
   area: [
-    { q: 'Do you serve my locality?', a: 'We serve all major localities across Thane, Andheri, Mumbai, Navi Mumbai, and Panvel. Call us to verify your exact pin code.' },
+    { q: 'Do you serve my locality?', a: 'We serve all major localities across Western Mumbai, Central Mumbai, and Navi Mumbai. Call us to verify your exact pin code.' },
     { q: 'How soon can a nurse reach me?', a: 'We aim to respond rapidly; your coordinator confirms caregiver arrival timing during assessment.' },
     { q: 'Do you deliver equipment here?', a: 'Yes, we deliver and install equipment directly at your residence.' },
     { q: 'Are there society or parking formalities?', a: 'Share your society guidelines and our team will coordinate entry permissions smoothly.' }
@@ -303,12 +313,12 @@ export const FAQS = {
 };
 
 export const CONTACT_INFO = {
-  phone: '+91 98765 43210',
-  phoneDisplay: '+91 98765 43210',
-  whatsapp: '919876543210',
+  phone: '+917499786044',
+  phoneDisplay: '+91 7499 786 044',
+  whatsapp: '917499786044',
   email: 'care@imacathome.com',
   hours: '24×7 Care Coordination Daily',
-  serviceRegion: 'Mumbai Metropolitan Region (Thane, Andheri, Mumbai, Navi Mumbai, Panvel)',
+  serviceRegion: 'Mumbai Metropolitan Region (Western Mumbai, Central Mumbai, Navi Mumbai)',
   companyName: 'IMAC At Home',
   websiteUrl: 'https://imacathome.com'
 };

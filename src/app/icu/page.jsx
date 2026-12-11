@@ -13,7 +13,7 @@ const data = SERVICE_DETAILS[3]; // ICU
 
 export const metadata = {
   title: 'ICU Setup at Home in Mumbai — Doctor-Led Critical Care | IMAC',
-  description: 'Complete ICU setup at home in Mumbai, Thane & Navi Mumbai. Multi-para monitors, ventilators, BiPAP, hospital beds, and ICU-trained nurses for stable patients.',
+  description: 'Complete ICU setup at home in Western Mumbai, Central Mumbai & Navi Mumbai. Multi-para monitors, ventilators, BiPAP, hospital beds, and ICU-trained nurses for stable patients.',
   keywords: [
     'home icu setup mumbai',
     'icu setup at home thane',
@@ -141,7 +141,7 @@ export default function IcuPage() {
         <div className="w split">
           <div>
             <span className="eyebrow">Request an ICU plan</span>
-            <h2>Talk to our ICU desk</h2>
+            <h2>Talk to our ICU Experts</h2>
             <p className="lead" style={{ marginTop: 14 }}>
               A free assessment call, with no obligation. We coordinate with your treating doctor.
             </p>
@@ -226,7 +226,7 @@ export default function IcuPage() {
       />
 
       <CtaSection
-        title="Talk to our ICU desk"
+        title="Talk to our ICU Experts"
         paragraph="A free assessment call, with no obligation."
       />
     </>

@@ -326,7 +326,7 @@ export default async function SingleBlogPage({ params }) {
               <div className="blog-callout-content">
                 <h4>Need Immediate Care Coordination in Mumbai?</h4>
                 <p>
-                  Our senior clinical team is available 24×7 to assess your patient’s condition and match verified caregivers within hours across Thane, Andheri, Mumbai, Navi Mumbai, and Panvel.
+                  Our senior clinical team is available 24×7 to assess your patient’s condition and match verified caregivers within hours across Western Mumbai, Central Mumbai, and Navi Mumbai.
                 </p>
                 <Link href="/contact" className="btn s sm" style={{ marginTop: 10 }}>
                   <IconPhone />

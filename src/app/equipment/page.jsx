@@ -14,7 +14,7 @@ const data = SERVICE_DETAILS[2]; // Equipment
 
 export const metadata = {
   title: 'Medical Equipment on Rent in Mumbai — Hospital Beds, Oxygen, BiPAP | IMAC',
-  description: 'Rent hospital beds (manual & electric), oxygen concentrators, BiPAP/CPAP, patient monitors and wheelchairs in Mumbai, Thane & Navi Mumbai. Rapid home delivery & setup.',
+  description: 'Rent hospital beds (manual & electric), oxygen concentrators, BiPAP/CPAP, patient monitors and wheelchairs in Western Mumbai, Central Mumbai & Navi Mumbai. Rapid home delivery & setup.',
   keywords: [
     'hospital bed on rent mumbai',
     'oxygen concentrator rental thane',
@@ -95,8 +95,8 @@ export default function EquipmentPage() {
           </div>
           <div>
             <CallbackForm
-              title="Rent equipment"
-              defaultService="Equipment on rent"
+              title="Rent medical equipments"
+              defaultService="Medical Equipments"
             />
           </div>
         </div>

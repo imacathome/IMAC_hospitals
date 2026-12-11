@@ -43,6 +43,8 @@ export { default as ServicesGrid } from './ServicesGrid';
 export * from './ServicesGrid';
 export { default as StepsSection } from './StepsSection';
 export * from './StepsSection';
+export { default as TestimonialsSection } from './TestimonialsSection';
+export * from './TestimonialsSection';
 export * from './Toast';
 export { default as WhyChooseUs } from './WhyChooseUs';
 export * from './WhyChooseUs';

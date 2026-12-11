@@ -61,7 +61,7 @@ export default function Footer() {
 
       <div className="w fb">
         <span>© {new Date().getFullYear()} IMAC At Home. All rights reserved.</span>
-        <span>Mumbai Metropolitan Region · Thane · Andheri · Navi Mumbai · Panvel</span>
+        <span>Mumbai Metropolitan Region · Western Mumbai · Central Mumbai · Navi Mumbai</span>
       </div>
 
       <div className="disc">

@@ -9,11 +9,11 @@ import PhotoMosaic from '@/components/PhotoMosaic';
 import FaqSection from '@/components/FaqSection';
 import CtaSection from '@/components/CtaSection';
 import { IconPin, IconClock, IconHeart, IconCheck, IconPhone, IconChat, IconArrowRight, IconStethoscope, IconUsers, IconBed, IconPulse } from '@/components/Icons';
-import { AREAS, AREA_DETAILS, FAQS, getImageUrl } from '@/data/siteData';
+import { AREAS, AREA_DETAILS, CONTACT_INFO, FAQS, getImageUrl } from '@/data/siteData';
 
 export default function AreaHubPage() {
-  const [selectedArea, setSelectedArea] = useState('Thane');
-  const areaData = AREA_DETAILS[selectedArea] || AREA_DETAILS['Thane'];
+  const [selectedArea, setSelectedArea] = useState(AREAS[0]);
+  const areaData = AREA_DETAILS[selectedArea] || AREA_DETAILS[AREAS[0]];
 
   return (
     <>
@@ -47,7 +47,7 @@ export default function AreaHubPage() {
                 Call now
               </Link>
               <a
-                href="https://wa.me/919876543210"
+                href={`https://wa.me/${CONTACT_INFO.whatsapp}`}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="btn o"

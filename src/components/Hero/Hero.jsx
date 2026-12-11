@@ -3,7 +3,7 @@ import Link from 'next/link';
 import Image from 'next/image';
 import './Hero.css';
 import { IconPhone, IconChat, IconShield, IconClock, IconHeart, IconUsers } from '@/components/Icons';
-import { getImageUrl } from '@/data/siteData';
+import { CONTACT_INFO } from '@/data/siteData';
 
 export default function Hero() {
   return (
@@ -14,8 +14,8 @@ export default function Hero() {
             Home healthcare · Mumbai Metropolitan Region
           </span>
           <h1>
-            Trusted nurses &amp; attendants at home —{' '}
-            <em>across Mumbai, Thane, Navi Mumbai &amp; Panvel</em>
+            Trusted Nurses &amp; Caretakers at home —{' '}
+            <em>across Western Mumbai, Central Mumbai &amp; Navi Mumbai</em>
           </h1>
           <p className="lead">
             Professional, compassionate care for post-surgery recovery, elderly and bedridden patients — with verified caregivers, a dedicated coordinator and transparent pricing.
@@ -27,7 +27,7 @@ export default function Hero() {
               Call now
             </Link>
             <a
-              href="https://wa.me/919876543210?text=Hello%20IMAC%20Care%20Team"
+              href={`https://wa.me/${CONTACT_INFO.whatsapp}?text=Hello%20IMAC%20Care%20Team`}
               target="_blank"
               rel="noopener noreferrer"
               className="btn o"

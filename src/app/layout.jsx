@@ -29,10 +29,10 @@ export const viewport = {
 export const metadata = {
   metadataBase: new URL('https://imacathome.com'),
   title: {
-    default: 'IMAC At Home — Verified Nurses & Attendants at Home in Mumbai',
+    default: 'IMAC At Home — Verified Nurses & Caretakers at Home in Mumbai',
     template: '%s | IMAC At Home'
   },
-  description: 'Professional, compassionate home healthcare across Mumbai, Thane, Navi Mumbai, Andheri, and Panvel. Verified nurses, bedside patient attendants, equipment rental and home ICU setup.',
+  description: 'Professional, compassionate home healthcare across Western Mumbai, Central Mumbai, and Navi Mumbai. Verified nurses, caretakers, medical equipments, physiotherapy and home ICU setup.',
   keywords: [
     'nursing at home mumbai',
     'patient attendant at home thane',
@@ -62,8 +62,8 @@ export const metadata = {
     locale: 'en_IN',
     url: 'https://imacathome.com',
     siteName: 'IMAC At Home',
-    title: 'IMAC At Home — Verified Nurses & Attendants at Home in Mumbai',
-    description: 'Trusted nurses & attendants at home across Mumbai, Thane, Navi Mumbai & Panvel. 24×7 care coordinator and transparent pricing.',
+    title: 'IMAC At Home — Verified Nurses & Caretakers at Home in Mumbai',
+    description: 'Trusted nurses & caretakers at home across Western Mumbai, Central Mumbai & Navi Mumbai. 24×7 care coordinator and transparent pricing.',
     images: [
       {
         url: '/images/logo.png',

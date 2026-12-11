@@ -194,6 +194,25 @@ export function IconStar({ className = "i", ...props }) {
   );
 }
 
+export function IconHome({ className = "i", ...props }) {
+  return (
+    <svg className={className} viewBox="0 0 24 24" {...props}>
+      <path d="M3 10.5 12 3l9 7.5"/>
+      <path d="M5 9.5V20a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V9.5"/>
+      <path d="M9 21v-6h6v6"/>
+    </svg>
+  );
+}
+
+export function IconQuote({ className = "i", ...props }) {
+  return (
+    <svg className={className} viewBox="0 0 24 24" {...props}>
+      <path d="M10 11H6a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h3a1 1 0 0 1 1 1v6c0 3.3-2 5.3-5 6"/>
+      <path d="M20 11h-4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h3a1 1 0 0 1 1 1v6c0 3.3-2 5.3-5 6"/>
+    </svg>
+  );
+}
+
 export function getIcon(name, props = {}) {
   switch (name) {
     case 'phone': return <IconPhone {...props} />;
@@ -219,6 +238,8 @@ export function getIcon(name, props = {}) {
     case 'walk': return <IconWalk {...props} />;
     case 'mail': return <IconMail {...props} />;
     case 'star': return <IconStar {...props} />;
+    case 'home': return <IconHome {...props} />;
+    case 'quote': return <IconQuote {...props} />;
     default: return <IconCheck {...props} />;
   }
 }

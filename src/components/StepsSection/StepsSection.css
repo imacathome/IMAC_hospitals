@@ -1,4 +1,4 @@
-/* How It Works / Steps Section */
+/* How It Works / Steps Section (Light & Dark Guided Process) */
 .steps {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
@@ -45,19 +45,83 @@
   margin-top: 6px;
 }
 
+/* Dark Guided Process Cards */
+.steps-dark-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.step-dark-card {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: var(--r);
+  padding: 26px 22px;
+  transition: transform 0.25s ease, border-color 0.25s ease, background 0.25s ease;
+}
+
+.step-dark-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(191, 161, 97, 0.55);
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.step-dark-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 18px;
+}
+
+.step-dark-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  background: rgba(0, 153, 153, 0.2);
+  border: 1px solid rgba(0, 153, 153, 0.38);
+  color: var(--ochre);
+  display: grid;
+  place-items: center;
+}
+
+.step-dark-icon svg.i {
+  width: 22px;
+  height: 22px;
+}
+
+.step-dark-num {
+  font: 700 42px/1 var(--font-poppins), sans-serif;
+  color: rgba(255, 255, 255, 0.12);
+  user-select: none;
+}
+
+.step-dark-card h3 {
+  font-size: 18px;
+  color: #fff;
+  margin-bottom: 8px;
+}
+
+.step-dark-card p {
+  font-size: 14.5px;
+  color: #d6e2dc;
+  line-height: 1.6;
+}
+
 /* ---- Tablet: 769px – 900px ---- */
 @media (max-width: 900px) {
-  .steps {
+  .steps,
+  .steps-dark-grid {
     grid-template-columns: repeat(2, 1fr);
-    gap: 24px;
+    gap: 20px;
   }
   .steps:before { display: none; }
 }
 
 /* ---- Tablet Portrait: 601px – 768px ---- */
 @media (max-width: 768px) {
-  .steps {
-    gap: 20px;
+  .steps,
+  .steps-dark-grid {
+    gap: 16px;
   }
   .step .n {
     width: 60px;
@@ -67,13 +131,15 @@
     border-width: 5px;
   }
   .step p { font-size: 14px; }
+  .step-dark-card { padding: 22px 18px; }
 }
 
 /* ---- Large Mobile: 481px – 600px ---- */
 @media (max-width: 600px) {
-  .steps {
+  .steps,
+  .steps-dark-grid {
     grid-template-columns: 1fr;
-    gap: 16px;
+    gap: 14px;
   }
   .step {
     display: flex;
@@ -88,6 +154,7 @@
     height: 54px;
     font-size: 18px;
   }
+  .step-dark-card:hover { transform: none; }
 }
 
 /* ---- Standard Mobile: 376px – 480px ---- */
@@ -98,12 +165,6 @@
     font-size: 17px;
     border-width: 4px;
   }
-  .step { gap: 14px; }
-  .step p { font-size: 13.5px; margin-top: 4px; }
-}
-
-/* ---- Small Mobile: ≤ 375px ---- */
-@media (max-width: 375px) {
-  .step .n { width: 44px; height: 44px; font-size: 16px; }
-  .step p { font-size: 13px; }
+  .step-dark-card { padding: 20px 16px; }
+  .step-dark-num { font-size: 36px; }
 }

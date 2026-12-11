@@ -15,7 +15,7 @@ const data = SERVICE_DETAILS[0]; // Nursing
 
 export const metadata = {
   title: 'Nursing at Home in Mumbai — Verified Nurses 24×7 | IMAC',
-  description: 'Book qualified, trained nurses at home for injections, IV drip, wound dressing, catheter care, and post-surgery recovery in Mumbai, Thane & Navi Mumbai.',
+  description: 'Book qualified, trained nurses at home for injections, IV drip, wound dressing, catheter care, and post-surgery recovery in Western Mumbai, Central Mumbai & Navi Mumbai.',
   keywords: [
     'nurse at home mumbai',
     'home nursing services thane',
