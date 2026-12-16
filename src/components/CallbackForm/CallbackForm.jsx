@@ -1,6 +1,7 @@
 'use client';
 
 import React, { useState } from 'react';
+import Link from 'next/link';
 import './CallbackForm.css';
 import { IconArrowRight } from '@/components/Icons';
 import { SERVICES, AREAS } from '@/data/siteData';
@@ -136,7 +137,11 @@ export default function CallbackForm({
         </button>
 
         <div className="fnote">
-          By submitting you agree to be contacted. See our Privacy Policy.
+          By submitting you agree to be contacted. See our{' '}
+          <Link href="/privacy-policy" style={{ color: 'var(--teal)', textDecoration: 'underline' }}>
+            Privacy Policy
+          </Link>
+          .
         </div>
       </form>
     </div>

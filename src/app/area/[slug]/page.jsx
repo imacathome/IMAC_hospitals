@@ -101,7 +101,7 @@ export default async function AreaSlugPage({ params }) {
             <p className="lead">{area.lead}</p>
 
             <div style={{ display: 'flex', gap: 14, flexWrap: 'wrap' }}>
-              <Link href="/contact" className="btn p">
+              <Link href="/contact-us" className="btn p">
                 <IconPhone />
                 Call now
               </Link>

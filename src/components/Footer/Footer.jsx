@@ -53,14 +53,17 @@ export default function Footer() {
           <h4>Company</h4>
           <Link href="/about">About us</Link>
           <Link href="/blog">Blog &amp; Guides</Link>
-          <Link href="/contact">Contact us</Link>
-          <Link href="/terms">Terms &amp; Conditions</Link>
-          <Link href="/privacy">Privacy Policy</Link>
+          <Link href="/grievance">Grievance</Link>
+          <Link href="/contact-us">Contact us</Link>
+          <Link href="/terms-conditions">Terms &amp; Conditions</Link>
+          <Link href="/privacy-policy">Privacy Policy</Link>
+          <Link href="/sitemap">Sitemap</Link>
+          <Link href="/refund-policy">Cancellation &amp; Refund Policy</Link>
         </div>
       </div>
 
       <div className="w fb">
-        <span>© {new Date().getFullYear()} IMAC At Home. All rights reserved.</span>
+        <span>© {new Date().getFullYear()} IMAC at Home, an initiative by Tipon Trade and Hospitality LLP</span>
         <span>Mumbai Metropolitan Region · Western Mumbai · Central Mumbai · Navi Mumbai</span>
       </div>
 

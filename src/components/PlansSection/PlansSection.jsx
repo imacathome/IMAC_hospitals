@@ -48,7 +48,7 @@ export default function PlansSection({
                 <div className="quote">Price on request</div>
 
                 <Link
-                  href="/contact"
+                  href="/contact-us"
                   className={`btn ${isHighlighted ? 'p' : 's'}`}
                 >
                   Get a quote

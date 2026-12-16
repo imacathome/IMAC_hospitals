@@ -202,9 +202,9 @@ export default function Header() {
             </Link>
 
             <Link
-              href="/contact"
+              href="/contact-us"
               onClick={() => setMobileMenuOpen(false)}
-              className={isNavActive('/contact') ? 'on' : ''}
+              className={isNavActive('/contact-us') ? 'on' : ''}
             >
               Contact
             </Link>
@@ -212,7 +212,7 @@ export default function Header() {
             {/* Mobile Only Assessment CTA Button */}
             <div className="m-cta-wrap">
               <Link
-                href="/contact"
+                href="/contact-us"
                 className="btn p full"
                 onClick={() => setMobileMenuOpen(false)}
               >
@@ -222,7 +222,7 @@ export default function Header() {
             </div>
           </nav>
 
-          <Link href="/contact" className="btn p sm nav-cta">
+          <Link href="/contact-us" className="btn p sm nav-cta">
             <IconPhone />
             Book free assessment
           </Link>

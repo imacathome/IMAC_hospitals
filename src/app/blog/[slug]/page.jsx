@@ -328,7 +328,7 @@ export default async function SingleBlogPage({ params }) {
                 <p>
                   Our senior clinical team is available 24×7 to assess your patient’s condition and match verified caregivers within hours across Western Mumbai, Central Mumbai, and Navi Mumbai.
                 </p>
-                <Link href="/contact" className="btn s sm" style={{ marginTop: 10 }}>
+                <Link href="/contact-us" className="btn s sm" style={{ marginTop: 10 }}>
                   <IconPhone />
                   Book free assessment
                 </Link>

@@ -2,14 +2,14 @@ import React from 'react';
 import Link from 'next/link';
 import InnerHero from '@/components/InnerHero';
 import CallbackForm from '@/components/CallbackForm';
-import { IconPhone, IconChat, IconMail, IconClock } from '@/components/Icons';
+import { IconPhone, IconChat, IconMail, IconClock, IconPin } from '@/components/Icons';
 import { CONTACT_INFO, getImageUrl } from '@/data/siteData';
 
 export const metadata = {
   title: 'Contact Us — 24×7 Care Coordination | IMAC At Home',
   description: 'Contact IMAC At Home for patient care assessments in Western Mumbai, Central Mumbai & Navi Mumbai. Call, WhatsApp, or request an instant callback.',
   alternates: {
-    canonical: 'https://imacathome.com/contact',
+    canonical: 'https://imacathome.com/contact-us',
   },
 };
 
@@ -36,7 +36,7 @@ export default function ContactPage() {
     {
       icon: <IconClock />,
       title: 'Hours',
-      desc: 'Helpline timings shared on call',
+      desc: 'Monday to Saturday, 10 am to 6 pm. Care helpline on WhatsApp at all times.',
       href: null
     }
   ];
@@ -101,9 +101,36 @@ export default function ContactPage() {
           <div>
             <span className="eyebrow">Service area</span>
             <h2>Covering Mumbai Metropolitan Region</h2>
-            <p className="lead" style={{ margin: '14px 0 20px' }}>
+
+            <p className="lead" style={{ margin: '14px 0 18px' }}>
               Western Mumbai · Central Mumbai · Navi Mumbai
             </p>
+
+            <div
+              style={{
+                display: 'flex',
+                alignItems: 'flex-start',
+                gap: 10,
+                marginBottom: 22,
+                color: '#4a504c',
+                fontSize: 15.5,
+                lineHeight: 1.55,
+              }}
+            >
+              <IconPin style={{ color: 'var(--turq)', flexShrink: 0, marginTop: 3 }} />
+              <div>
+                <div style={{ fontWeight: 600, color: 'var(--forest)' }}>
+                  Tipon Trade and Hospitality LLP
+                </div>
+                <div>
+                  The Corporate Park, Sanpada, Sector 18, Vashi, Navi Mumbai, Maharashtra 400703
+                </div>
+                <div style={{ marginTop: 6, fontSize: 14, color: 'var(--teal)', fontWeight: 600 }}>
+                  GSTIN: 27DJTPN6283F1ZI
+                </div>
+              </div>
+            </div>
+
             <Link href="/area" className="btn s">
               View local coverage
             </Link>

@@ -18,7 +18,7 @@ export default function CtaSection({
           </div>
 
           <div className="btns">
-            <Link href="/contact" className="btn p">
+            <Link href="/contact-us" className="btn p">
               <IconPhone />
               Call now
             </Link>
