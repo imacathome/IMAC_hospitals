@@ -45,7 +45,7 @@ export default function EquipmentPage() {
         breadcrumbs={[
           { label: 'Home', href: '/' },
           { label: 'Services', href: '/#services' },
-          { label: 'Equipment at Home' }
+          { label: 'Medical Equipment at Home' }
         ]}
         eyebrow={data.eyebrow}
         title={data.heroH1}
@@ -59,7 +59,7 @@ export default function EquipmentPage() {
         <div className="w">
           <div className="head c">
             <span className="eyebrow">Catalogue</span>
-            <h2>Equipment for every recovery need</h2>
+            <h2>Medical equipment for every recovery need</h2>
           </div>
 
           <div className="grid g4">
@@ -87,10 +87,10 @@ export default function EquipmentPage() {
       <section className="sec mist">
         <div className="w split">
           <div>
-            <span className="eyebrow">Rent equipment</span>
+            <span className="eyebrow">Rent medical equipment</span>
             <h2>Tell us what you need</h2>
             <p className="lead" style={{ marginTop: 14 }}>
-              Share the required equipment model and your locality. We confirm availability, express delivery slot, and setup assistance.
+              Share the required medical equipment model and your locality. We confirm availability, express delivery slot, and setup assistance.
             </p>
           </div>
           <div>
@@ -142,7 +142,7 @@ export default function EquipmentPage() {
       <PhotoMosaic
         imageKeys={data.mosaic || []}
         eyebrow="Care that fits your home"
-        title="Equipment, set up and supported"
+        title="Medical equipment, set up and supported"
         bgClass="white"
       />
 
@@ -151,11 +151,11 @@ export default function EquipmentPage() {
       {/* FAQ */}
       <FaqSection
         items={FAQS.equipment}
-        title="Equipment rental — questions answered"
+        title="Medical equipment rental — questions answered"
       />
 
       <CtaSection
-        title="Need equipment today?"
+        title="Need medical equipment today?"
         paragraph="Call us right now and we will confirm stock availability in your area."
       />
     </>

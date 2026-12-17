@@ -221,7 +221,7 @@ export default async function AreaSlugPage({ params }) {
               <div className="ib">
                 <IconBed />
               </div>
-              <h3>Equipment</h3>
+              <h3>Medical Equipment</h3>
               <p>Available in {area.name}</p>
               <span className="link" style={{ marginTop: 12 }}>
                 Explore <IconArrowRight />
@@ -257,7 +257,7 @@ export default async function AreaSlugPage({ params }) {
 
       <CtaSection
         title={`Care in ${area.name}, starting today`}
-        paragraph={`Our care coordinators are on call daily to arrange nurses, attendants, or equipment in ${area.name}.`}
+        paragraph={`Our care coordinators are on call daily to arrange nurses, attendants, or medical equipment in ${area.name}.`}
       />
     </>
   );

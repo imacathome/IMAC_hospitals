@@ -20,7 +20,7 @@ export default function Footer() {
             />
           </div>
           <p style={{ fontSize: '14.5px', color: '#b8cabf', lineHeight: 1.6, marginBottom: 16 }}>
-            Professional, compassionate home healthcare across Mumbai Metropolitan Region. Verified nurses, attendants, ICU setups, and equipment rental.
+            Professional, compassionate home healthcare across Mumbai Metropolitan Region. Verified nurses, attendants, ICU setups, and medical equipment rental.
           </p>
           <div style={{ fontSize: '13px', color: '#a0b5a8', lineHeight: 1.8 }}>
             <p><strong>Care Helpline:</strong> {CONTACT_INFO.phoneDisplay}</p>

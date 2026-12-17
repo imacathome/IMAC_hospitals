@@ -162,7 +162,7 @@ export default function AreaHubPage() {
               <div className="ib">
                 <IconBed />
               </div>
-              <h3>Equipment</h3>
+              <h3>Medical Equipment</h3>
               <p>Available in {selectedArea}</p>
               <span className="link" style={{ marginTop: 12 }}>
                 Explore <IconArrowRight />
@@ -198,7 +198,7 @@ export default function AreaHubPage() {
 
       <CtaSection
         title={`Care in ${selectedArea}, starting today`}
-        paragraph={`Our care coordinators are on call daily to arrange nurses, attendants, or equipment in ${selectedArea}.`}
+        paragraph={`Our care coordinators are on call daily to arrange nurses, attendants, or medical equipment in ${selectedArea}.`}
       />
     </>
   );

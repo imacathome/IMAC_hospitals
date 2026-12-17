@@ -194,7 +194,7 @@ export default function IcuPage() {
               </thead>
               <tbody>
                 <tr>
-                  <td>Equipment bundle (monitor, bed, oxygen)</td>
+                  <td>Medical equipment bundle (monitor, bed, oxygen)</td>
                   <td>Per day / month</td>
                   <td>On request</td>
                 </tr>

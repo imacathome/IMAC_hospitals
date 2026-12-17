@@ -130,14 +130,14 @@ export const SERVICE_DETAILS = [
     id: 'equipment',
     slug: 'equipment',
     route: '/equipment',
-    title: 'Equipment on Rent',
-    shortTitle: 'Equipment',
+    title: 'Medical Equipment on Rent',
+    shortTitle: 'Medical Equipment',
     subtitle: 'Beds, oxygen, wheelchairs',
     imageKey: 'ox0',
     cardImageKey: 'ox0',
     icon: 'bed',
     description: 'Hospital beds, oxygen concentrators, BiPAP, CPAP, patient monitors and wheelchairs delivered & installed.',
-    eyebrow: 'Equipment at home',
+    eyebrow: 'Medical equipment at home',
     heroH1: 'Medical equipment on rent in Mumbai — delivered & set up at home',
     heroLead: 'Hospital beds, oxygen concentrators, BiPAP/CPAP, wheelchairs and more — delivered, installed and supported by our team.',
     chips: ['Delivery & setup', 'Refundable deposit', 'Sanitised units'],
@@ -242,7 +242,7 @@ export const HOME_CAROUSEL_SLIDES = [
   { key: 'bed0', title: 'Nursing at the bedside', desc: 'Post-surgery and long-term nursing, delivered at home.' },
   { key: 'cg1', title: 'Dignified daily care', desc: 'Help with meals, mobility and everyday routines.' },
   { key: 'phy1', title: 'Recovery & mobility', desc: 'Gentle exercises that help patients regain confidence.' },
-  { key: 'ox0', title: 'Respiratory support', desc: 'Oxygen and nebuliser equipment, set up and explained.' },
+  { key: 'ox0', title: 'Respiratory support', desc: 'Oxygen and nebuliser medical equipment, set up and explained.' },
   { key: 'icu2', title: 'Critical care at home', desc: 'ICU-trained nurses and monitoring for stable patients.' },
   { key: 'fam0', title: 'Family, together', desc: 'Patients heal best among the people they love.' }
 ];
@@ -263,7 +263,7 @@ export const HOME_PLANS = [
   {
     name: 'Monthly package',
     desc: 'Prepaid long-term care with one dedicated coordinator.',
-    features: ['24-hour live-in option', 'Care coordinator', 'Equipment add-ons', 'Regular doctor sync'],
+    features: ['24-hour live-in option', 'Care coordinator', 'Medical equipment add-ons', 'Regular doctor sync'],
     isFeatured: false
   }
 ];
@@ -299,15 +299,15 @@ export const FAQS = {
   ],
   icu: [
     { q: 'Who is suitable for home ICU?', a: 'Medically stable patients requiring close monitoring or respiratory assistance, as advised by the treating doctor.' },
-    { q: 'What equipment is included?', a: 'Multi-parameter monitors, oxygen/BiPAP/ventilatory support, ICU bed, suction pump, syringe pump, and emergency backup.' },
-    { q: 'How is cost calculated?', a: 'Fully itemised: equipment rental, nursing shifts, doctor rounds, and consumables at actuals.' },
+    { q: 'What medical equipment is included?', a: 'Multi-parameter monitors, oxygen/BiPAP/ventilatory support, ICU bed, suction pump, syringe pump, and emergency backup.' },
+    { q: 'How is cost calculated?', a: 'Fully itemised: medical equipment rental, nursing shifts, doctor rounds, and consumables at actuals.' },
     { q: 'What if there is an emergency?', a: 'We establish an agreed escalation protocol to a nearby designated tertiary hospital. In emergency, call 108 / 112.' },
     { q: 'How long does setup take?', a: 'Setup is typically completed within 12–24 hours following the home feasibility survey.' }
   ],
   area: [
     { q: 'Do you serve my locality?', a: 'We serve all major localities across Western Mumbai, Central Mumbai, and Navi Mumbai. Call us to verify your exact pin code.' },
     { q: 'How soon can a nurse reach me?', a: 'We aim to respond rapidly; your coordinator confirms caregiver arrival timing during assessment.' },
-    { q: 'Do you deliver equipment here?', a: 'Yes, we deliver and install equipment directly at your residence.' },
+    { q: 'Do you deliver medical equipment here?', a: 'Yes, we deliver and install medical equipment directly at your residence.' },
     { q: 'Are there society or parking formalities?', a: 'Share your society guidelines and our team will coordinate entry permissions smoothly.' }
   ]
 };
