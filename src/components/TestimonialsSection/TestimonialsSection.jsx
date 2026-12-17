@@ -3,6 +3,7 @@
 import React, { useRef, useState } from 'react';
 import './TestimonialsSection.css';
 import { IconChevronLeft, IconChevronRight } from '@/components/Icons';
+import { getImageUrl } from '@/data/siteData';
 
 const QUOTE_PREVIEW_LIMIT = 155;
 
@@ -115,6 +116,14 @@ export default function TestimonialsSection({
               </button>
             </div>
           )}
+        </div>
+
+        <div className="tsec-feature ph r217">
+          <img
+            src={getImageUrl('img46')}
+            alt="Happy family with their IMAC At Home caregiver"
+            loading="lazy"
+          />
         </div>
 
         {items.length > 0 ? (

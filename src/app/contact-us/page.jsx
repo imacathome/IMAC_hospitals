@@ -92,8 +92,8 @@ export default function ContactPage() {
         <div className="w split">
           <div className="ph r43">
             <img
-              src={getImageUrl('fam1', 800)}
-              alt="Family care at home"
+              src={getImageUrl('img45', 800)}
+              alt="Booking home care on WhatsApp with IMAC At Home"
               loading="lazy"
             />
           </div>

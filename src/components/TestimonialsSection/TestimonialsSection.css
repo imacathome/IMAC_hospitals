@@ -1,6 +1,12 @@
 .tsec-head {
   position: relative;
-  margin-bottom: 42px;
+  margin-bottom: 32px;
+}
+
+.tsec-feature {
+  border-radius: 22px;
+  margin-bottom: 28px;
+  box-shadow: var(--sh);
 }
 
 .tsec-nav {

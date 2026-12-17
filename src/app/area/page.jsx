@@ -185,7 +185,7 @@ export default function AreaHubPage() {
 
       {/* Local Teams Mosaic */}
       <PhotoMosaic
-        imageKeys={['mum0', 'cg3', 'mn2', 'mum1', 'phy0', 'mum2']}
+        imageKeys={['img02', 'img03', 'img33', 'img09', 'img21', 'img46']}
         eyebrow="Local care teams"
         title="Right here in your neighbourhood"
         bgClass="white"

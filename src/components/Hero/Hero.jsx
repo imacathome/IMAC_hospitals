@@ -3,7 +3,7 @@ import Link from 'next/link';
 import Image from 'next/image';
 import './Hero.css';
 import { IconPhone, IconChat, IconShield, IconClock, IconHeart, IconUsers } from '@/components/Icons';
-import { CONTACT_INFO } from '@/data/siteData';
+import { CONTACT_INFO, getImageUrl } from '@/data/siteData';
 
 export default function Hero() {
   return (
@@ -56,8 +56,8 @@ export default function Hero() {
         <div className="heroimg">
           <div className="ph">
             <Image
-              src="/images/hero-nurse.jpg"
-              alt="Elderly care nurse assisting patient at home"
+              src={getImageUrl('img01')}
+              alt="IMAC At Home nurse with family"
               fill
               priority
               sizes="(max-width: 900px) 100vw, 440px"

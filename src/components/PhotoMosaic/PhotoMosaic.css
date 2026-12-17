@@ -10,6 +10,13 @@
 .mos .a { grid-column: span 2; grid-row: span 2; }
 .mos .b { grid-row: span 2; }
 
+.mos-extra {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 16px;
+  margin-top: 16px;
+}
+
 /* ---- Tablet: 769px – 900px ---- */
 @media (max-width: 900px) {
   .mos {

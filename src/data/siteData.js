@@ -42,15 +42,66 @@ export const IMAGE_MAP = {
   cg0: 'nurse-feeding-elderly-senior-man-eat-breakfast-nursing-home_554837-83.jpg',
   cg1: 'happy-nurse-serving-elderly-senior-man-breakfast-bed-bedroom-nursing-home-thumb-up_554837-97.jpg',
   cg2: 'nurse-assist-elderly-senior-man-eat-breakfast-drink-coffee-with-mug-hand-nursing-home_554837-199.jpg',
-  cg3: 'realistic-scene-with-elderly-care-senior-people_23-2151231527.jpg'
+  cg3: 'realistic-scene-with-elderly-care-senior-people_23-2151231527.jpg',
+  img01: '/images/site/01-hero-nurse-with-family.webp',
+  img02: '/images/site/02-hero-evening-tea-on-the-balcony.webp',
+  img03: '/images/site/03-hero-three-generations-celebrate-recovery.webp',
+  img04: '/images/site/04-hero-caregiver-welcomed-at-the-door.webp',
+  img05: '/images/site/05-hero-doctor-and-nurse-team-at-home.webp',
+  img06: '/images/site/06-hero-24-hour-care-calm-night.webp',
+  img07: '/images/site/07-help-with-walking.webp',
+  img08: '/images/site/08-serving-a-home-cooked-meal.webp',
+  img09: '/images/site/09-morning-walk-in-the-society-garden.webp',
+  img10: '/images/site/10-companionship-reading-the-newspaper.webp',
+  img11: '/images/site/11-iv-drip-at-home.webp',
+  img12: '/images/site/12-wound-dressing.webp',
+  img13: '/images/site/13-diabetes-care-sugar-check.webp',
+  img14: '/images/site/14-medicine-management.webp',
+  img15: '/images/site/15-nurse-visit-injection-at-home.webp',
+  img16: '/images/site/16-home-icu-room.webp',
+  img17: '/images/site/17-monitoring-vital-signs.webp',
+  img18: '/images/site/18-oxygen-therapy-at-home.webp',
+  img19: '/images/site/19-doctor-home-visit.webp',
+  img20: '/images/site/20-doctor-and-nurse-team-round.webp',
+  img21: '/images/site/21-leg-strengthening-exercise.webp',
+  img22: '/images/site/22-stroke-rehabilitation-hand-exercises.webp',
+  img23: '/images/site/23-knee-replacement-recovery-walker.webp',
+  img24: '/images/site/24-back-and-neck-physiotherapy.webp',
+  img25: '/images/site/25-newborn-care.webp',
+  img26: '/images/site/26-traditional-baby-massage.webp',
+  img27: '/images/site/27-care-for-the-new-mother.webp',
+  img28: '/images/site/28-comfort-after-surgery.webp',
+  img29: '/images/site/29-first-steps-after-coming-home.webp',
+  img30: '/images/site/30-dementia-and-alzheimer-s-care.webp',
+  img31: '/images/site/31-paralysis-care-wheelchair-outing.webp',
+  img32: '/images/site/32-palliative-comfort-care.webp',
+  img33: '/images/site/33-nurse-visit-arrival.webp',
+  img34: '/images/site/34-hospital-bed-and-wheelchair-set-up.webp',
+  img35: '/images/site/35-oxygen-concentrator-delivery.webp',
+  img36: '/images/site/36-equipment-demonstration.webp',
+  img37: '/images/site/37-care-assessment-with-the-family.webp',
+  img38: '/images/site/38-video-call-to-family-abroad.webp',
+  img39: '/images/site/39-about-us-our-team.webp',
+  img40: '/images/site/40-about-us-care-team-planning.webp',
+  img41: '/images/site/41-nurse-training-session.webp',
+  img42: '/images/site/42-careers-join-our-nursing-team.webp',
+  img43: '/images/site/43-careers-caregiver-recognised.webp',
+  img44: '/images/site/44-contact-us-care-helpline.webp',
+  img45: '/images/site/45-contact-us-booking-on-whatsapp.webp',
+  img46: '/images/site/46-testimonials-happy-family-with-their-caregiver.webp',
+  img48: '/images/site/48-blog-healthy-meals-for-seniors.webp',
+  img49: '/images/site/49-blog-gentle-yoga-for-seniors.webp',
 };
 
 export function getImageUrl(key, width = 900) {
   if (key === 'n1') {
     return '/images/hero-nurse.jpg';
   }
-  const filename = IMAGE_MAP[key] || IMAGE_MAP.n1;
-  return `${IMAGE_BASE_URL}${filename}?w=${width}`;
+  const mapped = IMAGE_MAP[key] || IMAGE_MAP.n1;
+  if (mapped.startsWith('/')) {
+    return mapped;
+  }
+  return `${IMAGE_BASE_URL}${mapped}?w=${width}`;
 }
 
 export const SERVICES = [
@@ -69,8 +120,8 @@ export const SERVICE_DETAILS = [
     title: 'Nursing at Home',
     shortTitle: 'Nursing',
     subtitle: 'Clinical care by trained nurses',
-    imageKey: 'n2',
-    cardImageKey: 'mon0',
+    imageKey: 'img15',
+    cardImageKey: 'img15',
     icon: 'steth',
     description: 'Injections, IV, wound care, catheter and post-surgery recovery in the comfort of your home.',
     eyebrow: 'Nursing at home',
@@ -87,7 +138,7 @@ export const SERVICE_DETAILS = [
       { icon: 'wind', title: 'Tracheostomy care', desc: 'Suctioning and airway care.' },
       { icon: 'walk', title: 'Post-surgery recovery', desc: 'Mobility support and recovery routines.' }
     ],
-    mosaic: ['bed1', 'mon0', 'mn0', 'bed3', 'mon1', 'doc0'],
+    mosaic: ['img11', 'img12', 'img13', 'img14', 'img33', 'img15'],
     mosaicTitle: 'Skilled nursing in the comfort of home',
     plans: [
       { name: 'Visit', desc: 'Short clinical visits.', features: ['Injections and dressings', 'Per-visit booking'] },
@@ -102,8 +153,8 @@ export const SERVICE_DETAILS = [
     title: 'Attendant at Home',
     shortTitle: 'Attendant',
     subtitle: 'Daily living & companionship',
-    imageKey: 'cg0',
-    cardImageKey: 'cg0',
+    imageKey: 'img04',
+    cardImageKey: 'img04',
     icon: 'users',
     description: 'Daily assistance, feeding, mobility, night and 24-hour care for elderly and bedridden loved ones.',
     eyebrow: 'Attendant at home',
@@ -118,7 +169,7 @@ export const SERVICE_DETAILS = [
       { icon: 'clock', title: 'Routine reminders', desc: 'Medication and meal timings as prescribed.' },
       { icon: 'users', title: 'Companionship', desc: 'Dementia and Alzheimer’s-aware support.' }
     ],
-    mosaic: ['cg0', 'cg2', 'fam1', 'cg1', 'wc0', 'fam2'],
+    mosaic: ['img07', 'img08', 'img09', 'img10', 'img25', 'img26', 'img27', 'img29', 'img30', 'img31', 'img32'],
     mosaicTitle: 'Caring hands for every day of the week',
     plans: [
       { name: 'Day shift', desc: 'Daytime assistance.', features: ['8–12 hours', 'Verified attendant'] },
@@ -133,8 +184,8 @@ export const SERVICE_DETAILS = [
     title: 'Medical Equipment on Rent',
     shortTitle: 'Medical Equipment',
     subtitle: 'Beds, oxygen, wheelchairs',
-    imageKey: 'ox0',
-    cardImageKey: 'ox0',
+    imageKey: 'img36',
+    cardImageKey: 'img36',
     icon: 'bed',
     description: 'Hospital beds, oxygen concentrators, BiPAP, CPAP, patient monitors and wheelchairs delivered & installed.',
     eyebrow: 'Medical equipment at home',
@@ -142,16 +193,16 @@ export const SERVICE_DETAILS = [
     heroLead: 'Hospital beds, oxygen concentrators, BiPAP/CPAP, wheelchairs and more — delivered, installed and supported by our team.',
     chips: ['Delivery & setup', 'Refundable deposit', 'Sanitised units'],
     catalogue: [
-      { key: 'ox2', title: 'Oxygen concentrator', desc: '5 L / 10 L options' },
-      { key: 'bed2', title: 'Hospital bed', desc: 'Manual, semi and fully electric' },
-      { key: 'cpap', title: 'BiPAP / CPAP', desc: 'Prescription required' },
+      { key: 'img35', title: 'Oxygen concentrator', desc: '5 L / 10 L options' },
+      { key: 'img34', title: 'Hospital bed', desc: 'Manual, semi and fully electric' },
+      { key: 'img18', title: 'BiPAP / CPAP', desc: 'Prescription required' },
       { key: 'wc1', title: 'Wheelchair & walkers', desc: 'Standard and commode' },
       { key: 'bed3', title: 'Air mattress', desc: 'Bedsore prevention' },
       { key: 'ox1', title: 'Suction & nebuliser', desc: 'Respiratory support' },
       { key: 'mon1', title: 'Patient monitor', desc: 'SpO₂, BP and ECG' },
       { key: 'icu1', title: 'Infusion pump', desc: 'Used with a nurse' }
     ],
-    mosaic: ['bed0', 'wc0', 'ox0', 'cpap', 'mon2', 'phy4']
+    mosaic: ['img36', 'img34', 'img35', 'img18', 'bed0', 'mon2']
   },
   {
     id: 'icu',
@@ -160,15 +211,15 @@ export const SERVICE_DETAILS = [
     title: 'ICU Setup at Home',
     shortTitle: 'ICU setup',
     subtitle: 'Doctor-led critical care',
-    imageKey: 'icu0',
-    cardImageKey: 'icu2',
+    imageKey: 'img06',
+    cardImageKey: 'img06',
     icon: 'pulse',
     description: 'Multi-parameter monitors, oxygen support, critical care nurses and doctor oversight for stable patients.',
     eyebrow: 'ICU setup at home',
     heroH1: 'ICU setup at home in Mumbai — doctor-led critical care, in a familiar place',
     heroLead: 'Monitoring, oxygen or ventilator support and ICU-trained nurses, planned with your treating doctor for medically stable patients.',
     chips: ['Itemised quote', 'ICU-trained nurses', 'Escalation protocol'],
-    mosaic: ['icu0', 'icu1', 'mon2', 'mon1', 'icu2', 'bed2']
+    mosaic: ['img16', 'img17', 'img19', 'img20', 'img06', 'bed2']
   }
 ];
 
@@ -181,7 +232,7 @@ export const AREA_DETAILS = {
     lead: 'Home nursing & caretakers across Bandra, Andheri, Juhu, Goregaon, Malad and Borivali.',
     localities: ['Bandra', 'Khar', 'Santacruz', 'Vile Parle', 'Andheri West', 'Andheri East', 'Lokhandwala', 'Versova', 'Goregaon', 'Malad', 'Kandivali', 'Borivali'],
     hospitals: ['Kokilaben Dhirubhai Ambani Hospital', 'Nanavati Max', 'Lilavati Hospital', 'Criticare Asia'],
-    imageKey: 'mum1',
+    imageKey: 'img02',
     metaDescription: 'Verified home nursing, caretakers, ICU setup, physiotherapy and medical equipment rental across Western Mumbai from Bandra to Borivali.'
   },
   'Central Mumbai': {
@@ -190,7 +241,7 @@ export const AREA_DETAILS = {
     lead: 'Trusted nursing care across Dadar, Parel, Sion, Ghatkopar, Powai, Chembur and Mulund.',
     localities: ['Dadar', 'Parel', 'Matunga', 'Sion', 'Kurla', 'Chembur', 'Ghatkopar', 'Vikhroli', 'Powai', 'Bhandup', 'Mulund'],
     hospitals: ['Hinduja Hospital', 'KEM Hospital', 'Fortis Mulund', 'Hiranandani Hospital Powai'],
-    imageKey: 'mum0',
+    imageKey: 'img02',
     metaDescription: 'Trusted nurses, caretakers, physiotherapy and medical equipment across Central Mumbai including Dadar, Sion, Ghatkopar, Powai, Chembur and Mulund.'
   },
   'Navi Mumbai': {
@@ -199,7 +250,7 @@ export const AREA_DETAILS = {
     lead: 'Home nursing in Vashi, Nerul, Kharghar, Panvel and across Navi Mumbai.',
     localities: ['Vashi', 'Nerul', 'Sanpada', 'Airoli', 'Kopar Khairane', 'Belapur CBD', 'Seawoods', 'Kharghar', 'Panvel'],
     hospitals: ['Apollo Hospital CBD', 'MGM Vashi', 'DY Patil Nerul', 'Fortis Vashi'],
-    imageKey: 'mum2',
+    imageKey: 'img02',
     metaDescription: 'Home healthcare services in Navi Mumbai: Vashi, Nerul, Kharghar, Airoli and Panvel. Qualified nurses and caretakers for elderly and post-surgery care.'
   }
 };
@@ -239,12 +290,13 @@ export const GUIDED_PROCESS_STEPS = [
 ];
 
 export const HOME_CAROUSEL_SLIDES = [
-  { key: 'bed0', title: 'Nursing at the bedside', desc: 'Post-surgery and long-term nursing, delivered at home.' },
-  { key: 'cg1', title: 'Dignified daily care', desc: 'Help with meals, mobility and everyday routines.' },
-  { key: 'phy1', title: 'Recovery & mobility', desc: 'Gentle exercises that help patients regain confidence.' },
-  { key: 'ox0', title: 'Respiratory support', desc: 'Oxygen and nebuliser medical equipment, set up and explained.' },
-  { key: 'icu2', title: 'Critical care at home', desc: 'ICU-trained nurses and monitoring for stable patients.' },
-  { key: 'fam0', title: 'Family, together', desc: 'Patients heal best among the people they love.' }
+  { key: 'img28', title: 'Nursing at the bedside', desc: 'Post-surgery and long-term nursing, delivered at home.' },
+  { key: 'img08', title: 'Dignified daily care', desc: 'Help with meals, mobility and everyday routines.' },
+  { key: 'img21', title: 'Recovery & mobility', desc: 'Gentle exercises that help patients regain confidence.' },
+  { key: 'img18', title: 'Respiratory support', desc: 'Oxygen and nebuliser medical equipment, set up and explained.' },
+  { key: 'img16', title: 'Critical care at home', desc: 'ICU-trained nurses and monitoring for stable patients.' },
+  { key: 'img03', title: 'Family, together', desc: 'Patients heal best among the people they love.' },
+  { key: 'img38', title: 'Connected from anywhere', desc: 'Video calls and regular updates keep family abroad close.' }
 ];
 
 export const HOME_PLANS = [

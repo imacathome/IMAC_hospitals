@@ -91,8 +91,8 @@ export default function IcuPage() {
 
           <div className="ph r43">
             <img
-              src={getImageUrl('icu1', 800)}
-              alt="Doctor and nurse with patient"
+              src={getImageUrl('img20', 800)}
+              alt="Doctor and nurse team round at home"
               loading="lazy"
             />
           </div>

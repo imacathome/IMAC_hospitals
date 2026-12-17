@@ -1,10 +1,12 @@
 import React from 'react';
+import '@/components/ServicesGrid/ServicesGrid.css';
 import '@/components/WhyChooseUs/WhyChooseUs.css';
 import InnerHero from '@/components/InnerHero';
 import PhotoMosaic from '@/components/PhotoMosaic';
 import CtaSection from '@/components/CtaSection';
 import JsonLd from '@/components/JsonLd';
 import { IconHeart, IconStar, IconShield, IconStethoscope, IconUsers } from '@/components/Icons';
+import { getImageUrl } from '@/data/siteData';
 
 export const metadata = {
   title: 'About Us — Compassionate Home Healthcare | IMAC At Home',
@@ -72,7 +74,7 @@ export default function AboutPage() {
         eyebrow="About IMAC At Home"
         title="Care that comes home"
         lead="IMAC At Home brings professional, compassionate healthcare to families in the comfort of their own homes — with verified caregivers, transparent pricing and a coordinator who stays accountable."
-        imageKey="n4"
+        imageKey="img05"
       />
 
       {/* Mission / Vision / Values */}
@@ -92,16 +94,56 @@ export default function AboutPage() {
         </div>
       </section>
 
+      {/* Our Team Section */}
+      <section className="sec mist">
+        <div className="w">
+          <div className="head c">
+            <span className="eyebrow">Our team</span>
+            <h2>Coordinated care led by clinicians</h2>
+          </div>
+
+          <div className="two">
+            <div className="card">
+              <div className="ph r169">
+                <img
+                  src={getImageUrl('img39', 900)}
+                  alt="IMAC At Home care team"
+                  loading="lazy"
+                />
+              </div>
+              <div className="body">
+                <h3>Verified Clinical &amp; Caregiving Team</h3>
+                <p>Registered nurses, trained caretakers, and physiotherapists supervised by our care managers.</p>
+              </div>
+            </div>
+
+            <div className="card">
+              <div className="ph r169">
+                <img
+                  src={getImageUrl('img40', 900)}
+                  alt="Care team planning patient recovery"
+                  loading="lazy"
+                />
+              </div>
+              <div className="body">
+                <h3>Structured Care Planning</h3>
+                <p>Every placement is planned around your doctor’s advice with clear daily coordination.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* Photo Mosaic */}
       <PhotoMosaic
-        imageKeys={['mn1', 'doc1', 'mn2', 'cg2', 'fam1', 'phy3']}
+        imageKeys={['img37', 'img41', 'img42', 'img43', 'img39', 'img40']}
         eyebrow="The people behind IMAC"
         title="Caregivers, nurses and doctors who care"
-        bgClass="mist"
+        bgClass="white"
       />
 
       {/* Our Standards */}
-      <section className="sec white">
+      <section className="sec mist">
         <div className="w">
           <div className="head c">
             <span className="eyebrow">Our standards</span>
