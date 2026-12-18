@@ -95,27 +95,6 @@ export default function TestimonialsSection({
             <h2>{title}</h2>
             <p>{subtitle}</p>
           </div>
-
-          {items.length > 1 && (
-            <div className="tsec-nav">
-              <button
-                type="button"
-                className="tsec-btn"
-                onClick={() => scrollTrack('left')}
-                aria-label="Previous customer testimonial"
-              >
-                <IconChevronLeft />
-              </button>
-              <button
-                type="button"
-                className="tsec-btn"
-                onClick={() => scrollTrack('right')}
-                aria-label="Next customer testimonial"
-              >
-                <IconChevronRight />
-              </button>
-            </div>
-          )}
         </div>
 
         <div className="tsec-feature ph r217">
@@ -125,6 +104,27 @@ export default function TestimonialsSection({
             loading="lazy"
           />
         </div>
+
+        {items.length > 1 && (
+          <div className="tsec-nav">
+            <button
+              type="button"
+              className="tsec-btn"
+              onClick={() => scrollTrack('left')}
+              aria-label="Previous customer testimonial"
+            >
+              <IconChevronLeft />
+            </button>
+            <button
+              type="button"
+              className="tsec-btn"
+              onClick={() => scrollTrack('right')}
+              aria-label="Next customer testimonial"
+            >
+              <IconChevronRight />
+            </button>
+          </div>
+        )}
 
         {items.length > 0 ? (
           <div className="tsec-track" ref={trackRef}>
