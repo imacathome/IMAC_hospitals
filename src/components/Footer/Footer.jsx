@@ -50,7 +50,7 @@ export default function Footer() {
 
         {/* Company */}
         <div>
-          <h4>Company</h4>
+          <h4>Others</h4>
           <Link href="/about">About us</Link>
           <Link href="/blog">Blog &amp; Guides</Link>
           <Link href="/grievance">Grievance</Link>

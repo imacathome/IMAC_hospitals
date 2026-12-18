@@ -116,7 +116,7 @@ export default function PrivacyPolicyPage() {
 
           <h2>1. Who is responsible for your data</h2>
           <p>
-            IMAC at Home is a sole proprietorship of Mr Kshitij Naik (GSTIN 27DJTPN6283F1ZI), Office No. 1008, 10th Floor, The Corporate Park, Sector 18, Sanpada, Vashi, Navi Mumbai 400705, Maharashtra. Under DPDP law we are the <strong>Data Fiduciary</strong> for the personal data described here. You can reach us about your data at{' '}
+            IMAC at Home is a sole proprietorship of Mr Kshitij Naik (GSTIN 27DJTPN6283F1ZI), The Corporate Park, Sector 18, Sanpada, Vashi, Navi Mumbai 400705, Maharashtra. Under DPDP law we are the <strong>Data Fiduciary</strong> for the personal data described here. You can reach us about your data at{' '}
             <a href="mailto:privacy@imacathome.co.in" style={{ color: 'var(--teal)', textDecoration: 'underline' }}>
               privacy@imacathome.co.in
             </a>{' '}
@@ -265,7 +265,7 @@ export default function PrivacyPolicyPage() {
 
           <h2>11. Grievance Officer</h2>
           <p>
-            Mr Kshitij Naik, Founder, IMAC at Home, Office No. 1008, 10th Floor, The Corporate Park, Sector 18, Sanpada, Vashi, Navi Mumbai 400705, Maharashtra. Email:{' '}
+            Mr Kshitij Naik, Founder, IMAC at Home, The Corporate Park, Sector 18, Sanpada, Vashi, Navi Mumbai 400705, Maharashtra. Email:{' '}
             <a href="mailto:privacy@imacathome.co.in" style={{ color: 'var(--teal)', textDecoration: 'underline' }}>
               privacy@imacathome.co.in
             </a>

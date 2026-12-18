@@ -23,7 +23,7 @@ export default function TermsConditionsPage() {
           <p style={{ marginTop: 8 }}>Last updated: December 16, 2026</p>
 
           <p style={{ marginTop: 18 }}>
-            These terms apply when you use www.imacathome.co.in or book services from IMAC at Home, a sole proprietorship of Mr Kshitij Naik, Office No. 1008, 10th Floor, The Corporate Park, Sector 18, Sanpada, Vashi, Navi Mumbai 400705, Maharashtra. By using the website or booking a service, you agree to these terms.
+            These terms apply when you use www.imacathome.co.in or book services from IMAC at Home, a sole proprietorship of Mr Kshitij Naik, The Corporate Park, Sector 18, Sanpada, Vashi, Navi Mumbai 400705, Maharashtra. By using the website or booking a service, you agree to these terms.
           </p>
 
           <h2>1. Our services</h2>

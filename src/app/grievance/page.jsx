@@ -16,7 +16,7 @@ const GRIEVANCE_DETAILS = [
   {
     label: 'Address',
     value:
-      'IMAC at Home, Office No. 1008, 10th Floor, The Corporate Park, Sector 18, Sanpada, Vashi, Navi Mumbai 400705, Maharashtra',
+      'IMAC at Home, The Corporate Park, Sector 18, Sanpada, Vashi, Navi Mumbai 400705, Maharashtra',
   },
   {
     label: 'Email',

@@ -365,12 +365,12 @@ export const FAQS = {
 };
 
 export const CONTACT_INFO = {
-  phone: '+917499786044',
-  phoneDisplay: '+91 7499 786 044',
+  phone: '022-4939 5444',
+  phoneDisplay: '022-4939 5444',
   whatsapp: '917499786044',
-  email: 'care@imacathome.com',
+  email: 'info@imacathome.co.in',
   hours: '24×7 Care Coordination Daily',
   serviceRegion: 'Mumbai Metropolitan Region (Western Mumbai, Central Mumbai, Navi Mumbai)',
   companyName: 'IMAC At Home',
-  websiteUrl: 'https://imacathome.com'
+  websiteUrl: 'https://imacathome.co.in'
 };
