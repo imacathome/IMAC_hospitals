@@ -20,7 +20,7 @@ export const metadata = {
     siteName: 'IMAC At Home',
     images: [
       {
-        url: 'https://imacathome.com/images/hero-nurse.jpg',
+        url: 'https://imacathome.com/images/site/01-hero-nurse-with-family.webp',
         width: 1200,
         height: 630,
         alt: 'IMAC At Home Healthcare Insights',

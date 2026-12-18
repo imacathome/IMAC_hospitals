@@ -1,48 +1,48 @@
-export const IMAGE_BASE_URL = 'https://img.magnific.com/free-photo/';
+export const IMAGE_BASE_URL = '';
 
 export const IMAGE_MAP = {
-  n1: 'realistic-scene-with-elderly-care-senior-people_23-2151231379.jpg',
-  n2: 'realistic-scene-with-health-worker-taking-care-elderly-patient_23-2151231388.jpg',
-  n3: 'realistic-scene-with-health-worker-taking-care-elderly-patient_23-2151231478.jpg',
-  n4: 'nurse-hospital-hallway-smiling-camera_23-2151983467.jpg',
-  n5: 'i-m-very-happy-be-able-walk-again-doctor_637285-11385.jpg',
-  n6: 'doctor-helping-patient-rehabilitation_23-2150321627.jpg',
-  n7: 'female-doctor-examining-sick-patient-with-stethoscope-while-male-doctor-analyzing-reports-hospital_662251-3015.jpg',
-  ox0: 'front-view-woman-using-nebulizer_23-2150535956.jpg',
-  ox1: 'side-view-woman-using-nebulizer_23-2150535954.jpg',
-  ox2: 'senior-man-with-respirator-hospital-bed_23-2149011215.jpg',
-  bed0: 'nurse-retirement-home-talking-with-old-lady-lying-hospital-bed-big-windows-with-bright-light-are_482257-20748.jpg',
-  bed1: 'medical-team-doing-consultation-with-sick-patient-bed-nursing-home-clinic-doctor-nurse-checking-healthcare-treatment-with-equipment-tools-checkup-visit-senior-woman_482257-41351.jpg',
-  bed2: 'nurses-are-well-good-taken-care-elderly-patients-hospital-bed-patients-medical-healthcare-concept_1150-21703.jpg',
-  bed3: 'medical-nurse-consulting-senior-woman-about-treatment-medicine-nursing-home-sick-aged-patient-laying-hospital-bed-while-talking-healthcare-assistant-rehabilitation_482257-38157.jpg',
-  cpap: 'happy-healthy-senior-man-wearing-cpap-mask-sleeping-smoothly-all-night-long_496169-1579.jpg',
-  wc0: 'lonely-elderly-woman-sitting-sad-feeling-wheelchair-garden-hospital_1150-4334.jpg',
-  wc1: 'lonely-elderly-woman-sitting-sad-feeling-wheelchair-garden-hospital_1150-4371.jpg',
-  mon0: 'medical-nurse-discussing-illness-treatment-with-hospitalized-sick-man_482257-10572.jpg',
-  mon1: 'medical-nurse-discussing-illness-treatment-with-hospitalized-sick-man-resting-bed-rehabilitation-therapy-hospital-ward_482257-2207.jpg',
-  mon2: 'close-up-sick-man-patient-resting-bed-while-doctor-putting-oxygen-mask_482257-8712.jpg',
-  icu0: 'woman-doctor-service-help-support-discussing-consulting-talk-senior-patient-holding-hands-meeting-health-medical-care-express-trust-concept-hospital-healthcare-medicine_657921-53.jpg',
-  icu1: 'doctor-nurse-using-oxygen-tube-mask-aged-patient-with-heavy-breathing-respiratory-problem-hospital-ward-medical-specialists-treating-ill-woman-hyperventilating-bed_482257-28304.jpg',
-  icu2: 'nurse-putting-oxygen-mask-patient_23-2149372299.jpg',
-  phy0: 'doctor-helping-patient-rehabilitation_23-2150321565.jpg',
-  phy1: 'doctor-helping-patient-rehabilitation_23-2150321571.jpg',
-  phy3: 'doctor-helping-patient-rehabilitation_23-2150321634.jpg',
-  phy4: 'medical-assistant-helping-patient-with-physiotherapy-exercises_23-2149071468.jpg',
-  mum0: 'mumbai-skyline-seen-from-marine-drive-south-mumbai_469504-11.jpg',
-  mum1: 'dadar-skyline-mumbai-india_469504-2.jpg',
-  mum2: 'urban-traffic-with-cityscape_1359-567.jpg',
-  fam0: 'grandfather-grandson-bonding-smartphone_23-2152006559.jpg',
-  fam1: 'happy-indian-couple-spending-time-together_53876-14534.jpg',
-  fam2: 'people-looking-picture-albums_23-2149444446.jpg',
-  doc0: 'portrait-mature-therapist-sitting-table-looking-camera_1098-18156.jpg',
-  doc1: 'indian-doctor-receives-patient-tells-him-about-results-tests-medicine-health_496169-2765.jpg',
-  mn0: 'nurse-preparing-consult_23-2149309930.jpg',
-  mn1: 'doctor-uniform-hand-mask-making-thumbs-up-smiling_114579-13369.jpg',
-  mn2: 'nurses-getting-ready-work-day_23-2149309977.jpg',
-  cg0: 'nurse-feeding-elderly-senior-man-eat-breakfast-nursing-home_554837-83.jpg',
-  cg1: 'happy-nurse-serving-elderly-senior-man-breakfast-bed-bedroom-nursing-home-thumb-up_554837-97.jpg',
-  cg2: 'nurse-assist-elderly-senior-man-eat-breakfast-drink-coffee-with-mug-hand-nursing-home_554837-199.jpg',
-  cg3: 'realistic-scene-with-elderly-care-senior-people_23-2151231527.jpg',
+  n1: '/images/site/01-hero-nurse-with-family.webp',
+  n2: '/images/site/07-help-with-walking.webp',
+  n3: '/images/site/04-hero-caregiver-welcomed-at-the-door.webp',
+  n4: '/images/site/15-nurse-visit-injection-at-home.webp',
+  n5: '/images/site/29-first-steps-after-coming-home.webp',
+  n6: '/images/site/21-leg-strengthening-exercise.webp',
+  n7: '/images/site/05-hero-doctor-and-nurse-team-at-home.webp',
+  ox0: '/images/site/18-oxygen-therapy-at-home.webp',
+  ox1: '/images/site/36-equipment-demonstration.webp',
+  ox2: '/images/site/35-oxygen-concentrator-delivery.webp',
+  bed0: '/images/site/34-hospital-bed-and-wheelchair-set-up.webp',
+  bed1: '/images/site/28-comfort-after-surgery.webp',
+  bed2: '/images/site/18-oxygen-therapy-at-home.webp',
+  bed3: '/images/site/32-palliative-comfort-care.webp',
+  cpap: '/images/site/18-oxygen-therapy-at-home.webp',
+  wc0: '/images/site/31-paralysis-care-wheelchair-outing.webp',
+  wc1: '/images/site/31-paralysis-care-wheelchair-outing.webp',
+  mon0: '/images/site/17-monitoring-vital-signs.webp',
+  mon1: '/images/site/17-monitoring-vital-signs.webp',
+  mon2: '/images/site/17-monitoring-vital-signs.webp',
+  icu0: '/images/site/16-home-icu-room.webp',
+  icu1: '/images/site/11-iv-drip-at-home.webp',
+  icu2: '/images/site/06-hero-24-hour-care-calm-night.webp',
+  phy0: '/images/site/21-leg-strengthening-exercise.webp',
+  phy1: '/images/site/22-stroke-rehabilitation-hand-exercises.webp',
+  phy3: '/images/site/23-knee-replacement-recovery-walker.webp',
+  phy4: '/images/site/24-back-and-neck-physiotherapy.webp',
+  mum0: '/images/site/02-hero-evening-tea-on-the-balcony.webp',
+  mum1: '/images/site/09-morning-walk-in-the-society-garden.webp',
+  mum2: '/images/site/33-nurse-visit-arrival.webp',
+  fam0: '/images/site/38-video-call-to-family-abroad.webp',
+  fam1: '/images/site/03-hero-three-generations-celebrate-recovery.webp',
+  fam2: '/images/site/46-testimonials-happy-family-with-their-caregiver.webp',
+  doc0: '/images/site/19-doctor-home-visit.webp',
+  doc1: '/images/site/20-doctor-and-nurse-team-round.webp',
+  mn0: '/images/site/39-about-us-our-team.webp',
+  mn1: '/images/site/42-careers-join-our-nursing-team.webp',
+  mn2: '/images/site/41-nurse-training-session.webp',
+  cg0: '/images/site/08-serving-a-home-cooked-meal.webp',
+  cg1: '/images/site/10-companionship-reading-the-newspaper.webp',
+  cg2: '/images/site/08-serving-a-home-cooked-meal.webp',
+  cg3: '/images/site/37-care-assessment-with-the-family.webp',
   img01: '/images/site/01-hero-nurse-with-family.webp',
   img02: '/images/site/02-hero-evening-tea-on-the-balcony.webp',
   img03: '/images/site/03-hero-three-generations-celebrate-recovery.webp',
@@ -93,15 +93,8 @@ export const IMAGE_MAP = {
   img49: '/images/site/49-blog-gentle-yoga-for-seniors.webp',
 };
 
-export function getImageUrl(key, width = 900) {
-  if (key === 'n1') {
-    return '/images/hero-nurse.jpg';
-  }
-  const mapped = IMAGE_MAP[key] || IMAGE_MAP.n1;
-  if (mapped.startsWith('/')) {
-    return mapped;
-  }
-  return `${IMAGE_BASE_URL}${mapped}?w=${width}`;
+export function getImageUrl(key) {
+  return IMAGE_MAP[key] || IMAGE_MAP.img01;
 }
 
 export const SERVICES = [
@@ -196,13 +189,13 @@ export const SERVICE_DETAILS = [
       { key: 'img35', title: 'Oxygen concentrator', desc: '5 L / 10 L options' },
       { key: 'img34', title: 'Hospital bed', desc: 'Manual, semi and fully electric' },
       { key: 'img18', title: 'BiPAP / CPAP', desc: 'Prescription required' },
-      { key: 'wc1', title: 'Wheelchair & walkers', desc: 'Standard and commode' },
-      { key: 'bed3', title: 'Air mattress', desc: 'Bedsore prevention' },
-      { key: 'ox1', title: 'Suction & nebuliser', desc: 'Respiratory support' },
-      { key: 'mon1', title: 'Patient monitor', desc: 'SpO₂, BP and ECG' },
-      { key: 'icu1', title: 'Infusion pump', desc: 'Used with a nurse' }
+      { key: 'img31', title: 'Wheelchair & walkers', desc: 'Standard and commode' },
+      { key: 'img32', title: 'Air mattress', desc: 'Bedsore prevention' },
+      { key: 'img36', title: 'Suction & nebuliser', desc: 'Respiratory support' },
+      { key: 'img17', title: 'Patient monitor', desc: 'SpO₂, BP and ECG' },
+      { key: 'img11', title: 'Infusion pump', desc: 'Used with a nurse' }
     ],
-    mosaic: ['img36', 'img34', 'img35', 'img18', 'bed0', 'mon2']
+    mosaic: ['img36', 'img34', 'img35', 'img18', 'img32', 'img17']
   },
   {
     id: 'icu',
@@ -219,7 +212,7 @@ export const SERVICE_DETAILS = [
     heroH1: 'ICU setup at home in Mumbai — doctor-led critical care, in a familiar place',
     heroLead: 'Monitoring, oxygen or ventilator support and ICU-trained nurses, planned with your treating doctor for medically stable patients.',
     chips: ['Itemised quote', 'ICU-trained nurses', 'Escalation protocol'],
-    mosaic: ['img16', 'img17', 'img19', 'img20', 'img06', 'bed2']
+    mosaic: ['img16', 'img17', 'img19', 'img20', 'img06', 'img18']
   }
 ];
 

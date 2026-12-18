@@ -34,15 +34,15 @@ export default function WhyChooseUs() {
         <div className="imgstack">
           <div className="ph r45">
             <img
-              src={getImageUrl('n2', 800)}
-              alt="Health worker taking care of elderly patient at home"
+              src={getImageUrl('img07')}
+              alt="Caregiver helping elderly patient walk safely at home"
               loading="lazy"
             />
           </div>
           <div className="ph r11">
             <img
-              src={getImageUrl('n5', 500)}
-              alt="Doctor helping senior patient walk again"
+              src={getImageUrl('img29')}
+              alt="Nurse helping senior patient take first steps at home"
               loading="lazy"
             />
           </div>

@@ -111,6 +111,27 @@ function markdownToSections(body = '') {
   return sections;
 }
 
+const WATERMARKED_BLOG_COVERS = {
+  'patient-attendant-vs-nurse-difference': '/images/site/33-nurse-visit-arrival.webp',
+  'icu-setup-at-home-complete-checklist': '/images/site/16-home-icu-room.webp',
+  'medical-equipment-rental-guide-mumbai': '/images/site/34-hospital-bed-and-wheelchair-set-up.webp',
+  '7-essential-things-to-consider-when-hiring-a-home-healthcare-professional': '/images/site/37-care-assessment-with-the-family.webp',
+  'preventing-bedsores-elderly-care-guide': '/images/site/32-palliative-comfort-care.webp',
+};
+
+function resolveCleanBlogCover(post) {
+  const raw = post?.coverImage || '';
+  const isWatermarked =
+    !raw ||
+    raw.includes('img.magnific.com') ||
+    raw.includes('hero-nurse.jpg') ||
+    /\/imac-blogs\/cover(NurseVsAttendant|HomeIcu|Equipment|HiringNurse|ElderlyCare)\.jpg/i.test(raw);
+  if (isWatermarked) {
+    return WATERMARKED_BLOG_COVERS[post?.slug] || '/images/site/01-hero-nurse-with-family.webp';
+  }
+  return raw;
+}
+
 /**
  * Normalize an IMAC-Backend BlogPost document into the UI shape.
  */
@@ -174,7 +195,7 @@ function normalizeBackendPost(post) {
     excerpt: post.excerpt || post.metaD || '',
     body: post.body || '',
     color: post.color || '#2F4164',
-    coverImage: post.coverImage || '/images/hero-nurse.jpg',
+    coverImage: resolveCleanBlogCover(post),
     coverImageAlt: post.coverImageAlt || post.title || 'IMAC At Home Healthcare Guide',
     author: authorObj,
     reviewer: post.reviewer?.name ? post.reviewer : null,
