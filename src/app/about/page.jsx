@@ -74,7 +74,7 @@ export default function AboutPage() {
         eyebrow="About IMAC At Home"
         title="Care that comes home"
         lead="IMAC At Home brings professional, compassionate healthcare to families in the comfort of their own homes — with verified caregivers, transparent pricing and a coordinator who stays accountable."
-        imageKey="img05"
+        imageKey="about_01"
       />
 
       {/* Mission / Vision / Values */}
@@ -106,7 +106,7 @@ export default function AboutPage() {
             <div className="card">
               <div className="ph r169">
                 <img
-                  src={getImageUrl('img39', 900)}
+                  src={getImageUrl('about_02')}
                   alt="IMAC At Home care team"
                   loading="lazy"
                 />
@@ -120,7 +120,7 @@ export default function AboutPage() {
             <div className="card">
               <div className="ph r169">
                 <img
-                  src={getImageUrl('img40', 900)}
+                  src={getImageUrl('about_03')}
                   alt="Care team planning patient recovery"
                   loading="lazy"
                 />
@@ -136,7 +136,7 @@ export default function AboutPage() {
 
       {/* Photo Mosaic */}
       <PhotoMosaic
-        imageKeys={['img37', 'img41', 'img42', 'img43', 'img39', 'img40']}
+        imageKeys={['about_04', 'about_05', 'about_06', 'about_07', 'about_08', 'about_09']}
         eyebrow="The people behind IMAC"
         title="Caregivers, nurses and doctors who care"
         bgClass="white"

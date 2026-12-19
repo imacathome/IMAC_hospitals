@@ -20,9 +20,9 @@ export const metadata = {
     siteName: 'IMAC At Home',
     images: [
       {
-        url: 'https://imacathome.com/images/site/01-hero-nurse-with-family.webp',
-        width: 1200,
-        height: 630,
+        url: 'https://res.cloudinary.com/inmbpem1/image/upload/v1797661115/imac-blogs/coverNurseVsAttendant.jpg',
+        width: 1024,
+        height: 735,
         alt: 'IMAC At Home Healthcare Insights',
       },
     ],

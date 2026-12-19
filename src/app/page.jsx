@@ -54,7 +54,7 @@ export default async function HomePage() {
       <WhyChooseUs />
 
       <PhotoMosaic
-        imageKeys={['img28', 'img22', 'img24', 'img03', 'img38', 'img21']}
+        imageKeys={['home_08', 'home_09', 'home_10', 'home_11', 'home_12', 'home_13']}
         eyebrow="Compassionate care, at home"
         title="Every need, under one roof"
         bgClass="mist"
@@ -88,7 +88,7 @@ export default async function HomePage() {
         <div className="w">
           <div className="ph r217 banner">
             <img
-              src={getImageUrl('img02', 1200)}
+              src={getImageUrl('home_19')}
               alt="Family enjoying evening tea at home - IMAC coverage area"
               loading="lazy"
             />

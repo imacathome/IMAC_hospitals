@@ -99,7 +99,7 @@ export default function TestimonialsSection({
 
         <div className="tsec-feature ph r217">
           <img
-            src={getImageUrl('img46')}
+            src={getImageUrl('home_18')}
             alt="Happy family with their IMAC At Home caregiver"
             loading="lazy"
           />

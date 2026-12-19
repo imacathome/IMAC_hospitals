@@ -56,7 +56,7 @@ export default function Hero() {
         <div className="heroimg">
           <div className="ph">
             <Image
-              src={getImageUrl('img01')}
+              src={getImageUrl('home_01')}
               alt="IMAC At Home nurse with family"
               fill
               priority
