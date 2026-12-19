@@ -73,6 +73,7 @@
 /* ---- Tablet Portrait: 601px – 768px ---- */
 @media (max-width: 768px) {
   .plan { padding: 22px; border-radius: 16px; }
+  .plan.hl { margin-top: 14px; }
   .plan p  { font-size: 14px; }
   .plan ul { font-size: 14px; gap: 8px; margin-bottom: 20px; }
 }

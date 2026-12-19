@@ -172,6 +172,10 @@
   .tsec-head {
     margin-bottom: 28px;
   }
+  .tsec-feature.r217 {
+    aspect-ratio: 16 / 9;
+    border-radius: 14px;
+  }
   .tsec-nav {
     justify-content: flex-start;
     margin-bottom: 16px;
