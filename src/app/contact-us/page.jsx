@@ -125,9 +125,6 @@ export default function ContactPage() {
                 <div>
                   The Corporate Park, Sanpada, Sector 18, Vashi, Navi Mumbai, Maharashtra 400703
                 </div>
-                <div style={{ marginTop: 6, fontSize: 14, color: 'var(--teal)', fontWeight: 600 }}>
-                  GSTIN: 27DJTPN6283F1ZI
-                </div>
               </div>
             </div>
 
