@@ -60,12 +60,11 @@ export default async function HomePage() {
         bgClass="mist"
       />
 
-      <StepsSection />
       {guidedSection?.visible !== false && (
         <StepsSection
           variant="dark"
-          eyebrow={guidedSection?.eyebrow || 'A simple, guided process'}
-          title={guidedSection?.heading || 'How IMAC At Home Works'}
+          eyebrow={guidedSection?.eyebrow || 'How it works'}
+          title={guidedSection?.heading || 'Care starts in four simple steps'}
           customSteps={guidedSteps}
         />
       )}

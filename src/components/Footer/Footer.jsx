@@ -63,7 +63,7 @@ export default function Footer() {
       </div>
 
       <div className="w fb">
-        <span>© {new Date().getFullYear()} IMAC at Home, an initiative by Tipon Trade and Hospitality LLP</span>
+        <span>© {new Date().getFullYear()} IMAC AT HOME. All rights reserved.</span>
         <span>Mumbai Metropolitan Region · Western Mumbai · Central Mumbai · Navi Mumbai</span>
       </div>
 

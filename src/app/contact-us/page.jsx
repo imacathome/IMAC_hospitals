@@ -120,7 +120,7 @@ export default function ContactPage() {
               <IconPin style={{ color: 'var(--turq)', flexShrink: 0, marginTop: 3 }} />
               <div>
                 <div style={{ fontWeight: 600, color: 'var(--forest)' }}>
-                  Tipon Trade and Hospitality LLP
+                  IMAC AT HOME
                 </div>
                 <div>
                   The Corporate Park, Sanpada, Sector 18, Vashi, Navi Mumbai, Maharashtra 400703

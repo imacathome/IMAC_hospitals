@@ -111,6 +111,29 @@ function markdownToSections(body = '') {
   return sections;
 }
 
+const FEMALE_NAME_HINTS = [
+  'priya', 'ananya', 'meenakshi', 'neha', 'sneha', 'pooja', 'kavita', 'kavya',
+  'sunita', 'asha', 'divya', 'shreya', 'nisha', 'ritu', 'sonal', 'aditi', 'swati',
+  'radha', 'meera', 'anita', 'geeta', 'lata', 'sita', 'naina', 'anjali', 'rashmi',
+  'bhavna', 'shilpa', 'pallavi', 'deepika', 'jyoti', 'komal', 'lakshmi', 'madhu',
+  'mamta', 'manisha', 'maya', 'padma', 'preeti', 'rani', 'rekha', 'roshni', 'ruchi',
+  'sakshi', 'sarika', 'seema', 'shikha', 'shobha', 'simran', 'smriti', 'sonali',
+  'sonia', 'suman', 'sujata', 'sushma', 'tanvi', 'vandana', 'varsha', 'vidya',
+  'aparna', 'mrs', 'ms', 'miss',
+];
+
+function resolveAuthorAvatar(authorName = '', rawAvatar = '') {
+  if (
+    rawAvatar === '/images/avatars/avatar-female.svg' ||
+    rawAvatar === '/images/avatars/avatar-male.svg'
+  ) {
+    return rawAvatar;
+  }
+  const normalized = String(authorName || '').toLowerCase();
+  const isFemale = FEMALE_NAME_HINTS.some((hint) => new RegExp(`\\b${hint}\\b`, 'i').test(normalized));
+  return isFemale ? '/images/avatars/avatar-female.svg' : '/images/avatars/avatar-male.svg';
+}
+
 /**
  * Normalize an IMAC-Backend BlogPost document into the UI shape.
  */
@@ -135,20 +158,24 @@ function normalizeBackendPost(post) {
   const parsedMdTable = !hasValidTable && post.body ? extractMarkdownTable(post.body) : null;
   const resolvedTableData = hasValidTable ? post.tableData : parsedMdTable;
 
+  const authorName =
+    post.authorProfile?.name ||
+    (typeof post.author === 'object' ? post.author?.name : post.author) ||
+    'IMAC Clinical Team';
+
+  const rawAvatar =
+    post.authorProfile?.avatar ||
+    (typeof post.author === 'object' ? post.author?.avatar : '') ||
+    post.authorAvatar ||
+    '';
+
   const authorObj = {
-    name:
-      post.authorProfile?.name ||
-      (typeof post.author === 'object' ? post.author?.name : post.author) ||
-      'IMAC Clinical Team',
+    name: authorName,
     role:
       post.authorProfile?.role ||
       (typeof post.author === 'object' ? post.author?.role : '') ||
       'Home Healthcare Editorial',
-    avatar:
-      post.authorProfile?.avatar ||
-      (typeof post.author === 'object' ? post.author?.avatar : '') ||
-      post.authorAvatar ||
-      null,
+    avatar: resolveAuthorAvatar(authorName, rawAvatar),
     bio:
       post.authorProfile?.bio ||
       (typeof post.author === 'object' ? post.author?.bio : '') ||
