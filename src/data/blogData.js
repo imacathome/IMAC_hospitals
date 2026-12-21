@@ -111,27 +111,8 @@ function markdownToSections(body = '') {
   return sections;
 }
 
-const FEMALE_NAME_HINTS = [
-  'priya', 'ananya', 'meenakshi', 'neha', 'sneha', 'pooja', 'kavita', 'kavya',
-  'sunita', 'asha', 'divya', 'shreya', 'nisha', 'ritu', 'sonal', 'aditi', 'swati',
-  'radha', 'meera', 'anita', 'geeta', 'lata', 'sita', 'naina', 'anjali', 'rashmi',
-  'bhavna', 'shilpa', 'pallavi', 'deepika', 'jyoti', 'komal', 'lakshmi', 'madhu',
-  'mamta', 'manisha', 'maya', 'padma', 'preeti', 'rani', 'rekha', 'roshni', 'ruchi',
-  'sakshi', 'sarika', 'seema', 'shikha', 'shobha', 'simran', 'smriti', 'sonali',
-  'sonia', 'suman', 'sujata', 'sushma', 'tanvi', 'vandana', 'varsha', 'vidya',
-  'aparna', 'mrs', 'ms', 'miss',
-];
-
-function resolveAuthorAvatar(authorName = '', rawAvatar = '') {
-  if (
-    rawAvatar === '/images/avatars/avatar-female.svg' ||
-    rawAvatar === '/images/avatars/avatar-male.svg'
-  ) {
-    return rawAvatar;
-  }
-  const normalized = String(authorName || '').toLowerCase();
-  const isFemale = FEMALE_NAME_HINTS.some((hint) => new RegExp(`\\b${hint}\\b`, 'i').test(normalized));
-  return isFemale ? '/images/avatars/avatar-female.svg' : '/images/avatars/avatar-male.svg';
+function resolveAuthorAvatar(rawAvatar = '') {
+  return rawAvatar || '';
 }
 
 /**
@@ -175,7 +156,7 @@ function normalizeBackendPost(post) {
       post.authorProfile?.role ||
       (typeof post.author === 'object' ? post.author?.role : '') ||
       'Home Healthcare Editorial',
-    avatar: resolveAuthorAvatar(authorName, rawAvatar),
+    avatar: resolveAuthorAvatar(rawAvatar),
     bio:
       post.authorProfile?.bio ||
       (typeof post.author === 'object' ? post.author?.bio : '') ||
@@ -201,9 +182,7 @@ function normalizeBackendPost(post) {
     excerpt: post.excerpt || post.metaD || '',
     body: post.body || '',
     color: post.color || '#2F4164',
-    coverImage:
-      post.coverImage ||
-      'https://res.cloudinary.com/inmbpem1/image/upload/v1797661115/imac-blogs/coverNurseVsAttendant.jpg',
+    coverImage: post.coverImage || '',
     coverImageAlt: post.coverImageAlt || post.title || 'IMAC At Home Healthcare Guide',
     author: authorObj,
     reviewer: post.reviewer?.name ? post.reviewer : null,

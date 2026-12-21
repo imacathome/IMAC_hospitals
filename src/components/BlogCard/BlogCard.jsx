@@ -10,14 +10,19 @@ export default function BlogCard({ post, featured = false }) {
   return (
     <article className={`blog-card ${featured ? 'featured' : ''}`}>
       <Link href={`/blog/${post.slug}`} className="blog-card-thumb-link" aria-label={post.title}>
-        <div className="blog-card-thumb">
-          <Image
-            src={post.coverImage}
-            alt={post.coverImageAlt || post.title}
-            fill
-            sizes={featured ? '(max-width: 900px) 100vw, 600px' : '(max-width: 900px) 100vw, 380px'}
-            style={{ objectFit: 'cover' }}
-          />
+        <div
+          className="blog-card-thumb"
+          style={!post.coverImage ? { background: post.color || '#2F4164' } : undefined}
+        >
+          {post.coverImage ? (
+            <Image
+              src={post.coverImage}
+              alt={post.coverImageAlt || post.title}
+              fill
+              sizes={featured ? '(max-width: 900px) 100vw, 600px' : '(max-width: 900px) 100vw, 380px'}
+              style={{ objectFit: 'cover' }}
+            />
+          ) : null}
         </div>
       </Link>
 

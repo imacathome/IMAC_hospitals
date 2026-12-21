@@ -70,20 +70,24 @@ export async function generateMetadata({ params }) {
       publishedTime: post.isoDate || post.publishDate,
       modifiedTime: post.updatedDate,
       authors: [post.author?.name],
-      images: [
-        {
-          url: post.coverImage,
-          width: 1200,
-          height: 630,
-          alt: post.coverImageAlt || post.title,
-        },
-      ],
+      ...(post.coverImage
+        ? {
+            images: [
+              {
+                url: post.coverImage,
+                width: 1200,
+                height: 630,
+                alt: post.coverImageAlt || post.title,
+              },
+            ],
+          }
+        : {}),
     },
     twitter: {
       card: 'summary_large_image',
       title: metaTitle,
       description: metaDescription,
-      images: [post.coverImage],
+      ...(post.coverImage ? { images: [post.coverImage] } : {}),
     },
   };
 }
@@ -105,7 +109,7 @@ export default async function SingleBlogPage({ params }) {
     '@type': 'BlogPosting',
     headline: post.title,
     description: post.excerpt,
-    image: post.coverImage,
+    ...(post.coverImage ? { image: post.coverImage } : {}),
     datePublished: post.isoDate || post.publishDate,
     dateModified: post.updatedDate || post.isoDate || post.publishDate,
     mainEntityOfPage: {
@@ -230,23 +234,25 @@ export default async function SingleBlogPage({ params }) {
         </header>
 
         {/* Featured Image */}
-        <div className="w blog-narrow single-blog-featured-img-wrap">
-          <div className="single-blog-featured-img">
-            <Image
-              src={post.coverImage}
-              alt={post.coverImageAlt || post.title}
-              fill
-              priority
-              sizes="(max-width: 900px) 100vw, 860px"
-              style={{ objectFit: 'cover' }}
-            />
+        {post.coverImage ? (
+          <div className="w blog-narrow single-blog-featured-img-wrap">
+            <div className="single-blog-featured-img">
+              <Image
+                src={post.coverImage}
+                alt={post.coverImageAlt || post.title}
+                fill
+                priority
+                sizes="(max-width: 900px) 100vw, 860px"
+                style={{ objectFit: 'cover' }}
+              />
+            </div>
+            {post.coverImageAlt && (
+              <figcaption className="single-blog-img-caption">
+                {post.coverImageAlt}
+              </figcaption>
+            )}
           </div>
-          {post.coverImageAlt && (
-            <figcaption className="single-blog-img-caption">
-              {post.coverImageAlt}
-            </figcaption>
-          )}
-        </div>
+        ) : null}
 
         {/* Article Body Content */}
         <div className="w blog-narrow single-blog-content-container">

@@ -7,29 +7,38 @@ import './blog.css';
 
 export const dynamic = 'force-dynamic';
 
-export const metadata = {
-  title: 'Healthcare & Caregiving Blog | IMAC At Home Mumbai',
-  description: 'Expert clinical guides, elderly care protocols, home ICU setups, and patient attendant tips written by healthcare specialists in Mumbai.',
-  alternates: {
-    canonical: 'https://imacathome.com/blog',
-  },
-  openGraph: {
-    title: 'Healthcare & Caregiving Blog | IMAC At Home',
-    description: 'Expert home healthcare guides, elderly assistance tips, and clinical advice.',
-    url: 'https://imacathome.com/blog',
-    siteName: 'IMAC At Home',
-    images: [
-      {
-        url: 'https://res.cloudinary.com/inmbpem1/image/upload/v1797661115/imac-blogs/coverNurseVsAttendant.jpg',
-        width: 1024,
-        height: 735,
-        alt: 'IMAC At Home Healthcare Insights',
-      },
-    ],
-    locale: 'en_IN',
-    type: 'website',
-  },
-};
+export async function generateMetadata() {
+  const posts = await getBlogPosts();
+  const featured = posts.find((p) => p.featured && p.coverImage) || posts.find((p) => p.coverImage);
+
+  return {
+    title: 'Healthcare & Caregiving Blog | IMAC At Home Mumbai',
+    description: 'Expert clinical guides, elderly care protocols, home ICU setups, and patient attendant tips written by healthcare specialists in Mumbai.',
+    alternates: {
+      canonical: 'https://imacathome.com/blog',
+    },
+    openGraph: {
+      title: 'Healthcare & Caregiving Blog | IMAC At Home',
+      description: 'Expert home healthcare guides, elderly assistance tips, and clinical advice.',
+      url: 'https://imacathome.com/blog',
+      siteName: 'IMAC At Home',
+      ...(featured?.coverImage
+        ? {
+            images: [
+              {
+                url: featured.coverImage,
+                width: 1024,
+                height: 735,
+                alt: featured.coverImageAlt || 'IMAC At Home Healthcare Insights',
+              },
+            ],
+          }
+        : {}),
+      locale: 'en_IN',
+      type: 'website',
+    },
+  };
+}
 
 export default async function BlogIndexPage({ searchParams }) {
   const resolvedParams = searchParams ? await searchParams : {};
