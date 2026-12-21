@@ -20,7 +20,7 @@ export default function PlansSection({
           <p>Transparent, upfront pricing. Your coordinator shares an exact quote after a free assessment.</p>
         </div>
 
-        <div className="grid g3">
+        <div className="grid g3 plans-grid">
           {plansToRender.map((plan, i) => {
             const isHighlighted = plan.isFeatured || (plansToRender.length === 3 && i === 1);
 
@@ -49,7 +49,7 @@ export default function PlansSection({
 
                 <Link
                   href="/contact-us"
-                  className={`btn ${isHighlighted ? 'p' : 's'}`}
+                  className="btn s"
                 >
                   Get a quote
                 </Link>

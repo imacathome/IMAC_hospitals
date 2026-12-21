@@ -1,23 +1,71 @@
 /* Pricing Plans Section */
 .plan {
   background: #fff;
+  color: var(--char);
   border-radius: var(--r);
   border: 1px solid var(--line);
   padding: 30px;
   display: flex;
   flex-direction: column;
   position: relative;
+  transition: transform 0.28s ease, box-shadow 0.28s ease, border-color 0.28s ease, background-color 0.28s ease, color 0.28s ease;
 }
 
-.plan.hl {
+.plan h3,
+.plan p,
+.plan li svg.i,
+.quote,
+.plan .btn {
+  transition: color 0.25s ease, background-color 0.25s ease, border-color 0.25s ease, transform 0.2s ease;
+}
+
+/* Active (middle card by default) & Hovered/Focused card */
+.plan:hover,
+.plan:focus-within,
+.plans-grid:not(:has(.plan:not(.hl):hover)):not(:has(.plan:not(.hl):focus-within)) .plan.hl {
   background: var(--forest);
   color: var(--ivory);
+  border-color: var(--forest);
   transform: translateY(-10px);
   box-shadow: var(--sh);
 }
 
-.plan.hl h3 { color: #fff; }
-.plan.hl p  { color: #d6e2dc; }
+.plan:hover h3,
+.plan:focus-within h3,
+.plans-grid:not(:has(.plan:not(.hl):hover)):not(:has(.plan:not(.hl):focus-within)) .plan.hl h3 {
+  color: #fff;
+}
+
+.plan:hover p,
+.plan:focus-within p,
+.plans-grid:not(:has(.plan:not(.hl):hover)):not(:has(.plan:not(.hl):focus-within)) .plan.hl p {
+  color: #d6e2dc;
+}
+
+.plan:hover li svg.i,
+.plan:focus-within li svg.i,
+.plans-grid:not(:has(.plan:not(.hl):hover)):not(:has(.plan:not(.hl):focus-within)) .plan.hl li svg.i {
+  color: var(--ochre);
+}
+
+.plan:hover .quote,
+.plan:focus-within .quote,
+.plans-grid:not(:has(.plan:not(.hl):hover)):not(:has(.plan:not(.hl):focus-within)) .plan.hl .quote {
+  color: var(--ochre);
+}
+
+.plan:hover .btn,
+.plan:focus-within .btn,
+.plans-grid:not(:has(.plan:not(.hl):hover)):not(:has(.plan:not(.hl):focus-within)) .plan.hl .btn {
+  background: var(--ochre);
+  color: var(--forest);
+  border-color: var(--ochre);
+}
+
+.plan .btn:hover {
+  background: var(--ochre-hover);
+  box-shadow: 0 10px 24px -10px rgba(191,161,97,.9);
+}
 
 .plan .pill {
   position: absolute;
@@ -28,6 +76,13 @@
   font: 600 12px var(--font-poppins), sans-serif;
   border-radius: 999px;
   padding: 5px 14px;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+.plans-grid:has(.plan:not(.hl):hover) .plan.hl .pill,
+.plans-grid:has(.plan:not(.hl):focus-within) .plan.hl .pill {
+  background: var(--forest);
+  color: var(--ivory);
 }
 
 .plan p {
@@ -59,14 +114,18 @@
   flex-shrink: 0;
 }
 
-.plan.hl li svg.i { color: var(--ochre); }
 .plan .btn { margin-top: auto; justify-content: center; }
 .quote { font: 600 15px var(--font-poppins), sans-serif; color: var(--forest); margin: 4px 0 14px; }
-.plan.hl .quote { color: var(--ochre); }
 
 /* ---- Tablet: 769px – 900px ---- */
 @media (max-width: 900px) {
-  .plan.hl { transform: none; }
+  .plans-grid:not(:has(.plan:not(.hl):hover)):not(:has(.plan:not(.hl):focus-within)) .plan.hl {
+    transform: none;
+  }
+  .plan:hover,
+  .plan:focus-within {
+    transform: translateY(-6px);
+  }
   .plan { padding: 26px; }
 }
 

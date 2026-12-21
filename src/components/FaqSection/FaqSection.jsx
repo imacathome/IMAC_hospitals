@@ -1,6 +1,6 @@
 'use client';
 
-import React from 'react';
+import React, { useState } from 'react';
 import './FaqSection.css';
 
 export default function FaqSection({
@@ -9,6 +9,8 @@ export default function FaqSection({
   eyebrow = 'FAQ',
   bgClass = 'mist'
 }) {
+  const [openIndex, setOpenIndex] = useState(null);
+
   return (
     <section className={`sec ${bgClass}`}>
       <div className="w" style={{ maxWidth: 860 }}>
@@ -19,8 +21,15 @@ export default function FaqSection({
 
         <div>
           {items.map((item, idx) => (
-            <details key={idx} className="faq">
-              <summary>{item.q}</summary>
+            <details key={idx} className="faq" open={openIndex === idx}>
+              <summary
+                onClick={(e) => {
+                  e.preventDefault();
+                  setOpenIndex((prev) => (prev === idx ? null : idx));
+                }}
+              >
+                {item.q}
+              </summary>
               <p>{item.a}</p>
             </details>
           ))}
