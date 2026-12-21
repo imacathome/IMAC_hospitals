@@ -9,6 +9,7 @@ import PhotoMosaic from '@/components/PhotoMosaic';
 import FaqSection from '@/components/FaqSection';
 import CtaSection from '@/components/CtaSection';
 import { IconPin, IconClock, IconHeart, IconCheck, IconPhone, IconChat, IconArrowRight, IconStethoscope, IconUsers, IconBed, IconPulse } from '@/components/Icons';
+import { CallNowButton } from '@/components/CallModal';
 import { AREAS, AREA_DETAILS, CONTACT_INFO, FAQS, getImageUrl } from '@/data/siteData';
 
 export default function AreaHubPage() {
@@ -42,10 +43,10 @@ export default function AreaHubPage() {
             <p className="lead">{areaData.lead}</p>
 
             <div style={{ display: 'flex', gap: 14, flexWrap: 'wrap' }}>
-              <Link href="/contact-us" className="btn p">
+              <CallNowButton className="btn p" area={selectedArea} trigger="Areas Page Call Now">
                 <IconPhone />
                 Call now
-              </Link>
+              </CallNowButton>
               <a
                 href={`https://wa.me/${CONTACT_INFO.whatsapp}`}
                 target="_blank"

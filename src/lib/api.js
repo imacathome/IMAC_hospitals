@@ -47,6 +47,14 @@ export async function submitPublicLead(payload) {
   });
 }
 
+export async function triggerExotelCall(payload) {
+  return publicFetch("/api/public/exotel/click-to-call", {
+    method: "POST",
+    body: payload,
+    timeoutMs: 25000,
+  });
+}
+
 export async function fetchPublicSiteData() {
   try {
     const res = await publicFetch("/api/public/site-data", { timeoutMs: 8000 });

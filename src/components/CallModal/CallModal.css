@@ -1,0 +1,122 @@
+.exotel-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 1200;
+  background: rgba(15, 29, 23, 0.58);
+  backdrop-filter: blur(4px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.exotel-modal-card {
+  position: relative;
+  width: 100%;
+  max-width: 460px;
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 28px;
+  box-shadow: 0 24px 64px rgba(15, 29, 23, 0.25);
+  border: 1px solid var(--line, #e4ebe7);
+}
+
+.exotel-modal-close {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  width: 34px;
+  height: 34px;
+  border-radius: 999px;
+  border: 1px solid var(--line, #e4ebe7);
+  background: #f6f8f7;
+  color: var(--forest, #154734);
+  font-size: 18px;
+  line-height: 1;
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+}
+
+.exotel-modal-close:hover {
+  background: #e9efec;
+}
+
+.exotel-modal-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font: 600 11.5px var(--font-poppins), sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--turq, #178578);
+  background: #eef7f5;
+  padding: 5px 11px;
+  border-radius: 999px;
+  margin-bottom: 12px;
+}
+
+.exotel-modal-card h3 {
+  font-size: 21px;
+  line-height: 1.3;
+  color: var(--forest, #154734);
+  margin: 0 0 6px;
+}
+
+.exotel-modal-sub {
+  font-size: 14px;
+  line-height: 1.5;
+  color: #55605a;
+  margin: 0 0 18px;
+}
+
+.exotel-modal-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.exotel-modal-row2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.exotel-modal-footer {
+  margin-top: 14px;
+  padding-top: 14px;
+  border-top: 1px solid var(--line, #e4ebe7);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  font-size: 13px;
+  color: #55605a;
+}
+
+.exotel-direct-dial {
+  color: var(--forest, #154734);
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+.exotel-success-box {
+  background: #eef7f5;
+  border: 1px solid #bfe3dc;
+  border-radius: 12px;
+  padding: 16px;
+  color: var(--forest, #154734);
+  font-size: 14px;
+  line-height: 1.55;
+  margin-bottom: 12px;
+}
+
+@media (max-width: 520px) {
+  .exotel-modal-card {
+    padding: 22px 18px;
+  }
+  .exotel-modal-row2 {
+    grid-template-columns: 1fr;
+  }
+}

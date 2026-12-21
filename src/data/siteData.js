@@ -351,8 +351,10 @@ export const FAQS = {
 };
 
 export const CONTACT_INFO = {
-  phone: '022-4939 5444',
-  phoneDisplay: '022-4939 5444',
+  phone: '02249345444',
+  phoneDisplay: '022-4934 5444',
+  exotelRaw: '02249345444',
+  exotelPhone: '022-4934 5444',
   whatsapp: '917499786044',
   email: 'info@imacathome.co.in',
   hours: '24×7 Care Coordination Daily',

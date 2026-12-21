@@ -1,8 +1,8 @@
 import React from 'react';
-import Link from 'next/link';
 import Image from 'next/image';
 import './Hero.css';
 import { IconPhone, IconChat, IconShield, IconClock, IconHeart, IconUsers } from '@/components/Icons';
+import { CallNowButton } from '@/components/CallModal';
 import { CONTACT_INFO, getImageUrl } from '@/data/siteData';
 
 export default function Hero() {
@@ -22,10 +22,10 @@ export default function Hero() {
           </p>
 
           <div style={{ display: 'flex', gap: 14, flexWrap: 'wrap' }}>
-            <Link href="/contact-us" className="btn p">
+            <CallNowButton className="btn p" trigger="Home Hero Call Now">
               <IconPhone />
               Call now
-            </Link>
+            </CallNowButton>
             <a
               href={`https://wa.me/${CONTACT_INFO.whatsapp}?text=Hello%20IMAC%20Care%20Team`}
               target="_blank"

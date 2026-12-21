@@ -2,6 +2,7 @@ import React from 'react';
 import Link from 'next/link';
 import './InnerHero.css';
 import { IconPhone, IconChat, IconCheck } from '@/components/Icons';
+import { CallNowButton } from '@/components/CallModal';
 import { getImageUrl, CONTACT_INFO } from '@/data/siteData';
 
 export default function InnerHero({
@@ -35,10 +36,10 @@ export default function InnerHero({
           <p className="lead">{lead}</p>
 
           <div style={{ display: 'flex', gap: 14, flexWrap: 'wrap' }}>
-            <Link href="/contact-us" className="btn p">
+            <CallNowButton className="btn p" trigger={`${eyebrow || title || 'Page'} Hero Call Now`}>
               <IconPhone />
               Call now
-            </Link>
+            </CallNowButton>
             <a
               href={`https://wa.me/${CONTACT_INFO.whatsapp}?text=Hello%20IMAC%20Care%20Team`}
               target="_blank"
