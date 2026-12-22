@@ -5,7 +5,6 @@ import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import MobileActionBar from '@/components/MobileActionBar';
 import { ToastProvider } from '@/components/Toast';
-import { CallModalProvider } from '@/components/CallModal';
 import JsonLd from '@/components/JsonLd';
 
 const poppins = Poppins({
@@ -98,16 +97,14 @@ export default function RootLayout({ children }) {
       </head>
       <body>
         <ToastProvider>
-          <CallModalProvider>
-            <div className="frame">
-              <Header />
-              <main id="main-content">
-                {children}
-              </main>
-              <Footer />
-              <MobileActionBar />
-            </div>
-          </CallModalProvider>
+          <div className="frame">
+            <Header />
+            <main id="main-content">
+              {children}
+            </main>
+            <Footer />
+            <MobileActionBar />
+          </div>
         </ToastProvider>
       </body>
     </html>

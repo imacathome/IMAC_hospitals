@@ -1,7 +1,6 @@
 import React from 'react';
 import './CtaSection.css';
 import { IconPhone, IconChat } from '@/components/Icons';
-import { CallNowButton } from '@/components/CallModal';
 import { CONTACT_INFO } from '@/data/siteData';
 
 export default function CtaSection({
@@ -18,10 +17,10 @@ export default function CtaSection({
           </div>
 
           <div className="btns">
-            <CallNowButton className="btn p" trigger="Bottom CTA Call Now">
+            <a href={`tel:${CONTACT_INFO.phone}`} className="btn p">
               <IconPhone />
               Call now
-            </CallNowButton>
+            </a>
             <a
               href={`https://wa.me/${CONTACT_INFO.whatsapp}?text=Hello%20IMAC%20Care%20Coordinator`}
               target="_blank"

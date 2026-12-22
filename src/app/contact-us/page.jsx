@@ -3,7 +3,6 @@ import Link from 'next/link';
 import InnerHero from '@/components/InnerHero';
 import CallbackForm from '@/components/CallbackForm';
 import { IconPhone, IconChat, IconMail, IconClock, IconPin } from '@/components/Icons';
-import { CallNowButton } from '@/components/CallModal';
 import { CONTACT_INFO, getImageUrl } from '@/data/siteData';
 
 export const metadata = {
@@ -20,7 +19,7 @@ export default function ContactPage() {
       icon: <IconPhone />,
       title: 'Call us',
       desc: 'Speak to a coordinator',
-      isCallModal: true,
+      href: `tel:${CONTACT_INFO.phone}`
     },
     {
       icon: <IconChat />,
@@ -71,15 +70,7 @@ export default function ContactPage() {
                 </div>
                 <h3>{card.title}</h3>
                 <p>{card.desc}</p>
-                {card.isCallModal ? (
-                  <CallNowButton
-                    className="link"
-                    style={{ marginTop: 12, background: 'none', border: 'none', padding: 0, cursor: 'pointer', font: 'inherit' }}
-                    trigger="Contact Page Call Card"
-                  >
-                    Connect now →
-                  </CallNowButton>
-                ) : card.href ? (
+                {card.href && (
                   <a
                     href={card.href}
                     className="link"
@@ -89,7 +80,7 @@ export default function ContactPage() {
                   >
                     Connect now →
                   </a>
-                ) : null}
+                )}
               </div>
             ))}
           </div>

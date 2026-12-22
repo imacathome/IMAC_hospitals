@@ -21,7 +21,6 @@ import {
   IconPulse
 } from '@/components/Icons';
 import { AREAS, AREA_DETAILS, CONTACT_INFO, FAQS, getImageUrl } from '@/data/siteData';
-import { CallNowButton } from '@/components/CallModal';
 
 export async function generateStaticParams() {
   return AREAS.map((area) => ({
@@ -102,10 +101,10 @@ export default async function AreaSlugPage({ params }) {
             <p className="lead">{area.lead}</p>
 
             <div style={{ display: 'flex', gap: 14, flexWrap: 'wrap' }}>
-              <CallNowButton className="btn p" area={area.name} trigger={`Area ${area.name} Call Now`}>
+              <a href={`tel:${CONTACT_INFO.phone}`} className="btn p">
                 <IconPhone />
                 Call now
-              </CallNowButton>
+              </a>
               <a
                 href={`https://wa.me/${CONTACT_INFO.whatsapp}`}
                 target="_blank"

@@ -1,15 +1,14 @@
 import React from 'react';
 import './MobileActionBar.css';
 import { IconPhone, IconChat } from '@/components/Icons';
-import { CallNowButton } from '@/components/CallModal';
 import { CONTACT_INFO } from '@/data/siteData';
 
 export default function MobileActionBar() {
   return (
     <div className="mbar">
-      <CallNowButton className="btn p" trigger="Mobile Sticky Bar Call">
+      <a href={`tel:${CONTACT_INFO.phone}`} className="btn p">
         <IconPhone /> Call
-      </CallNowButton>
+      </a>
       <a
         href={`https://wa.me/${CONTACT_INFO.whatsapp}?text=Hello%20IMAC%20Care%20Coordinator`}
         target="_blank"
