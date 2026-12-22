@@ -2,6 +2,7 @@
 
 import React, { useState } from 'react';
 import Link from 'next/link';
+import { usePathname } from 'next/navigation';
 import './CallbackForm.css';
 import { IconArrowRight } from '@/components/Icons';
 import { SERVICES, AREAS } from '@/data/siteData';
@@ -10,11 +11,37 @@ import { submitPublicLead } from '@/lib/api';
 import PhoneInput from '@/components/PhoneInput';
 import { DEFAULT_COUNTRY_ISO, buildFullPhone } from '@/data/countryCodes';
 
+const PAGE_SOURCE_LABELS = {
+  '/': 'Home',
+  '/contact-us': 'Contact us',
+  '/nursing': 'Nursing',
+  '/attendant': 'Attendant',
+  '/equipment': 'Medical Equipment',
+  '/icu': 'ICU',
+  '/area': 'Areas',
+  '/area/western-mumbai': 'Western Mumbai',
+  '/area/central-mumbai': 'Central Mumbai',
+  '/area/navi-mumbai': 'Navi Mumbai',
+};
+
+function resolveFormSource(pathname, explicitSource) {
+  if (explicitSource) return explicitSource;
+  const cleanPath = (pathname || '/').replace(/\/$/, '') || '/';
+  if (PAGE_SOURCE_LABELS[cleanPath]) {
+    return `Website form - ${PAGE_SOURCE_LABELS[cleanPath]}`;
+  }
+  const slug = cleanPath.split('/').filter(Boolean).pop() || 'Home';
+  const formatted = slug.replace(/-/g, ' ').replace(/^\w/, (c) => c.toUpperCase());
+  return `Website form - ${formatted}`;
+}
+
 export default function CallbackForm({
   title = 'Request a callback',
   defaultService = SERVICES[0],
-  defaultArea = AREAS[0]
+  defaultArea = AREAS[0],
+  source
 }) {
+  const pathname = usePathname();
   const { showToast } = useToast();
   const [fullName, setFullName] = useState('');
   const [countryIso, setCountryIso] = useState(DEFAULT_COUNTRY_ISO);
@@ -49,7 +76,7 @@ export default function CallbackForm({
         service,
         area,
         message: message.trim(),
-        source: 'Website form',
+        source: resolveFormSource(pathname, source),
       });
       const ref = res?.response?.ref || 'received';
       setSubmittedRef(ref);
