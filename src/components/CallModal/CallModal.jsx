@@ -20,6 +20,7 @@ export function CallModalProvider({ children }) {
   const [name, setName] = useState('');
   const [countryIso, setCountryIso] = useState(DEFAULT_COUNTRY_ISO);
   const [mobile, setMobile] = useState('');
+  const [email, setEmail] = useState('');
   const [service, setService] = useState(SERVICES[0]);
   const [area, setArea] = useState(AREAS[0]);
   const [triggerLabel, setTriggerLabel] = useState('Website Call Now');
@@ -56,11 +57,18 @@ export function CallModalProvider({ children }) {
       return;
     }
 
+    const trimmedEmail = email.trim().toLowerCase();
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(trimmedEmail)) {
+      showToast('Please enter a valid email address.');
+      return;
+    }
+
     setSubmitting(true);
     try {
       const res = await triggerExotelCall({
         name: name.trim(),
         phone: fullPhone,
+        email: trimmedEmail,
         service,
         area,
         trigger: triggerLabel,
@@ -71,6 +79,7 @@ export function CallModalProvider({ children }) {
       );
       setName('');
       setMobile('');
+      setEmail('');
     } catch (err) {
       showToast(err.message || 'Could not start call. Please dial our helpline directly.');
     } finally {
@@ -136,6 +145,18 @@ export function CallModalProvider({ children }) {
                   onCountryChange={setCountryIso}
                   value={mobile}
                   onChange={setMobile}
+                  required
+                  disabled={submitting}
+                />
+              </div>
+
+              <div className="fld">
+                <label>Email *</label>
+                <input
+                  type="email"
+                  value={email}
+                  onChange={(e) => setEmail(e.target.value)}
+                  placeholder="you@example.com"
                   required
                   disabled={submitting}
                 />

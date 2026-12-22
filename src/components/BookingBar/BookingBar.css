@@ -14,9 +14,13 @@
   border: 1px solid var(--line);
   padding: 18px;
   display: grid;
-  grid-template-columns: 0.9fr 0.9fr 1.25fr 1.25fr auto;
+  grid-template-columns: 1fr 1fr 1.35fr;
   gap: 12px;
-  align-items: center;
+  align-items: stretch;
+}
+
+.bookbar > .btn {
+  justify-content: center;
 }
 
 /* ---- Tablet: 769px – 980px ---- */
@@ -31,6 +35,7 @@
     border-radius: 20px;
     padding: 16px;
   }
+  .bookbar > .fld:nth-child(5),
   .bookbar > *:last-child {
     grid-column: span 2;
   }
@@ -47,6 +52,7 @@
     border-radius: 18px;
     gap: 10px;
   }
+  .bookbar > .fld:nth-child(5),
   .bookbar > *:last-child {
     grid-column: span 1;
   }

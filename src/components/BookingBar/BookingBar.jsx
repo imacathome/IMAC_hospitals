@@ -15,6 +15,7 @@ export default function BookingBar() {
   const [area, setArea] = useState(AREAS[0]);
   const [countryIso, setCountryIso] = useState(DEFAULT_COUNTRY_ISO);
   const [phone, setPhone] = useState('');
+  const [email, setEmail] = useState('');
   const [message, setMessage] = useState('');
   const [submitting, setSubmitting] = useState(false);
 
@@ -26,11 +27,18 @@ export default function BookingBar() {
       return;
     }
 
+    const trimmedEmail = email.trim().toLowerCase();
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(trimmedEmail)) {
+      alert('Please enter a valid email address.');
+      return;
+    }
+
     setSubmitting(true);
     try {
       const res = await submitPublicLead({
         name: 'Quick Callback Enquiry',
         phone: fullPhone,
+        email: trimmedEmail,
         service,
         area,
         source: 'Website form',
@@ -43,6 +51,7 @@ export default function BookingBar() {
           : `Request received! We will call you regarding ${service} in ${area}.`
       );
       setPhone('');
+      setEmail('');
       setMessage('');
     } catch (err) {
       showToast(err.message || 'Could not submit request. Please call +91 7499 786 044.');
@@ -81,12 +90,24 @@ export default function BookingBar() {
         </div>
 
         <div className="fld">
-          <label>Mobile number</label>
+          <label>Mobile number *</label>
           <PhoneInput
             countryIso={countryIso}
             onCountryChange={setCountryIso}
             value={phone}
             onChange={setPhone}
+            required
+            disabled={submitting}
+          />
+        </div>
+
+        <div className="fld">
+          <label>Email *</label>
+          <input
+            type="email"
+            value={email}
+            onChange={(e) => setEmail(e.target.value)}
+            placeholder="you@example.com"
             required
             disabled={submitting}
           />

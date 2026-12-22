@@ -19,6 +19,7 @@ export default function CallbackForm({
   const [fullName, setFullName] = useState('');
   const [countryIso, setCountryIso] = useState(DEFAULT_COUNTRY_ISO);
   const [mobile, setMobile] = useState('');
+  const [email, setEmail] = useState('');
   const [service, setService] = useState(defaultService);
   const [area, setArea] = useState(defaultArea);
   const [message, setMessage] = useState('');
@@ -33,11 +34,18 @@ export default function CallbackForm({
       return;
     }
 
+    const trimmedEmail = email.trim().toLowerCase();
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(trimmedEmail)) {
+      alert('Please enter a valid email address.');
+      return;
+    }
+
     setSubmitting(true);
     try {
       const res = await submitPublicLead({
         name: fullName.trim() || 'Website Enquiry',
         phone: fullPhone,
+        email: trimmedEmail,
         service,
         area,
         message: message.trim(),
@@ -50,6 +58,7 @@ export default function CallbackForm({
       );
       setFullName('');
       setMobile('');
+      setEmail('');
       setMessage('');
       setTimeout(() => {
         setSubmittedRef('');
@@ -85,6 +94,18 @@ export default function CallbackForm({
             onCountryChange={setCountryIso}
             value={mobile}
             onChange={setMobile}
+            required
+            disabled={submitting}
+          />
+        </div>
+
+        <div className="fld">
+          <label>Email address *</label>
+          <input
+            type="email"
+            value={email}
+            onChange={(e) => setEmail(e.target.value)}
+            placeholder="you@example.com"
             required
             disabled={submitting}
           />
