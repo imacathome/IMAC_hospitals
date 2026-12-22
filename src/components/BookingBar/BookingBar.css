@@ -14,12 +14,15 @@
   border: 1px solid var(--line);
   padding: 18px;
   display: grid;
-  grid-template-columns: 1fr 1fr 1.35fr;
+  grid-template-columns: 1fr 1.35fr 1fr;
   gap: 12px;
   align-items: stretch;
 }
 
 .bookbar > .btn {
+  grid-column: 1 / -1;
+  justify-self: center;
+  min-width: 240px;
   justify-content: center;
 }
 
@@ -35,9 +38,10 @@
     border-radius: 20px;
     padding: 16px;
   }
-  .bookbar > .fld:nth-child(5),
-  .bookbar > *:last-child {
+  .bookbar > .btn {
     grid-column: span 2;
+    justify-self: stretch;
+    min-width: 0;
   }
 }
 
@@ -52,8 +56,7 @@
     border-radius: 18px;
     gap: 10px;
   }
-  .bookbar > .fld:nth-child(5),
-  .bookbar > *:last-child {
+  .bookbar > .btn {
     grid-column: span 1;
   }
 }

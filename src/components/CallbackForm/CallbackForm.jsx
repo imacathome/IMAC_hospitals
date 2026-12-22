@@ -55,6 +55,12 @@ export default function CallbackForm({
 
   const handleSubmit = async (e) => {
     e.preventDefault();
+    const trimmedName = fullName.trim();
+    if (!trimmedName) {
+      alert('Please enter your name.');
+      return;
+    }
+
     const { valid, phone: fullPhone, error } = buildFullPhone(countryIso, mobile);
     if (!valid) {
       alert(error || 'Please enter your mobile number so our care team can call you.');
@@ -70,7 +76,7 @@ export default function CallbackForm({
     setSubmitting(true);
     try {
       await submitPublicLead({
-        name: fullName.trim() || 'Website Enquiry',
+        name: trimmedName,
         phone: fullPhone,
         email: trimmedEmail,
         service,
@@ -103,12 +109,13 @@ export default function CallbackForm({
 
       <form onSubmit={handleSubmit}>
         <div className="fld">
-          <label>Your name</label>
+          <label>Your name *</label>
           <input
             type="text"
             value={fullName}
             onChange={(e) => setFullName(e.target.value)}
             placeholder="Full name"
+            required
             disabled={submitting}
           />
         </div>
@@ -178,8 +185,8 @@ export default function CallbackForm({
           {submitting
             ? 'Submitting…'
             : submitted
-            ? 'Request Received'
-            : 'Request callback'}
+              ? 'Request Received'
+              : 'Request callback'}
           <IconArrowRight style={{ marginLeft: 6 }} />
         </button>
 
