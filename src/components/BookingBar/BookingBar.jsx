@@ -17,7 +17,6 @@ export default function BookingBar() {
   const [countryIso, setCountryIso] = useState(DEFAULT_COUNTRY_ISO);
   const [phone, setPhone] = useState('');
   const [email, setEmail] = useState('');
-  const [message, setMessage] = useState('');
   const [submitting, setSubmitting] = useState(false);
 
   const handleSubmit = async (e) => {
@@ -49,7 +48,6 @@ export default function BookingBar() {
         service,
         area,
         source: 'Website form - Home',
-        message: message.trim(),
       });
       showToast(
         `Thank you ${trimmedName}! We will call you regarding ${service} in ${area}.`
@@ -57,7 +55,6 @@ export default function BookingBar() {
       setName('');
       setPhone('');
       setEmail('');
-      setMessage('');
     } catch (err) {
       showToast(err.message || 'Could not submit request. Please call 02249345444.');
     } finally {
@@ -128,17 +125,6 @@ export default function BookingBar() {
               <option key={a} value={a}>{a}</option>
             ))}
           </select>
-        </div>
-
-        <div className="fld">
-          <label>Message (optional)</label>
-          <input
-            type="text"
-            value={message}
-            onChange={(e) => setMessage(e.target.value)}
-            placeholder="Patient needs or timing..."
-            disabled={submitting}
-          />
         </div>
 
         <button type="submit" className="btn s" disabled={submitting}>

@@ -20,9 +20,7 @@
 }
 
 .bookbar > .btn {
-  grid-column: 1 / -1;
-  justify-self: center;
-  min-width: 240px;
+  width: 100%;
   justify-content: center;
 }
 
@@ -38,11 +36,6 @@
     border-radius: 20px;
     padding: 16px;
   }
-  .bookbar > .btn {
-    grid-column: span 2;
-    justify-self: stretch;
-    min-width: 0;
-  }
 }
 
 /* ---- Tablet Portrait: 601px – 768px ---- */
@@ -55,9 +48,6 @@
     grid-template-columns: 1fr;
     border-radius: 18px;
     gap: 10px;
-  }
-  .bookbar > .btn {
-    grid-column: span 1;
   }
 }
 
