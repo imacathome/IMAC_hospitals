@@ -7,9 +7,9 @@ import { IconArrowRight } from '@/components/Icons';
 export const revalidate = 60;
 
 export const metadata = {
-  title: 'Sitemap | IMAC At Home',
+  title: 'Sitemap | IMAC AT HOME',
   description:
-    'Complete directory of IMAC At Home pages including home healthcare services, coverage areas, policies, and blog articles.',
+    'Complete directory of IMAC AT HOME pages including home healthcare services, coverage areas, policies, and blog articles.',
   alternates: {
     canonical: 'https://imacathome.com/sitemap',
   },
@@ -65,7 +65,7 @@ export default async function SitemapPage() {
           <span className="eyebrow">Directory</span>
           <h1>Sitemap</h1>
           <p className="lead" style={{ marginTop: 12 }}>
-            Browse all services, service areas, policies, and healthcare guides on IMAC At Home.
+            Browse all services, service areas, policies, and healthcare guides on IMAC AT HOME.
           </p>
         </div>
 

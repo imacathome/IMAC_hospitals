@@ -2,9 +2,9 @@ import React from 'react';
 import Link from 'next/link';
 
 export const metadata = {
-  title: 'Privacy Policy | IMAC At Home',
+  title: 'Privacy Policy | IMAC AT HOME',
   description:
-    'Privacy Policy for IMAC At Home explaining what personal data we collect, why we collect it, how we protect it, and your rights under Indian data protection law.',
+    'Privacy Policy for IMAC AT HOME explaining what personal data we collect, why we collect it, how we protect it, and your rights under Indian data protection law.',
   alternates: {
     canonical: 'https://imacathome.com/privacy-policy',
   },
@@ -108,7 +108,7 @@ export default function PrivacyPolicyPage() {
           <p style={{ marginTop: 8 }}>Last updated: December 16, 2026</p>
 
           <p style={{ marginTop: 18 }}>
-            IMAC at Home (&ldquo;IMAC&rdquo;, &ldquo;we&rdquo;, &ldquo;us&rdquo;) provides nurses, caregivers, attendants, baby care, physiotherapy, doctor visits and medical equipment at home in Mumbai and Navi Mumbai. This policy explains what personal data we collect, why, how we protect it, and the rights you have. It applies to our website www.imacathome.co.in, our phone and WhatsApp lines, our forms, and the care services we provide.
+            IMAC AT HOME (&ldquo;IMAC&rdquo;, &ldquo;we&rdquo;, &ldquo;us&rdquo;) provides nurses, caregivers, attendants, baby care, physiotherapy, doctor visits and medical equipment at home in Mumbai and Navi Mumbai. This policy explains what personal data we collect, why, how we protect it, and the rights you have. It applies to our website www.imacathome.co.in, our phone and WhatsApp lines, our forms, and the care services we provide.
           </p>
           <p style={{ marginTop: 12 }}>
             We follow the Digital Personal Data Protection Act, 2023 and the Digital Personal Data Protection Rules, 2025 (&ldquo;DPDP law&rdquo;), and the Information Technology Act, 2000 with the Information Technology (Reasonable Security Practices and Procedures and Sensitive Personal Data or Information) Rules, 2011.
@@ -116,7 +116,7 @@ export default function PrivacyPolicyPage() {
 
           <h2>1. Who is responsible for your data</h2>
           <p>
-            IMAC at Home, The Corporate Park, Sector 18, Sanpada, Vashi, Navi Mumbai 400705, Maharashtra. Under DPDP law we are the <strong>Data Fiduciary</strong> for the personal data described here. You can reach us about your data at{' '}
+            IMAC AT HOME, The Corporate Park, Sector 18, Sanpada, Vashi, Navi Mumbai 400705, Maharashtra. Under DPDP law we are the <strong>Data Fiduciary</strong> for the personal data described here. You can reach us about your data at{' '}
             <a href="mailto:privacy@imacathome.co.in" style={{ color: 'var(--teal)', textDecoration: 'underline' }}>
               privacy@imacathome.co.in
             </a>{' '}
@@ -265,7 +265,7 @@ export default function PrivacyPolicyPage() {
 
           <h2>11. Grievance Officer</h2>
           <p>
-            Mr Kshitij Naik, Founder, IMAC at Home, The Corporate Park, Sector 18, Sanpada, Vashi, Navi Mumbai 400705, Maharashtra. Email:{' '}
+            Mr Kshitij Naik, Founder, IMAC AT HOME, The Corporate Park, Sector 18, Sanpada, Vashi, Navi Mumbai 400705, Maharashtra. Email:{' '}
             <a href="mailto:privacy@imacathome.co.in" style={{ color: 'var(--teal)', textDecoration: 'underline' }}>
               privacy@imacathome.co.in
             </a>

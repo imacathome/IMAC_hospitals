@@ -15,7 +15,7 @@ export default function JsonLd({
     schemas.push({
       '@context': 'https://schema.org',
       '@type': ['MedicalBusiness', 'HomeHealthService'],
-      name: 'IMAC At Home',
+      name: 'IMAC AT HOME',
       image: `${CONTACT_INFO.websiteUrl}/images/logo.png`,
       url: CONTACT_INFO.websiteUrl,
       telephone: CONTACT_INFO.phone,
@@ -65,7 +65,7 @@ export default function JsonLd({
       description: serviceDescription,
       provider: {
         '@type': 'MedicalBusiness',
-        name: 'IMAC At Home',
+        name: 'IMAC AT HOME',
         telephone: CONTACT_INFO.phone
       },
       areaServed: 'Mumbai Metropolitan Region'

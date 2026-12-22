@@ -6,8 +6,8 @@ import { IconPhone, IconChat, IconMail, IconClock, IconPin } from '@/components/
 import { CONTACT_INFO, getImageUrl } from '@/data/siteData';
 
 export const metadata = {
-  title: 'Contact Us — 24×7 Care Coordination | IMAC At Home',
-  description: 'Contact IMAC At Home for patient care assessments in Western Mumbai, Central Mumbai & Navi Mumbai. Call, WhatsApp, or request an instant callback.',
+  title: 'Contact Us — 24×7 Care Coordination | IMAC AT HOME',
+  description: 'Contact IMAC AT HOME for patient care assessments in Western Mumbai, Central Mumbai & Navi Mumbai. Call, WhatsApp, or request an instant callback.',
   alternates: {
     canonical: 'https://imacathome.com/contact-us',
   },
@@ -93,7 +93,7 @@ export default function ContactPage() {
           <div className="ph r43">
             <img
               src={getImageUrl('contact_01')}
-              alt="Booking home care on WhatsApp with IMAC At Home"
+              alt="Booking home care on WhatsApp with IMAC AT HOME"
               loading="lazy"
             />
           </div>

@@ -2,9 +2,9 @@ import React from 'react';
 import Link from 'next/link';
 
 export const metadata = {
-  title: 'Cancellation, Refund and Payment Policy | IMAC At Home',
+  title: 'Cancellation, Refund and Payment Policy | IMAC AT HOME',
   description:
-    'Cancellation, refund, installment, and medical equipment deposit terms for IMAC At Home services.',
+    'Cancellation, refund, installment, and medical equipment deposit terms for IMAC AT HOME services.',
   alternates: {
     canonical: 'https://imacathome.com/refund-policy',
   },
@@ -40,7 +40,7 @@ export default function RefundPolicyPage() {
             </li>
             <li>All prices exclude GST; taxes as applicable are added.</li>
             <li>
-              Pay only by bank transfer or UPI to IMAC at Home&apos;s account shown on our invoice, or by cheque in the name of IMAC at Home. We issue a receipt for every payment. Caregivers are not authorised to collect payment.
+              Pay only by bank transfer or UPI to IMAC AT HOME&apos;s account shown on our invoice, or by cheque in the name of IMAC AT HOME. We issue a receipt for every payment. Caregivers are not authorised to collect payment.
             </li>
           </ul>
 

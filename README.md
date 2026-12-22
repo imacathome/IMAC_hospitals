@@ -1,6 +1,6 @@
-# IMAC At Home — Next.js SEO-Optimized Website
+# IMAC AT HOME — Next.js SEO-Optimized Website
 
-A modern, high-performance, and SEO-friendly implementation of **IMAC At Home** (Healthcare & Nursing at Home in Mumbai Metropolitan Region), built with **Next.js 15 (App Router)**, **Pure JavaScript (JSX)**, and **Vanilla CSS** (zero Tailwind dependencies).
+A modern, high-performance, and SEO-friendly implementation of **IMAC AT HOME** (Healthcare & Nursing at Home in Mumbai Metropolitan Region), built with **Next.js 15 (App Router)**, **Pure JavaScript (JSX)**, and **Vanilla CSS** (zero Tailwind dependencies).
 
 ---
 
@@ -74,7 +74,7 @@ To deploy:
 ```
 ├── public/
 │   └── images/
-│       └── logo.png              # IMAC At Home high-res logo
+│       └── logo.png              # IMAC AT HOME high-res logo
 ├── src/
 │   ├── app/
 │   │   ├── about/page.jsx        # About page

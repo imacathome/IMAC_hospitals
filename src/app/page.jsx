@@ -18,7 +18,7 @@ import { fetchPublicSiteData, fetchPublicTestimonials } from '@/lib/api';
 export const revalidate = 60;
 
 export const metadata = {
-  title: 'IMAC At Home — Nurses & Caretakers at Home in Western Mumbai, Central Mumbai & Navi Mumbai',
+  title: 'IMAC AT HOME — Nurses & Caretakers at Home in Western Mumbai, Central Mumbai & Navi Mumbai',
   description: 'Book qualified nurses, caretakers, medical equipments, physiotherapy & home ICU setup across Western Mumbai, Central Mumbai & Navi Mumbai. 24×7 care coordination.',
   alternates: {
     canonical: 'https://imacathome.com',
@@ -77,7 +77,7 @@ export default async function HomePage() {
           title={testimonialsSection?.heading || 'Happy Customers'}
           subtitle={
             testimonialsSection?.subheading ||
-            'Don’t simply take our word for it — hear what families say about their experience with IMAC At Home.'
+            'Don’t simply take our word for it — hear what families say about their experience with IMAC AT HOME.'
           }
         />
       )}

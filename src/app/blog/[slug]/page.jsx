@@ -48,12 +48,12 @@ export async function generateMetadata({ params }) {
   const post = await getBlogPostBySlug(slug);
 
   if (!post) {
-    return { title: 'Article Not Found | IMAC At Home' };
+    return { title: 'Article Not Found | IMAC AT HOME' };
   }
 
   const postUrl = `https://imacathome.com/blog/${slug}`;
-  const rawTitle = post.metaT || `${post.title} | IMAC At Home Care Guide`;
-  const metaTitle = rawTitle.replace(/\s*\|\s*IMAC At Home\s*$/i, '');
+  const rawTitle = post.metaT || `${post.title} | IMAC AT HOME Care Guide`;
+  const metaTitle = rawTitle.replace(/\s*\|\s*IMAC AT HOME\s*$/i, '');
   const metaDescription = post.metaD || post.excerpt;
 
   return {
@@ -72,15 +72,15 @@ export async function generateMetadata({ params }) {
       authors: [post.author?.name],
       ...(post.coverImage
         ? {
-            images: [
-              {
-                url: post.coverImage,
-                width: 1200,
-                height: 630,
-                alt: post.coverImageAlt || post.title,
-              },
-            ],
-          }
+          images: [
+            {
+              url: post.coverImage,
+              width: 1200,
+              height: 630,
+              alt: post.coverImageAlt || post.title,
+            },
+          ],
+        }
         : {}),
     },
     twitter: {
@@ -123,7 +123,7 @@ export default async function SingleBlogPage({ params }) {
     },
     publisher: {
       '@type': 'Organization',
-      name: 'IMAC At Home',
+      name: 'IMAC AT HOME',
       logo: {
         '@type': 'ImageObject',
         url: 'https://imacathome.com/images/logo.png',

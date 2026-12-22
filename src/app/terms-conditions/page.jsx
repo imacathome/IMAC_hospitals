@@ -2,9 +2,9 @@ import React from 'react';
 import Link from 'next/link';
 
 export const metadata = {
-  title: 'Terms & Conditions | IMAC At Home',
+  title: 'Terms & Conditions | IMAC AT HOME',
   description:
-    'Terms of Use and conditions governing home healthcare, nursing, caregiver, physiotherapy, and medical equipment rental services provided by IMAC at Home.',
+    'Terms of Use and conditions governing home healthcare, nursing, caregiver, physiotherapy, and medical equipment rental services provided by IMAC AT HOME.',
   alternates: {
     canonical: 'https://imacathome.com/terms-conditions',
   },
@@ -23,7 +23,7 @@ export default function TermsConditionsPage() {
           <p style={{ marginTop: 8 }}>Last updated: December 16, 2026</p>
 
           <p style={{ marginTop: 18 }}>
-            These terms apply when you use www.imacathome.co.in or book services from IMAC at Home, a sole proprietorship of Mr Kshitij Naik, The Corporate Park, Sector 18, Sanpada, Vashi, Navi Mumbai 400705, Maharashtra. By using the website or booking a service, you agree to these terms.
+            These terms apply when you use www.imacathome.co.in or book services from IMAC AT HOME, a sole proprietorship of Mr Kshitij Naik, The Corporate Park, Sector 18, Sanpada, Vashi, Navi Mumbai 400705, Maharashtra. By using the website or booking a service, you agree to these terms.
           </p>
 
           <h2>1. Our services</h2>
@@ -37,7 +37,7 @@ export default function TermsConditionsPage() {
 
           <h2>2. Not an emergency service</h2>
           <p>
-            IMAC at Home is not an emergency or ambulance service. In an emergency call 108 or 112, or go to the nearest hospital. See our Medical Disclaimer.
+            IMAC AT HOME is not an emergency or ambulance service. In an emergency call 108 or 112, or go to the nearest hospital. See our Medical Disclaimer.
           </p>
 
           <h2>3. Your responsibilities</h2>
@@ -62,10 +62,10 @@ export default function TermsConditionsPage() {
               Do not ask caregivers to do work outside the agreed care plan, such as household chores beyond the patient&apos;s needs, or to give medicines or procedures they are not qualified for.
             </li>
             <li>
-              Pay only to IMAC at Home&apos;s bank account or UPI code shown on our invoices. Caregivers are not authorised to collect payment.
+              Pay only to IMAC AT HOME&apos;s bank account or UPI code shown on our invoices. Caregivers are not authorised to collect payment.
             </li>
             <li>
-              Do not hire a caregiver we introduced directly, outside IMAC at Home, during the service or for 6 months after it, without our written consent.
+              Do not hire a caregiver we introduced directly, outside IMAC AT HOME, during the service or for 6 months after it, without our written consent.
             </li>
           </ul>
 
@@ -81,7 +81,7 @@ export default function TermsConditionsPage() {
 
           <h2>6. Use of the website</h2>
           <p>
-            Content on this website, including text, images, logos and designs, belongs to IMAC at Home or its licensors. You may view it for personal use but may not copy or reuse it commercially without permission. Do not misuse the website, try to break its security, or submit false information.
+            Content on this website, including text, images, logos and designs, belongs to IMAC AT HOME or its licensors. You may view it for personal use but may not copy or reuse it commercially without permission. Do not misuse the website, try to break its security, or submit false information.
           </p>
 
           <h2>7. Information on the website</h2>

@@ -160,7 +160,7 @@ function normalizeBackendPost(post) {
     bio:
       post.authorProfile?.bio ||
       (typeof post.author === 'object' ? post.author?.bio : '') ||
-      'Clinical guidance reviewed by IMAC At Home coordinators and registered nurses.',
+      'Clinical guidance reviewed by IMAC AT HOME coordinators and registered nurses.',
   };
 
   return {
@@ -183,7 +183,7 @@ function normalizeBackendPost(post) {
     body: post.body || '',
     color: post.color || '#2F4164',
     coverImage: post.coverImage || '',
-    coverImageAlt: post.coverImageAlt || post.title || 'IMAC At Home Healthcare Guide',
+    coverImageAlt: post.coverImageAlt || post.title || 'IMAC AT HOME Healthcare Guide',
     author: authorObj,
     reviewer: post.reviewer?.name ? post.reviewer : null,
     keyTakeaways: Array.isArray(post.keyTakeaways) ? post.keyTakeaways.filter(Boolean) : [],

@@ -13,7 +13,7 @@ export default function Footer() {
           <div className="plate">
             <Image
               src="/images/logo.png"
-              alt="IMAC At Home"
+              alt="IMAC AT HOME"
               width={140}
               height={50}
               style={{ height: 50, width: 'auto' }}

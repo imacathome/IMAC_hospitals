@@ -53,7 +53,7 @@ export default function WhyChooseUs() {
           <span className="eyebrow">Why families choose IMAC</span>
           <h2>Care you can check, not just trust</h2>
           <p className="lead" style={{ marginTop: 14 }}>
-            We built IMAC At Home around the questions families ask first: who is coming, are they qualified, and what if it does not work out?
+            We built IMAC AT HOME around the questions families ask first: who is coming, are they qualified, and what if it does not work out?
           </p>
 
           <div className="feat">

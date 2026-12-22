@@ -9,8 +9,8 @@ import { IconHeart, IconStar, IconShield, IconStethoscope, IconUsers } from '@/c
 import { getImageUrl } from '@/data/siteData';
 
 export const metadata = {
-  title: 'About Us — Compassionate Home Healthcare | IMAC At Home',
-  description: 'Learn about IMAC At Home. Our mission is to make quality, dignified home healthcare accessible across Western Mumbai, Central Mumbai and Navi Mumbai.',
+  title: 'About Us — Compassionate Home Healthcare | IMAC AT HOME',
+  description: 'Learn about IMAC AT HOME. Our mission is to make quality, dignified home healthcare accessible across Western Mumbai, Central Mumbai and Navi Mumbai.',
   alternates: {
     canonical: 'https://imacathome.com/about',
   },
@@ -62,7 +62,7 @@ export default function AboutPage() {
     <>
       <JsonLd
         type="MedicalBusiness"
-        serviceName="About IMAC At Home"
+        serviceName="About IMAC AT HOME"
         serviceDescription="Professional home healthcare provider in Mumbai Metropolitan Region providing verified nurses, attendants, ICU setup and medical equipment."
       />
 
@@ -71,9 +71,9 @@ export default function AboutPage() {
           { label: 'Home', href: '/' },
           { label: 'About us' }
         ]}
-        eyebrow="About IMAC At Home"
+        eyebrow="About IMAC AT HOME"
         title="Care that comes home"
-        lead="IMAC At Home brings professional, compassionate healthcare to families in the comfort of their own homes — with verified caregivers, transparent pricing and a coordinator who stays accountable."
+        lead="IMAC AT HOME brings professional, compassionate healthcare to families in the comfort of their own homes — with verified caregivers, transparent pricing and a coordinator who stays accountable."
         imageKey="about_01"
       />
 
@@ -107,7 +107,7 @@ export default function AboutPage() {
               <div className="ph r169">
                 <img
                   src={getImageUrl('about_02')}
-                  alt="IMAC At Home care team"
+                  alt="IMAC AT HOME care team"
                   loading="lazy"
                 />
               </div>

@@ -29,8 +29,8 @@ export const viewport = {
 export const metadata = {
   metadataBase: new URL('https://imacathome.com'),
   title: {
-    default: 'IMAC At Home — Verified Nurses & Caretakers at Home in Mumbai',
-    template: '%s | IMAC At Home'
+    default: 'IMAC AT HOME — Verified Nurses & Caretakers at Home in Mumbai',
+    template: '%s | IMAC AT HOME'
   },
   description: 'Professional, compassionate home healthcare across Western Mumbai, Central Mumbai, and Navi Mumbai. Verified nurses, caretakers, medical equipments, physiotherapy and home ICU setup.',
   keywords: [
@@ -43,9 +43,9 @@ export const metadata = {
     'elderly care panvel',
     'post surgery nurse at home'
   ],
-  authors: [{ name: 'IMAC At Home' }],
-  creator: 'IMAC At Home',
-  publisher: 'IMAC At Home',
+  authors: [{ name: 'IMAC AT HOME' }],
+  creator: 'IMAC AT HOME',
+  publisher: 'IMAC AT HOME',
   robots: {
     index: true,
     follow: true,
@@ -61,21 +61,21 @@ export const metadata = {
     type: 'website',
     locale: 'en_IN',
     url: 'https://imacathome.com',
-    siteName: 'IMAC At Home',
-    title: 'IMAC At Home — Verified Nurses & Caretakers at Home in Mumbai',
+    siteName: 'IMAC AT HOME',
+    title: 'IMAC AT HOME — Verified Nurses & Caretakers at Home in Mumbai',
     description: 'Trusted nurses & caretakers at home across Western Mumbai, Central Mumbai & Navi Mumbai. 24×7 care coordinator and transparent pricing.',
     images: [
       {
         url: '/images/logo.png',
         width: 1200,
         height: 630,
-        alt: 'IMAC At Home Healthcare',
+        alt: 'IMAC AT HOME Healthcare',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'IMAC At Home — Verified Nurses & Attendants at Home in Mumbai',
+    title: 'IMAC AT HOME — Verified Nurses & Attendants at Home in Mumbai',
     description: 'Trusted home healthcare across Mumbai Metropolitan Region.',
     images: ['/images/logo.png'],
   },

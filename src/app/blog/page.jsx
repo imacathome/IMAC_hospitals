@@ -12,27 +12,27 @@ export async function generateMetadata() {
   const featured = posts.find((p) => p.featured && p.coverImage) || posts.find((p) => p.coverImage);
 
   return {
-    title: 'Healthcare & Caregiving Blog | IMAC At Home Mumbai',
+    title: 'Healthcare & Caregiving Blog | IMAC AT HOME Mumbai',
     description: 'Expert clinical guides, elderly care protocols, home ICU setups, and patient attendant tips written by healthcare specialists in Mumbai.',
     alternates: {
       canonical: 'https://imacathome.com/blog',
     },
     openGraph: {
-      title: 'Healthcare & Caregiving Blog | IMAC At Home',
+      title: 'Healthcare & Caregiving Blog | IMAC AT HOME',
       description: 'Expert home healthcare guides, elderly assistance tips, and clinical advice.',
       url: 'https://imacathome.com/blog',
-      siteName: 'IMAC At Home',
+      siteName: 'IMAC AT HOME',
       ...(featured?.coverImage
         ? {
-            images: [
-              {
-                url: featured.coverImage,
-                width: 1024,
-                height: 735,
-                alt: featured.coverImageAlt || 'IMAC At Home Healthcare Insights',
-              },
-            ],
-          }
+          images: [
+            {
+              url: featured.coverImage,
+              width: 1024,
+              height: 735,
+              alt: featured.coverImageAlt || 'IMAC AT HOME Healthcare Insights',
+            },
+          ],
+        }
         : {}),
       locale: 'en_IN',
       type: 'website',

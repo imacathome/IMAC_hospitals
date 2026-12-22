@@ -62,7 +62,7 @@ export default function TestimonialsSection({
   testimonials = [],
   eyebrow = 'Patient stories',
   title = 'Happy Customers',
-  subtitle = 'Don’t simply take our word for it — hear what families say about their experience with IMAC At Home.',
+  subtitle = 'Don’t simply take our word for it — hear what families say about their experience with IMAC AT HOME.',
   bgClass = 'white',
 }) {
   const trackRef = useRef(null);
@@ -100,7 +100,7 @@ export default function TestimonialsSection({
         <div className="tsec-feature ph r217">
           <img
             src={getImageUrl('home_18')}
-            alt="Happy family with their IMAC At Home caregiver"
+            alt="Happy family with their IMAC AT HOME caregiver"
             loading="lazy"
           />
         </div>

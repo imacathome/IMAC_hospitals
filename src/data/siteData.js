@@ -1,5 +1,5 @@
 export const IMAGE_MAP = {
-  /* ---- Site-sized slots from IMAC at Home - Website Images (Site Size) ---- */
+  /* ---- Site-sized slots from IMAC AT HOME - Website Images (Site Size) ---- */
   home_01: '/images/site/01-home/01-01-hero-nurse-with-family-880x1100.jpg',
   home_02: '/images/site/01-home/02-15-nurse-visit-injection-at-home-502x334.jpg',
   home_03: '/images/site/01-home/03-04-hero-caregiver-welcomed-at-the-door-502x334.jpg',
@@ -308,7 +308,7 @@ export const HOME_PLANS = [
 
 export const FAQS = {
   home: [
-    { q: 'What services does IMAC At Home provide?', a: 'Nursing, caretakers, medical equipments, physiotherapy and ICU setup at home across Western Mumbai, Central Mumbai and Navi Mumbai.' },
+    { q: 'What services does IMAC AT HOME provide?', a: 'Nursing, caretakers, medical equipments, physiotherapy and ICU setup at home across Western Mumbai, Central Mumbai and Navi Mumbai.' },
     { q: 'How does it work?', a: 'Call or message us, your care coordinator completes a free assessment, we match a verified caregiver and care begins at home.' },
     { q: 'Are your caregivers verified?', a: 'Yes. Every caregiver goes through identity, qualification and reference checks before placement.' },
     { q: 'What if I am not happy with the caregiver?', a: 'Tell your care coordinator and we will arrange a prompt replacement.' },
@@ -359,6 +359,6 @@ export const CONTACT_INFO = {
   email: 'info@imacathome.co.in',
   hours: '24×7 Care Coordination Daily',
   serviceRegion: 'Mumbai Metropolitan Region (Western Mumbai, Central Mumbai, Navi Mumbai)',
-  companyName: 'IMAC At Home',
+  companyName: 'IMAC AT HOME',
   websiteUrl: 'https://imacathome.co.in'
 };

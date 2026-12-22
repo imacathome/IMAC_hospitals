@@ -35,13 +35,13 @@ export async function generateMetadata({ params }) {
   );
 
   if (!areaKey) {
-    return { title: 'Area Not Found | IMAC At Home' };
+    return { title: 'Area Not Found | IMAC AT HOME' };
   }
 
   const area = AREA_DETAILS[areaKey];
 
   return {
-    title: `Nurse & Patient Attendant at Home in ${area.name} | IMAC At Home`,
+    title: `Nurse & Patient Attendant at Home in ${area.name} | IMAC AT HOME`,
     description: area.metaDescription,
     keywords: [
       `home nursing ${area.name.toLowerCase()}`,

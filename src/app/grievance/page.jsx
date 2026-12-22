@@ -2,9 +2,9 @@ import React from 'react';
 import Link from 'next/link';
 
 export const metadata = {
-  title: 'Grievance Officer and Data Protection Contact | IMAC At Home',
+  title: 'Grievance Officer and Data Protection Contact | IMAC AT HOME',
   description:
-    'Contact details for the IMAC At Home Grievance Officer and Data Protection Contact, and how we acknowledge and resolve complaints.',
+    'Contact details for the IMAC AT HOME Grievance Officer and Data Protection Contact, and how we acknowledge and resolve complaints.',
   alternates: {
     canonical: 'https://imacathome.com/grievance',
   },
@@ -16,7 +16,7 @@ const GRIEVANCE_DETAILS = [
   {
     label: 'Address',
     value:
-      'IMAC at Home, The Corporate Park, Sector 18, Sanpada, Vashi, Navi Mumbai 400705, Maharashtra',
+      'IMAC AT HOME, The Corporate Park, Sector 18, Sanpada, Vashi, Navi Mumbai 400705, Maharashtra',
   },
   {
     label: 'Email',
@@ -105,7 +105,7 @@ export default function GrievancePage() {
           </ol>
 
           <p style={{ marginTop: 18 }}>
-            For an urgent problem with a caregiver on duty, call or WhatsApp +91 74997 86044 at any time; we aim to send a replacement within 4 hours.
+            For an urgent problem with a caregiver on duty, call 02249345444 or WhatsApp +91 74997 86044 at any time; we aim to send a replacement within 4 hours.
           </p>
         </div>
       </div>

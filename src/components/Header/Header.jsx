@@ -124,7 +124,7 @@ export default function Header() {
           <Link href="/" className="logo" onClick={() => setMobileMenuOpen(false)}>
             <Image
               src="/images/logo.png"
-              alt="IMAC At Home"
+              alt="IMAC AT HOME"
               width={160}
               height={54}
               priority

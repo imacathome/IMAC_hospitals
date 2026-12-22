@@ -45,7 +45,7 @@ export default function BlogTable({ tableData }) {
       </div>
 
       <div className="blog-table-footer">
-        <small>Source: IMAC At Home Clinical Governance &amp; Healthcare Operations Standards (Mumbai Metropolitan Region).</small>
+        <small>Source: IMAC AT HOME Clinical Governance &amp; Healthcare Operations Standards (Mumbai Metropolitan Region).</small>
       </div>
     </div>
   );

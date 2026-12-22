@@ -56,7 +56,7 @@ export default function Hero() {
           <div className="ph">
             <Image
               src={getImageUrl('home_01')}
-              alt="IMAC At Home nurse with family"
+              alt="IMAC AT HOME nurse with family"
               fill
               priority
               sizes="(max-width: 900px) 100vw, 440px"
