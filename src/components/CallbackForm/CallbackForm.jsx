@@ -51,7 +51,7 @@ export default function CallbackForm({
   const [area, setArea] = useState(defaultArea);
   const [message, setMessage] = useState('');
   const [submitting, setSubmitting] = useState(false);
-  const [submittedRef, setSubmittedRef] = useState('');
+  const [submitted, setSubmitted] = useState(false);
 
   const handleSubmit = async (e) => {
     e.preventDefault();
@@ -69,7 +69,7 @@ export default function CallbackForm({
 
     setSubmitting(true);
     try {
-      const res = await submitPublicLead({
+      await submitPublicLead({
         name: fullName.trim() || 'Website Enquiry',
         phone: fullPhone,
         email: trimmedEmail,
@@ -78,17 +78,16 @@ export default function CallbackForm({
         message: message.trim(),
         source: resolveFormSource(pathname, source),
       });
-      const ref = res?.response?.ref || 'received';
-      setSubmittedRef(ref);
+      setSubmitted(true);
       showToast(
-        `Thank you ${fullName || 'there'}! Ref ${ref}: a care coordinator will call you regarding ${service} in ${area}.`
+        `Thank you ${fullName || 'there'}! A care coordinator will call you regarding ${service} in ${area}.`
       );
       setFullName('');
       setMobile('');
       setEmail('');
       setMessage('');
       setTimeout(() => {
-        setSubmittedRef('');
+        setSubmitted(false);
       }, 5000);
     } catch (err) {
       showToast(err.message || 'Could not submit request. Please call 02249345444.');
@@ -178,8 +177,8 @@ export default function CallbackForm({
         <button type="submit" className="btn p" disabled={submitting}>
           {submitting
             ? 'Submitting…'
-            : submittedRef
-            ? `Request Received (${submittedRef})`
+            : submitted
+            ? 'Request Received'
             : 'Request callback'}
           <IconArrowRight style={{ marginLeft: 6 }} />
         </button>

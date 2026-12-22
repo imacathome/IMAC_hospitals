@@ -35,7 +35,7 @@ export default function BookingBar() {
 
     setSubmitting(true);
     try {
-      const res = await submitPublicLead({
+      await submitPublicLead({
         name: 'Quick Callback Enquiry',
         phone: fullPhone,
         email: trimmedEmail,
@@ -44,11 +44,8 @@ export default function BookingBar() {
         source: 'Website form - Home',
         message: message.trim() || `Quick callback bar request for ${service} in ${area}`,
       });
-      const ref = res?.response?.ref;
       showToast(
-        ref
-          ? `Request ${ref} received! We will call you regarding ${service} in ${area}.`
-          : `Request received! We will call you regarding ${service} in ${area}.`
+        `Request received! We will call you regarding ${service} in ${area}.`
       );
       setPhone('');
       setEmail('');

@@ -132,7 +132,7 @@ export function CallModalProvider({ children }) {
                     : 'Callback request saved!'}
                 </strong>
                 <div style={{ marginTop: 4 }}>
-                  Reference: <b>{result.ref}</b>. Please keep your phone nearby.
+                  Please keep your phone nearby.
                 </div>
               </div>
             ) : null}
