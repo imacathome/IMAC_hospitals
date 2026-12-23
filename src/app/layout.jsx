@@ -27,7 +27,7 @@ export const viewport = {
 };
 
 export const metadata = {
-  metadataBase: new URL('https://imacathome.com'),
+  metadataBase: new URL('https://imacathome.co.in'),
   title: {
     default: 'IMAC AT HOME — Verified Nurses & Caretakers at Home in Mumbai',
     template: '%s | IMAC AT HOME'
@@ -60,7 +60,7 @@ export const metadata = {
   openGraph: {
     type: 'website',
     locale: 'en_IN',
-    url: 'https://imacathome.com',
+    url: 'https://imacathome.co.in',
     siteName: 'IMAC AT HOME',
     title: 'IMAC AT HOME — Verified Nurses & Caretakers at Home in Mumbai',
     description: 'Trusted nurses & caretakers at home across Western Mumbai, Central Mumbai & Navi Mumbai. 24×7 care coordinator and transparent pricing.',
@@ -80,7 +80,7 @@ export const metadata = {
     images: ['/images/logo.png'],
   },
   alternates: {
-    canonical: 'https://imacathome.com',
+    canonical: 'https://imacathome.co.in',
   },
   icons: {
     icon: '/images/logo.png',

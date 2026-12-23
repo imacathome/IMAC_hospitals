@@ -51,7 +51,7 @@ export async function generateMetadata({ params }) {
     return { title: 'Article Not Found | IMAC AT HOME' };
   }
 
-  const postUrl = `https://imacathome.com/blog/${slug}`;
+  const postUrl = `https://imacathome.co.in/blog/${slug}`;
   const rawTitle = post.metaT || `${post.title} | IMAC AT HOME Care Guide`;
   const metaTitle = rawTitle.replace(/\s*\|\s*IMAC AT HOME\s*$/i, '');
   const metaDescription = post.metaD || post.excerpt;
@@ -101,7 +101,7 @@ export default async function SingleBlogPage({ params }) {
   }
 
   const relatedPosts = await getRelatedPosts(slug, 3);
-  const articleUrl = `https://imacathome.com/blog/${slug}`;
+  const articleUrl = `https://imacathome.co.in/blog/${slug}`;
 
   // Structured Data Schema (BlogPosting & BreadcrumbList)
   const jsonLdArticle = {
@@ -126,7 +126,7 @@ export default async function SingleBlogPage({ params }) {
       name: 'IMAC AT HOME',
       logo: {
         '@type': 'ImageObject',
-        url: 'https://imacathome.com/images/logo.png',
+        url: 'https://imacathome.co.in/images/logo.png',
       },
     },
   };
@@ -139,13 +139,13 @@ export default async function SingleBlogPage({ params }) {
         '@type': 'ListItem',
         position: 1,
         name: 'Home',
-        item: 'https://imacathome.com',
+        item: 'https://imacathome.co.in',
       },
       {
         '@type': 'ListItem',
         position: 2,
         name: 'Blog',
-        item: 'https://imacathome.com/blog',
+        item: 'https://imacathome.co.in/blog',
       },
       {
         '@type': 'ListItem',

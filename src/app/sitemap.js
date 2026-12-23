@@ -8,7 +8,7 @@ function toSafeIsoDate(value, fallback) {
 }
 
 export default async function sitemap() {
-  const baseUrl = 'https://imacathome.com';
+  const baseUrl = 'https://imacathome.co.in';
   const currentDate = new Date().toISOString();
   const blogPosts = await getBlogPosts();
 

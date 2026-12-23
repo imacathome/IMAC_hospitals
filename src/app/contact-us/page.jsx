@@ -9,7 +9,7 @@ export const metadata = {
   title: 'Contact Us — 24×7 Care Coordination | IMAC AT HOME',
   description: 'Contact IMAC AT HOME for patient care assessments in Western Mumbai, Central Mumbai & Navi Mumbai. Call, WhatsApp, or request an instant callback.',
   alternates: {
-    canonical: 'https://imacathome.com/contact-us',
+    canonical: 'https://imacathome.co.in/contact-us',
   },
 };
 

@@ -6,7 +6,7 @@ export const metadata = {
   description:
     'Terms of Use and conditions governing home healthcare, nursing, caregiver, physiotherapy, and medical equipment rental services provided by IMAC AT HOME.',
   alternates: {
-    canonical: 'https://imacathome.com/terms-conditions',
+    canonical: 'https://imacathome.co.in/terms-conditions',
   },
 };
 

@@ -22,7 +22,7 @@ export const metadata = {
     'icu nurse at home mumbai'
   ],
   alternates: {
-    canonical: 'https://imacathome.com/icu',
+    canonical: 'https://imacathome.co.in/icu',
   },
 };
 

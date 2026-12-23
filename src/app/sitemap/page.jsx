@@ -11,7 +11,7 @@ export const metadata = {
   description:
     'Complete directory of IMAC AT HOME pages including home healthcare services, coverage areas, policies, and blog articles.',
   alternates: {
-    canonical: 'https://imacathome.com/sitemap',
+    canonical: 'https://imacathome.co.in/sitemap',
   },
 };
 

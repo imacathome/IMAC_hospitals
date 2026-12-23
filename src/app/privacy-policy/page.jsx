@@ -6,7 +6,7 @@ export const metadata = {
   description:
     'Privacy Policy for IMAC AT HOME explaining what personal data we collect, why we collect it, how we protect it, and your rights under Indian data protection law.',
   alternates: {
-    canonical: 'https://imacathome.com/privacy-policy',
+    canonical: 'https://imacathome.co.in/privacy-policy',
   },
 };
 
