@@ -6,6 +6,6 @@ export default function robots() {
         allow: '/',
       },
     ],
-    sitemap: 'https://imacathome.com/sitemap.xml',
+    sitemap: 'https://imacathome.co.in/sitemap.xml',
   };
 }

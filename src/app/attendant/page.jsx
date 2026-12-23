@@ -24,7 +24,7 @@ export const metadata = {
     'home attendant for senior citizens'
   ],
   alternates: {
-    canonical: 'https://imacathome.com/attendant',
+    canonical: 'https://imacathome.co.in/attendant',
   },
 };
 

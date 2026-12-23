@@ -6,7 +6,7 @@ export const metadata = {
   description:
     'Contact details for the IMAC AT HOME Grievance Officer and Data Protection Contact, and how we acknowledge and resolve complaints.',
   alternates: {
-    canonical: 'https://imacathome.com/grievance',
+    canonical: 'https://imacathome.co.in/grievance',
   },
 };
 

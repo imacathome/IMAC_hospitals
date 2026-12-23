@@ -24,7 +24,7 @@ export const metadata = {
     'air mattress on rent mumbai'
   ],
   alternates: {
-    canonical: 'https://imacathome.com/equipment',
+    canonical: 'https://imacathome.co.in/equipment',
   },
 };
 

@@ -15,12 +15,12 @@ export async function generateMetadata() {
     title: 'Healthcare & Caregiving Blog | IMAC AT HOME Mumbai',
     description: 'Expert clinical guides, elderly care protocols, home ICU setups, and patient attendant tips written by healthcare specialists in Mumbai.',
     alternates: {
-      canonical: 'https://imacathome.com/blog',
+      canonical: 'https://imacathome.co.in/blog',
     },
     openGraph: {
       title: 'Healthcare & Caregiving Blog | IMAC AT HOME',
       description: 'Expert home healthcare guides, elderly assistance tips, and clinical advice.',
-      url: 'https://imacathome.com/blog',
+      url: 'https://imacathome.co.in/blog',
       siteName: 'IMAC AT HOME',
       ...(featured?.coverImage
         ? {

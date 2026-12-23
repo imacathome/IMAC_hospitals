@@ -6,7 +6,7 @@ export const metadata = {
   description:
     'Cancellation, refund, installment, and medical equipment deposit terms for IMAC AT HOME services.',
   alternates: {
-    canonical: 'https://imacathome.com/refund-policy',
+    canonical: 'https://imacathome.co.in/refund-policy',
   },
 };
 

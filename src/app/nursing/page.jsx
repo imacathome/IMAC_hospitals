@@ -25,7 +25,7 @@ export const metadata = {
     '24 hours nursing at home mumbai'
   ],
   alternates: {
-    canonical: 'https://imacathome.com/nursing',
+    canonical: 'https://imacathome.co.in/nursing',
   },
 };
 

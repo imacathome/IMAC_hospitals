@@ -21,7 +21,7 @@ export const metadata = {
   title: 'IMAC AT HOME — Nurses & Caretakers at Home in Western Mumbai, Central Mumbai & Navi Mumbai',
   description: 'Book qualified nurses, caretakers, medical equipments, physiotherapy & home ICU setup across Western Mumbai, Central Mumbai & Navi Mumbai. 24×7 care coordination.',
   alternates: {
-    canonical: 'https://imacathome.com',
+    canonical: 'https://imacathome.co.in',
   },
 };
 

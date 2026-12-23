@@ -19,7 +19,7 @@ export default function BlogShareBar({ title, url }) {
 
   const encodedTitle = encodeURIComponent(title || 'IMAC AT HOME Health Guide');
   const encodedUrl = encodeURIComponent(
-    url || (typeof window !== 'undefined' ? window.location.href : 'https://imacathome.com/blog')
+    url || (typeof window !== 'undefined' ? window.location.href : 'https://imacathome.co.in/blog')
   );
 
   return (

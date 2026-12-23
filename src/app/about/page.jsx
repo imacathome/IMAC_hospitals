@@ -12,7 +12,7 @@ export const metadata = {
   title: 'About Us — Compassionate Home Healthcare | IMAC AT HOME',
   description: 'Learn about IMAC AT HOME. Our mission is to make quality, dignified home healthcare accessible across Western Mumbai, Central Mumbai and Navi Mumbai.',
   alternates: {
-    canonical: 'https://imacathome.com/about',
+    canonical: 'https://imacathome.co.in/about',
   },
 };
 

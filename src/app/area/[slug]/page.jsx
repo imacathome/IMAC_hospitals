@@ -52,7 +52,7 @@ export async function generateMetadata({ params }) {
       `icu setup at home ${area.name.toLowerCase()}`
     ],
     alternates: {
-      canonical: `https://imacathome.com/area/${slug}`,
+      canonical: `https://imacathome.co.in/area/${slug}`,
     },
   };
 }
@@ -83,9 +83,9 @@ export default async function AreaSlugPage({ params }) {
       <JsonLd
         type="BreadcrumbList"
         breadcrumbs={[
-          { name: 'Home', url: 'https://imacathome.com' },
-          { name: 'Areas', url: 'https://imacathome.com/area' },
-          { name: area.name, url: `https://imacathome.com/area/${slug}` }
+          { name: 'Home', url: 'https://imacathome.co.in' },
+          { name: 'Areas', url: 'https://imacathome.co.in/area' },
+          { name: area.name, url: `https://imacathome.co.in/area/${slug}` }
         ]}
       />
 
