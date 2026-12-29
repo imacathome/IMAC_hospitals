@@ -10,6 +10,7 @@ import BlogCard from '@/components/BlogCard';
 import CtaSection from '@/components/CtaSection';
 import { IconClock, IconCheck, IconShield, IconPhone } from '@/components/Icons';
 import { getBlogPostBySlug, getBlogPosts, getRelatedPosts } from '@/data/blogData';
+import { addServiceLinks } from './serviceLinks';
 import './singleBlog.css';
 
 function renderInlineMarkdown(text = '') {
@@ -102,6 +103,7 @@ export default async function SingleBlogPage({ params }) {
 
   const relatedPosts = await getRelatedPosts(slug, 3);
   const articleUrl = `https://imacathome.co.in/blog/${slug}`;
+  const contentSections = addServiceLinks(slug, post.contentSections);
 
   // Structured Data Schema (BlogPosting & BreadcrumbList)
   const jsonLdArticle = {
@@ -279,7 +281,7 @@ export default async function SingleBlogPage({ params }) {
 
           {/* Structured Sections */}
           <div className="single-blog-prose">
-            {post.contentSections?.map((section) => (
+            {contentSections?.map((section) => (
               <section key={section.id} id={section.id} className="single-blog-section">
                 <h2>{section.heading}</h2>
 
