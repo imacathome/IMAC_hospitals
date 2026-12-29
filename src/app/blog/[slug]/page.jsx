@@ -53,11 +53,11 @@ export async function generateMetadata({ params }) {
 
   const postUrl = `https://imacathome.co.in/blog/${slug}`;
   const rawTitle = post.metaT || `${post.title} | IMAC AT HOME Care Guide`;
-  const metaTitle = rawTitle.replace(/\s*\|\s*IMAC AT HOME\s*$/i, '');
+  const metaTitle = rawTitle.replace(/\s*\|\s*IMAC(?: AT HOME)?\s*$/i, '');
   const metaDescription = post.metaD || post.excerpt;
 
   return {
-    title: metaTitle,
+    title: `${metaTitle} | IMAC AT HOME`,
     description: metaDescription,
     alternates: {
       canonical: postUrl,
