@@ -30,7 +30,7 @@ export const metadata = {
   metadataBase: new URL('https://imacathome.co.in'),
   title: {
     default: 'IMAC AT HOME — Verified Nurses & Caretakers at Home in Mumbai',
-    template: '%s | IMAC AT HOME'
+    template: '%s'
   },
   description: 'Professional, compassionate home healthcare across Western Mumbai, Central Mumbai, and Navi Mumbai. Verified nurses, caretakers, medical equipments, physiotherapy and home ICU setup.',
   keywords: [
