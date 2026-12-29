@@ -175,6 +175,19 @@
   color: #444b47;
 }
 
+.single-blog-section p a,
+.blog-prose-list a {
+  color: var(--teal);
+  font-weight: 500;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.single-blog-section p a:hover,
+.blog-prose-list a:hover {
+  color: var(--forest);
+}
+
 .blog-prose-list {
   list-style: none;
   padding: 0;
