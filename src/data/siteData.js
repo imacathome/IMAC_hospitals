@@ -90,6 +90,62 @@ export function getImageUrl(key) {
   return IMAGE_MAP[key] || IMAGE_MAP.home_01;
 }
 
+// What each photo shows, matched on the words in its file name
+const IMAGE_ALTS = [
+  ['nurse-visit-injection-at-home', 'Nurse giving an injection to a patient at home'],
+  ['iv-drip-at-home', 'IV drip at home'],
+  ['wound-dressing', 'Nurse doing a wound dressing at home'],
+  ['sugar-check', 'Blood sugar check for a patient with diabetes'],
+  ['medicine-management', 'Medicine management at home'],
+  ['nurse-visit-arrival', 'Nurse arriving for a home visit'],
+  ['caregiver-welcomed', 'Caregiver welcomed at the door'],
+  ['help-with-walking', 'Attendant helping a patient walk at home'],
+  ['home-cooked-meal', 'Caregiver serving a home-cooked meal'],
+  ['morning-walk', 'Morning walk with a caregiver in the society garden'],
+  ['companionship', 'Caregiver reading the newspaper with an elderly person'],
+  ['newborn-care', 'Newborn care at home'],
+  ['baby-massage', 'Traditional baby massage'],
+  ['new-mother', 'Care for a new mother at home'],
+  ['first-steps', 'Patient taking first steps after coming home'],
+  ['dementia', 'Dementia and Alzheimer’s care at home'],
+  ['paralysis-care', 'Wheelchair outing for a patient with paralysis'],
+  ['palliative', 'Palliative comfort care at home'],
+  ['equipment-demonstration', 'Medical equipment demonstration at home'],
+  ['oxygen-concentrator', 'Oxygen concentrator delivery'],
+  ['hospital-bed', 'Hospital bed and wheelchair set up at home'],
+  ['bipap', 'BiPAP / CPAP machine'],
+  ['air-mattress', 'Air mattress set up on a bed'],
+  ['suction', 'Suction machine and nebuliser'],
+  ['vital-signs', 'Nurse monitoring vital signs'],
+  ['oxygen-therapy', 'Oxygen therapy at home'],
+  ['home-icu-room', 'Home ICU room'],
+  ['doctor-home-visit', 'Doctor visiting a patient at home'],
+  ['24-hour-care', 'Calm night with 24-hour care at home'],
+  ['team-round', 'Doctor and nurse team round at home'],
+  ['doctor-and-nurse-team', 'Doctor and nurse team at home'],
+  ['nurse-with-family', 'Nurse with a family at home'],
+  ['comfort-after-surgery', 'Comfort and care after surgery'],
+  ['stroke-rehabilitation', 'Hand exercises for stroke rehabilitation'],
+  ['back-and-neck', 'Back and neck physiotherapy at home'],
+  ['three-generations', 'Three generations of a family celebrating a recovery'],
+  ['video-call', 'Video call to family abroad'],
+  ['leg-strengthening', 'Leg strengthening exercise at home'],
+  ['happy-family', 'Happy family with their caregiver'],
+  ['evening-tea', 'Evening tea on the balcony with a caregiver'],
+  ['nurse-training', 'Nurse training session'],
+  ['join-our-nursing-team', 'Group of three nurses'],
+  ['caregiver-recognised', 'Caregiver being recognised for good work'],
+  ['our-team', 'Care team of a doctor and nurses'],
+  ['care-team-planning', 'Care team planning'],
+  ['care-assessment', 'Care assessment with the family'],
+];
+
+export function getImageAlt(key) {
+  const src = getImageUrl(key);
+  const match = IMAGE_ALTS.find(([words]) => src.includes(words));
+  return match ? match[1] : 'IMAC AT HOME home healthcare';
+}
+
 export const SERVICES = [
   'Nursing at home',
   'Caretaker at home',
@@ -352,6 +408,7 @@ export const FAQS = {
 
 export const CONTACT_INFO = {
   phone: '02249345444',
+  phoneIntl: '+91-22-4934-5444',
   phoneDisplay: '022-4934 5444',
   exotelRaw: '02249345444',
   exotelPhone: '022-4934 5444',

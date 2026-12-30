@@ -9,12 +9,19 @@ import CtaSection from '@/components/CtaSection';
 import JsonLd from '@/components/JsonLd';
 import { IconFile, IconTruck, IconShield } from '@/components/Icons';
 import { SERVICE_DETAILS, FAQS, getImageUrl } from '@/data/siteData';
+import { pageMeta } from '@/lib/seo';
 
 const data = SERVICE_DETAILS[2]; // Equipment
 
 export const metadata = {
-  title: 'Medical Equipment on Rent in Mumbai — Hospital Beds, Oxygen, BiPAP | IMAC',
-  description: 'Rent hospital beds (manual & electric), oxygen concentrators, BiPAP/CPAP, patient monitors and wheelchairs in Western Mumbai, Central Mumbai & Navi Mumbai. Rapid home delivery & setup.',
+  ...pageMeta({
+    path: '/equipment',
+    title: 'Hospital Bed, Oxygen & Wheelchair on Rent in Mumbai | IMAC',
+    description:
+      'Medical equipment on rent in Mumbai & Navi Mumbai: hospital beds, oxygen concentrators, BiPAP/CPAP, patient monitors & wheelchairs. Home delivery & setup.',
+    imageKey: 'equipment_10',
+    imageAlt: 'Medical equipment demonstration at home',
+  }),
   keywords: [
     'hospital bed on rent mumbai',
     'oxygen concentrator rental thane',
@@ -23,9 +30,6 @@ export const metadata = {
     'wheelchair rental mumbai',
     'air mattress on rent mumbai'
   ],
-  alternates: {
-    canonical: 'https://imacathome.co.in/equipment',
-  },
 };
 
 export default function EquipmentPage() {
@@ -35,6 +39,11 @@ export default function EquipmentPage() {
         type="Service"
         serviceName="Medical Equipment on Rent"
         serviceDescription="Prompt delivery, sanitised inspection, and professional installation of hospital beds, oxygen concentrators, BiPAP/CPAP, and patient monitors at home."
+        serviceUrl="https://imacathome.co.in/equipment"
+        breadcrumbs={[
+          { name: 'Home', url: 'https://imacathome.co.in' },
+          { name: 'Medical Equipment at Home', url: 'https://imacathome.co.in/equipment' }
+        ]}
       />
       <JsonLd
         type="FAQPage"

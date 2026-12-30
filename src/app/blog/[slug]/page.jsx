@@ -13,6 +13,14 @@ import { getBlogPostBySlug, getBlogPosts, getRelatedPosts } from '@/data/blogDat
 import { addServiceLinks } from './serviceLinks';
 import './singleBlog.css';
 
+// Dates from the CMS can be plain text ("November 20, 2026"); search engines need 2026-11-20
+function toIsoDay(value) {
+  if (!value) return undefined;
+  if (/^\d{4}-\d{2}-\d{2}/.test(value)) return value.slice(0, 10);
+  const d = new Date(`${value} UTC`);
+  return Number.isNaN(d.getTime()) ? undefined : d.toISOString().slice(0, 10);
+}
+
 function renderInlineMarkdown(text = '') {
   const str = String(text || '');
   const tokenRegex = /(\*\*[^*]+\*\*|\[[^\]]+\]\([^)]+\))/g;
@@ -68,8 +76,8 @@ export async function generateMetadata({ params }) {
       description: metaDescription,
       url: postUrl,
       type: 'article',
-      publishedTime: post.isoDate || post.publishDate,
-      modifiedTime: post.updatedDate,
+      publishedTime: toIsoDay(post.isoDate || post.publishDate),
+      modifiedTime: toIsoDay(post.updatedDate),
       authors: [post.author?.name],
       ...(post.coverImage
         ? {
@@ -112,8 +120,8 @@ export default async function SingleBlogPage({ params }) {
     headline: post.title,
     description: post.excerpt,
     ...(post.coverImage ? { image: post.coverImage } : {}),
-    datePublished: post.isoDate || post.publishDate,
-    dateModified: post.updatedDate || post.isoDate || post.publishDate,
+    datePublished: toIsoDay(post.isoDate || post.publishDate),
+    dateModified: toIsoDay(post.updatedDate || post.isoDate || post.publishDate),
     mainEntityOfPage: {
       '@type': 'WebPage',
       '@id': articleUrl,

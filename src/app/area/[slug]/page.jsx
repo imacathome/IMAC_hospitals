@@ -1,6 +1,7 @@
 import React from 'react';
 import Link from 'next/link';
 import '@/components/InnerHero/InnerHero.css';
+import '@/components/ServicesGrid/ServicesGrid.css';
 import { notFound } from 'next/navigation';
 import CallbackForm from '@/components/CallbackForm';
 import PhotoMosaic from '@/components/PhotoMosaic';
@@ -21,6 +22,7 @@ import {
   IconPulse
 } from '@/components/Icons';
 import { AREAS, AREA_DETAILS, CONTACT_INFO, FAQS, getImageUrl } from '@/data/siteData';
+import { pageMeta } from '@/lib/seo';
 
 export async function generateStaticParams() {
   return AREAS.map((area) => ({
@@ -41,8 +43,13 @@ export async function generateMetadata({ params }) {
   const area = AREA_DETAILS[areaKey];
 
   return {
-    title: `Nurse & Patient Attendant at Home in ${area.name} | IMAC AT HOME`,
-    description: area.metaDescription,
+    ...pageMeta({
+      path: `/area/${slug}`,
+      title: `Nurse & Patient Attendant at Home in ${area.name} | IMAC`,
+      description: area.metaDescription,
+      imageKey: area.imageKey,
+      imageAlt: 'Evening tea on the balcony with a caregiver',
+    }),
     keywords: [
       `home nursing ${area.name.toLowerCase()}`,
       `nurse at home in ${area.name.toLowerCase()}`,
@@ -51,9 +58,6 @@ export async function generateMetadata({ params }) {
       `hospital bed on rent ${area.name.toLowerCase()}`,
       `icu setup at home ${area.name.toLowerCase()}`
     ],
-    alternates: {
-      canonical: `https://imacathome.co.in/area/${slug}`,
-    },
   };
 }
 
@@ -72,9 +76,11 @@ export default async function AreaSlugPage({ params }) {
   return (
     <>
       <JsonLd
-        type="MedicalBusiness"
+        type="Service"
         serviceName={`Home Healthcare Services in ${area.name}`}
         serviceDescription={area.metaDescription}
+        serviceUrl={`https://imacathome.co.in/area/${slug}`}
+        areaServed={[area.name, ...area.localities]}
       />
       <JsonLd
         type="FAQPage"

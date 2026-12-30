@@ -1,13 +1,15 @@
 import React from 'react';
 import Link from 'next/link';
+import { pageMeta } from '@/lib/seo';
 
 export const metadata = {
-  title: 'Privacy Policy | IMAC AT HOME',
-  description:
-    'Privacy Policy for IMAC AT HOME explaining what personal data we collect, why we collect it, how we protect it, and your rights under Indian data protection law.',
-  alternates: {
-    canonical: 'https://imacathome.co.in/privacy-policy',
-  },
+  ...pageMeta({
+    path: '/privacy-policy',
+    title: 'Privacy Policy | IMAC AT HOME',
+    description:
+      'Privacy Policy for IMAC AT HOME explaining what personal data we collect, why we collect it, how we protect it, and your rights under Indian data protection law.',
+    imageKey: 'home_11',
+  }),
 };
 
 const DATA_COLLECTED_ROWS = [

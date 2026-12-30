@@ -1,6 +1,8 @@
 import React from 'react';
 import { Poppins, Inter } from 'next/font/google';
 import './globals.css';
+import '@/components/ServicesGrid/ServicesGrid.css';
+import '@/components/WhyChooseUs/WhyChooseUs.css';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import MobileActionBar from '@/components/MobileActionBar';

@@ -1,6 +1,6 @@
 import React from 'react';
 import './PhotoMosaic.css';
-import { getImageUrl } from '@/data/siteData';
+import { getImageAlt, getImageUrl } from '@/data/siteData';
 
 export default function PhotoMosaic({
   imageKeys = [],
@@ -26,7 +26,7 @@ export default function PhotoMosaic({
               <div key={`${key}-${i}`} className={`ph ${spanClass}`}>
                 <img
                   src={getImageUrl(key, 800)}
-                  alt={`IMAC Home healthcare moment ${i + 1}`}
+                  alt={getImageAlt(key)}
                   loading="lazy"
                 />
               </div>
@@ -40,7 +40,7 @@ export default function PhotoMosaic({
               <div key={`${key}-extra-${i}`} className="ph r169">
                 <img
                   src={getImageUrl(key, 800)}
-                  alt={`IMAC Home healthcare moment ${primary.length + i + 1}`}
+                  alt={getImageAlt(key)}
                   loading="lazy"
                 />
               </div>

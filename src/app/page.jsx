@@ -14,15 +14,18 @@ import CtaSection from '@/components/CtaSection';
 import JsonLd from '@/components/JsonLd';
 import { FAQS, GUIDED_PROCESS_STEPS, getImageUrl } from '@/data/siteData';
 import { fetchPublicSiteData, fetchPublicTestimonials } from '@/lib/api';
+import { pageMeta } from '@/lib/seo';
 
 export const revalidate = 60;
 
 export const metadata = {
-  title: 'IMAC AT HOME — Nurses & Caretakers at Home in Western Mumbai, Central Mumbai & Navi Mumbai',
-  description: 'Book qualified nurses, caretakers, medical equipments, physiotherapy & home ICU setup across Western Mumbai, Central Mumbai & Navi Mumbai. 24×7 care coordination.',
-  alternates: {
-    canonical: 'https://imacathome.co.in',
-  },
+  ...pageMeta({
+    path: '/',
+    title: 'IMAC AT HOME — Nurses & Caretakers at Home in Mumbai',
+    description:
+      'Book qualified nurses, caretakers, medical equipment, physiotherapy & home ICU setup across Western Mumbai, Central Mumbai & Navi Mumbai. 24×7 care.',
+    imageKey: 'home_11',
+  }),
 };
 
 export default async function HomePage() {

@@ -3,17 +3,25 @@ import InnerHero from '@/components/InnerHero';
 import CallbackForm from '@/components/CallbackForm';
 import PhotoMosaic from '@/components/PhotoMosaic';
 import StepsSection from '@/components/StepsSection';
+import AreaLinksSection from '@/components/AreaLinksSection';
 import FaqSection from '@/components/FaqSection';
 import CtaSection from '@/components/CtaSection';
 import JsonLd from '@/components/JsonLd';
 import { IconCheck, IconX } from '@/components/Icons';
 import { SERVICE_DETAILS, FAQS, getImageUrl } from '@/data/siteData';
+import { pageMeta } from '@/lib/seo';
 
 const data = SERVICE_DETAILS[3]; // ICU
 
 export const metadata = {
-  title: 'ICU Setup at Home in Mumbai — Doctor-Led Critical Care | IMAC',
-  description: 'Complete ICU setup at home in Western Mumbai, Central Mumbai & Navi Mumbai. Multi-para monitors, ventilators, BiPAP, hospital beds, and ICU-trained nurses for stable patients.',
+  ...pageMeta({
+    path: '/icu',
+    title: 'ICU Setup at Home in Mumbai — Doctor-Led Critical Care | IMAC',
+    description:
+      'ICU setup at home in Mumbai & Navi Mumbai: monitors, ventilators, BiPAP, hospital beds and ICU-trained nurses for medically stable patients.',
+    imageKey: 'icu_03',
+    imageAlt: 'Home ICU room',
+  }),
   keywords: [
     'home icu setup mumbai',
     'icu setup at home thane',
@@ -21,9 +29,6 @@ export const metadata = {
     'ventilator at home mumbai',
     'icu nurse at home mumbai'
   ],
-  alternates: {
-    canonical: 'https://imacathome.co.in/icu',
-  },
 };
 
 export default function IcuPage() {
@@ -54,6 +59,11 @@ export default function IcuPage() {
         type="Service"
         serviceName="ICU Setup at Home"
         serviceDescription="Doctor-led intensive care setup at home with multi-parameter monitoring, ventilatory support, ICU-trained nurses, and emergency escalation."
+        serviceUrl="https://imacathome.co.in/icu"
+        breadcrumbs={[
+          { name: 'Home', url: 'https://imacathome.co.in' },
+          { name: 'ICU Setup at Home', url: 'https://imacathome.co.in/icu' }
+        ]}
       />
       <JsonLd
         type="FAQPage"
@@ -218,6 +228,8 @@ export default function IcuPage() {
           </div>
         </div>
       </section>
+
+      <AreaLinksSection bgClass="white" />
 
       {/* FAQ */}
       <FaqSection

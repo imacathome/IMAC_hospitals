@@ -1,138 +1,89 @@
-'use client';
-
-import React, { useState } from 'react';
+import React from 'react';
 import Link from 'next/link';
 import '@/components/InnerHero/InnerHero.css';
-import './area.css';
+import '@/components/ServicesGrid/ServicesGrid.css';
+import InnerHero from '@/components/InnerHero';
 import CallbackForm from '@/components/CallbackForm';
 import PhotoMosaic from '@/components/PhotoMosaic';
 import FaqSection from '@/components/FaqSection';
 import CtaSection from '@/components/CtaSection';
-import { IconPin, IconClock, IconHeart, IconCheck, IconPhone, IconChat, IconArrowRight, IconStethoscope, IconUsers, IconBed, IconPulse } from '@/components/Icons';
-import { AREAS, AREA_DETAILS, CONTACT_INFO, FAQS, getImageUrl } from '@/data/siteData';
+import JsonLd from '@/components/JsonLd';
+import { IconPin, IconArrowRight, IconStethoscope, IconUsers, IconBed, IconPulse } from '@/components/Icons';
+import { AREAS, AREA_DETAILS, FAQS, SERVICE_DETAILS } from '@/data/siteData';
+import { pageMeta } from '@/lib/seo';
+
+export const metadata = pageMeta({
+  path: '/area',
+  title: 'Areas We Serve in Mumbai & Navi Mumbai | IMAC AT HOME',
+  description:
+    'Home healthcare across Western Mumbai, Central Mumbai and Navi Mumbai. Verified nurses, caretakers, medical equipment, physiotherapy and home ICU setup.',
+  imageKey: 'areas_01',
+  imageAlt: 'Evening tea on the balcony with a caregiver',
+});
 
 export default function AreaHubPage() {
-  const [selectedArea, setSelectedArea] = useState(AREAS[0]);
-  const areaData = AREA_DETAILS[selectedArea] || AREA_DETAILS[AREAS[0]];
-
   return (
     <>
-      <section className="ph-hero">
-        <div className="w">
-          <div>
-            <div className="crumb">
-              <Link href="/">Home</Link> &nbsp;/&nbsp; <Link href="/area">Areas</Link> &nbsp;/&nbsp; <b>{selectedArea}</b>
-            </div>
+      <JsonLd
+        breadcrumbs={[
+          { name: 'Home', url: 'https://imacathome.co.in' },
+          { name: 'Areas', url: 'https://imacathome.co.in/area' }
+        ]}
+      />
 
-            <div className="areasel">
-              {AREAS.map((a) => (
-                <button
-                  key={a}
-                  type="button"
-                  onClick={() => setSelectedArea(a)}
-                  className={selectedArea === a ? 'on' : ''}
-                >
-                  {a}
-                </button>
-              ))}
-            </div>
+      <InnerHero
+        breadcrumbs={[
+          { label: 'Home', href: '/' },
+          { label: 'Areas' }
+        ]}
+        eyebrow="Where we serve"
+        title="Home healthcare across Mumbai Metropolitan Region"
+        lead="Verified nurses, caretakers, medical equipment, physiotherapy and home ICU setup across Western Mumbai, Central Mumbai and Navi Mumbai."
+        customRight={
+          <CallbackForm
+            title="Request a callback"
+            defaultService="Nursing at home"
+          />
+        }
+      />
 
-            <span className="eyebrow">{selectedArea} · Home healthcare</span>
-            <h1>Nurse at home in {selectedArea} — verified, trained &amp; nearby</h1>
-            <p className="lead">{areaData.lead}</p>
-
-            <div style={{ display: 'flex', gap: 14, flexWrap: 'wrap' }}>
-              <a href={`tel:${CONTACT_INFO.phone}`} className="btn p">
-                <IconPhone />
-                Call now
-              </a>
-              <a
-                href={`https://wa.me/${CONTACT_INFO.whatsapp}`}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="btn o"
-              >
-                <IconChat />
-                WhatsApp
-              </a>
-            </div>
-
-            <div className="chips">
-              <span className="chip">
-                <IconPin />
-                Serving {selectedArea}
-              </span>
-              <span className="chip">
-                <IconClock />
-                Quick response
-              </span>
-              <span className="chip">
-                <IconHeart />
-                Free replacement
-              </span>
-            </div>
-          </div>
-
-          <div>
-            <CallbackForm
-              title={`Book care in ${selectedArea}`}
-              defaultArea={selectedArea}
-              defaultService="Nursing at home"
-            />
-          </div>
-        </div>
-      </section>
-
-      {/* Localities & Hospitals Split */}
+      {/* One card per area, linking to its own page */}
       <section className="sec white">
         <div className="w">
-          <div className="banner ph">
-            <img
-              src={getImageUrl(areaData.imageKey, 1200)}
-              alt={`${selectedArea} cityscape and coverage`}
-              loading="lazy"
-            />
-          </div>
-
-          <div className="two">
-            <div>
-              <span className="eyebrow">Localities</span>
-              <h2>Where we serve in {selectedArea}</h2>
-              <div className="chips" style={{ marginTop: 20 }}>
-                {areaData.localities.map((loc) => (
-                  <span key={loc} className="chip">
+          <div className="grid g3">
+            {AREAS.map((name) => {
+              const area = AREA_DETAILS[name];
+              return (
+                <div key={name} className="card f">
+                  <div className="ib">
                     <IconPin />
-                    {loc}
-                  </span>
-                ))}
-              </div>
-              <p style={{ marginTop: 18, color: '#6b736e', fontSize: 14.5 }}>
-                Not listed? Call us — coverage expands regularly.
-              </p>
-            </div>
-
-            <div>
-              <span className="eyebrow">Nearby hospitals</span>
-              <h2>Support close to you</h2>
-              <ul className="list" style={{ marginTop: 20 }}>
-                {areaData.hospitals.map((hosp) => (
-                  <li key={hosp}>
-                    <IconCheck />
-                    <span>{hosp}</span>
-                  </li>
-                ))}
-              </ul>
-            </div>
+                  </div>
+                  <h2 style={{ fontSize: 22 }}>{name}</h2>
+                  <p>{area.lead}</p>
+                  <div className="chips" style={{ marginTop: 16 }}>
+                    {area.localities.map((loc) => (
+                      <span key={loc} className="chip">{loc}</span>
+                    ))}
+                  </div>
+                  <Link href={`/area/${area.slug}`} className="link" style={{ marginTop: 16 }}>
+                    Nurse at home in {name} <IconArrowRight />
+                  </Link>
+                </div>
+              );
+            })}
           </div>
+          <p style={{ marginTop: 18, color: '#6b736e', fontSize: 14.5 }}>
+            Not listed? Call us — coverage expands regularly.
+          </p>
         </div>
       </section>
 
-      {/* Services in this area */}
+      {/* Services */}
       <section className="sec mist">
         <div className="w">
           <div className="head c">
             <span className="eyebrow">Services</span>
-            <h2>Our services in {selectedArea}</h2>
+            <h2>Four ways we care for your family at home</h2>
           </div>
 
           <div className="grid g4">
@@ -141,7 +92,7 @@ export default function AreaHubPage() {
                 <IconStethoscope />
               </div>
               <h3>Nursing</h3>
-              <p>Available in {selectedArea}</p>
+              <p>{SERVICE_DETAILS[0].description}</p>
               <span className="link" style={{ marginTop: 12 }}>
                 Explore <IconArrowRight />
               </span>
@@ -152,7 +103,7 @@ export default function AreaHubPage() {
                 <IconUsers />
               </div>
               <h3>Attendant</h3>
-              <p>Available in {selectedArea}</p>
+              <p>{SERVICE_DETAILS[1].description}</p>
               <span className="link" style={{ marginTop: 12 }}>
                 Explore <IconArrowRight />
               </span>
@@ -163,7 +114,7 @@ export default function AreaHubPage() {
                 <IconBed />
               </div>
               <h3>Medical Equipment</h3>
-              <p>Available in {selectedArea}</p>
+              <p>{SERVICE_DETAILS[2].description}</p>
               <span className="link" style={{ marginTop: 12 }}>
                 Explore <IconArrowRight />
               </span>
@@ -174,7 +125,7 @@ export default function AreaHubPage() {
                 <IconPulse />
               </div>
               <h3>ICU setup</h3>
-              <p>Available in {selectedArea}</p>
+              <p>{SERVICE_DETAILS[3].description}</p>
               <span className="link" style={{ marginTop: 12 }}>
                 Explore <IconArrowRight />
               </span>
@@ -183,7 +134,6 @@ export default function AreaHubPage() {
         </div>
       </section>
 
-      {/* Local Teams Mosaic */}
       <PhotoMosaic
         imageKeys={['areas_02', 'areas_03', 'areas_04', 'areas_05', 'areas_06', 'areas_07']}
         eyebrow="Local care teams"
@@ -193,13 +143,10 @@ export default function AreaHubPage() {
 
       <FaqSection
         items={FAQS.area}
-        title={`${selectedArea} — questions answered`}
+        title="Frequently asked questions"
       />
 
-      <CtaSection
-        title={`Care in ${selectedArea}, starting today`}
-        paragraph={`Our care coordinators are on call daily to arrange nurses, attendants, or medical equipment in ${selectedArea}.`}
-      />
+      <CtaSection />
     </>
   );
 }

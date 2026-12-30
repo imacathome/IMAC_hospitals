@@ -1,58 +1,46 @@
 import React from 'react';
-import { CONTACT_INFO } from '@/data/siteData';
+import { AREAS, CONTACT_INFO } from '@/data/siteData';
+
+const BUSINESS_ID = `${CONTACT_INFO.websiteUrl}/#business`;
 
 export default function JsonLd({
-  type = 'MedicalBusiness',
+  type,
   serviceName,
   serviceDescription,
+  serviceUrl,
+  areaServed,
   faqItems,
   breadcrumbs
 }) {
   const schemas = [];
 
-  // Organization & Local Medical Business Schema
+  // The business (added once per page, by the root layout)
   if (type === 'MedicalBusiness') {
     schemas.push({
       '@context': 'https://schema.org',
-      '@type': ['MedicalBusiness', 'HomeHealthService'],
+      '@type': 'MedicalBusiness',
+      '@id': BUSINESS_ID,
       name: 'IMAC AT HOME',
+      logo: `${CONTACT_INFO.websiteUrl}/images/logo.png`,
       image: `${CONTACT_INFO.websiteUrl}/images/logo.png`,
       url: CONTACT_INFO.websiteUrl,
-      telephone: CONTACT_INFO.phone,
+      telephone: CONTACT_INFO.phoneIntl,
+      email: CONTACT_INFO.email,
       priceRange: '₹₹',
       description: 'Professional, compassionate nurses and caretakers at home across Western Mumbai, Central Mumbai, and Navi Mumbai.',
       address: {
         '@type': 'PostalAddress',
-        addressLocality: 'Mumbai',
+        streetAddress: 'The Corporate Park, Sector 18, Sanpada, Vashi',
+        addressLocality: 'Navi Mumbai',
         addressRegion: 'Maharashtra',
         addressCountry: 'IN'
       },
-      areaServed: [
-        { '@type': 'City', name: 'Western Mumbai' },
-        { '@type': 'City', name: 'Central Mumbai' },
-        { '@type': 'City', name: 'Navi Mumbai' }
-      ],
+      areaServed: AREAS.map((name) => ({ '@type': 'Place', name })),
       medicalSpecialty: [
-        'Nursing',
-        'ElderlyCare',
-        'CriticalCare',
-        'PostOperativeCare',
-        'PalliativeCare'
-      ],
-      openingHoursSpecification: {
-        '@type': 'OpeningHoursSpecification',
-        dayOfWeek: [
-          'Monday',
-          'Tuesday',
-          'Wednesday',
-          'Thursday',
-          'Friday',
-          'Saturday',
-          'Sunday'
-        ],
-        opens: '00:00',
-        closes: '23:59'
-      }
+        'https://schema.org/Nursing',
+        'https://schema.org/Geriatric',
+        'https://schema.org/Physiotherapy'
+      ]
     });
   }
 
@@ -60,15 +48,13 @@ export default function JsonLd({
   if (type === 'Service' && serviceName) {
     schemas.push({
       '@context': 'https://schema.org',
-      '@type': 'MedicalProcedure',
+      '@type': 'Service',
       name: serviceName,
+      serviceType: serviceName,
       description: serviceDescription,
-      provider: {
-        '@type': 'MedicalBusiness',
-        name: 'IMAC AT HOME',
-        telephone: CONTACT_INFO.phone
-      },
-      areaServed: 'Mumbai Metropolitan Region'
+      ...(serviceUrl ? { url: serviceUrl } : {}),
+      provider: { '@id': BUSINESS_ID },
+      areaServed: (areaServed || AREAS).map((name) => ({ '@type': 'Place', name }))
     });
   }
 

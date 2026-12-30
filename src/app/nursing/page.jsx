@@ -10,12 +10,19 @@ import CtaSection from '@/components/CtaSection';
 import JsonLd from '@/components/JsonLd';
 import { getIcon } from '@/components/Icons';
 import { SERVICE_DETAILS, FAQS } from '@/data/siteData';
+import { pageMeta } from '@/lib/seo';
 
 const data = SERVICE_DETAILS[0]; // Nursing
 
 export const metadata = {
-  title: 'Nursing at Home in Mumbai — Verified Nurses 24×7 | IMAC',
-  description: 'Book qualified, trained nurses at home for injections, IV drip, wound dressing, catheter care, and post-surgery recovery in Western Mumbai, Central Mumbai & Navi Mumbai.',
+  ...pageMeta({
+    path: '/nursing',
+    title: 'Nursing at Home in Mumbai — Verified Nurses 24×7 | IMAC',
+    description:
+      'Qualified, trained nurses at home for injections, IV drip, wound dressing, catheter care & post-surgery recovery in Mumbai & Navi Mumbai.',
+    imageKey: 'nursing_02',
+    imageAlt: 'IV drip at home',
+  }),
   keywords: [
     'nurse at home mumbai',
     'home nursing services thane',
@@ -24,9 +31,6 @@ export const metadata = {
     'wound care nurse at home',
     '24 hours nursing at home mumbai'
   ],
-  alternates: {
-    canonical: 'https://imacathome.co.in/nursing',
-  },
 };
 
 export default function NursingPage() {
@@ -36,6 +40,11 @@ export default function NursingPage() {
         type="Service"
         serviceName="Nursing at Home"
         serviceDescription="Professional clinical nursing at home including IV administration, wound dressing, vitals monitoring, catheter care, and post-operative recovery."
+        serviceUrl="https://imacathome.co.in/nursing"
+        breadcrumbs={[
+          { name: 'Home', url: 'https://imacathome.co.in' },
+          { name: 'Nursing at Home', url: 'https://imacathome.co.in/nursing' }
+        ]}
       />
       <JsonLd
         type="FAQPage"

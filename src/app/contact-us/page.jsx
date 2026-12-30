@@ -1,16 +1,21 @@
 import React from 'react';
 import Link from 'next/link';
 import InnerHero from '@/components/InnerHero';
+import JsonLd from '@/components/JsonLd';
 import CallbackForm from '@/components/CallbackForm';
 import { IconPhone, IconChat, IconMail, IconClock, IconPin } from '@/components/Icons';
 import { CONTACT_INFO, getImageUrl } from '@/data/siteData';
+import { pageMeta } from '@/lib/seo';
 
 export const metadata = {
-  title: 'Contact Us — 24×7 Care Coordination | IMAC AT HOME',
-  description: 'Contact IMAC AT HOME for patient care assessments in Western Mumbai, Central Mumbai & Navi Mumbai. Call, WhatsApp, or request an instant callback.',
-  alternates: {
-    canonical: 'https://imacathome.co.in/contact-us',
-  },
+  ...pageMeta({
+    path: '/contact-us',
+    title: 'Contact Us — 24×7 Care Coordination | IMAC AT HOME',
+    description:
+      'Contact IMAC AT HOME for patient care assessments in Western Mumbai, Central Mumbai & Navi Mumbai. Call, WhatsApp, or request an instant callback.',
+    imageKey: 'contact_01',
+    imageAlt: 'Booking home care on WhatsApp with IMAC AT HOME',
+  }),
 };
 
 export default function ContactPage() {
@@ -43,6 +48,12 @@ export default function ContactPage() {
 
   return (
     <>
+      <JsonLd
+        breadcrumbs={[
+          { name: 'Home', url: 'https://imacathome.co.in' },
+          { name: 'Contact us', url: 'https://imacathome.co.in/contact-us' }
+        ]}
+      />
       <InnerHero
         breadcrumbs={[
           { label: 'Home', href: '/' },
