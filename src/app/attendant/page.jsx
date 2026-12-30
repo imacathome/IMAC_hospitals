@@ -10,12 +10,19 @@ import CtaSection from '@/components/CtaSection';
 import JsonLd from '@/components/JsonLd';
 import { getIcon } from '@/components/Icons';
 import { SERVICE_DETAILS, FAQS } from '@/data/siteData';
+import { pageMeta } from '@/lib/seo';
 
 const data = SERVICE_DETAILS[1]; // Attendant
 
 export const metadata = {
-  title: 'Patient Attendant at Home in Mumbai — Caretakers for Elderly & Bedridden | IMAC',
-  description: 'Verified male and female caretakers at home in Western Mumbai, Central Mumbai & Navi Mumbai. 12-hour shifts & 24-hour live-in caretakers with free replacement.',
+  ...pageMeta({
+    path: '/attendant',
+    title: 'Caretaker & Patient Attendant at Home in Mumbai | IMAC',
+    description:
+      'Verified male and female caretakers at home in Western Mumbai, Central Mumbai & Navi Mumbai. 12-hour shifts & 24-hour live-in caretakers with free replacement.',
+    imageKey: 'attendant_02',
+    imageAlt: 'Attendant helping a patient walk at home',
+  }),
   keywords: [
     'patient attendant at home mumbai',
     'elderly caretaker thane',
@@ -23,9 +30,6 @@ export const metadata = {
     '24 hours caretaker at home mumbai',
     'home attendant for senior citizens'
   ],
-  alternates: {
-    canonical: 'https://imacathome.co.in/attendant',
-  },
 };
 
 export default function AttendantPage() {
@@ -35,6 +39,11 @@ export default function AttendantPage() {
         type="Service"
         serviceName="Patient Attendant at Home"
         serviceDescription="Compassionate bedside care assistance for elderly, recovering, and bedridden patients including bathing, feeding, transfers, and companionship."
+        serviceUrl="https://imacathome.co.in/attendant"
+        breadcrumbs={[
+          { name: 'Home', url: 'https://imacathome.co.in' },
+          { name: 'Attendant at Home', url: 'https://imacathome.co.in/attendant' }
+        ]}
       />
       <JsonLd
         type="FAQPage"

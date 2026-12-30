@@ -3,16 +3,18 @@ import Link from 'next/link';
 import { AREAS, SERVICE_DETAILS } from '@/data/siteData';
 import { getBlogPosts } from '@/data/blogData';
 import { IconArrowRight } from '@/components/Icons';
+import { pageMeta } from '@/lib/seo';
 
 export const revalidate = 60;
 
 export const metadata = {
-  title: 'Sitemap | IMAC AT HOME',
-  description:
-    'Complete directory of IMAC AT HOME pages including home healthcare services, coverage areas, policies, and blog articles.',
-  alternates: {
-    canonical: 'https://imacathome.co.in/sitemap',
-  },
+  ...pageMeta({
+    path: '/sitemap',
+    title: 'Sitemap | IMAC AT HOME',
+    description:
+      'Complete directory of IMAC AT HOME pages including home healthcare services, coverage areas, policies, and blog articles.',
+    imageKey: 'home_11',
+  }),
 };
 
 export default async function SitemapPage() {

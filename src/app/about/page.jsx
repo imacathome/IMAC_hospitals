@@ -7,13 +7,17 @@ import CtaSection from '@/components/CtaSection';
 import JsonLd from '@/components/JsonLd';
 import { IconHeart, IconStar, IconShield, IconStethoscope, IconUsers } from '@/components/Icons';
 import { getImageUrl } from '@/data/siteData';
+import { pageMeta } from '@/lib/seo';
 
 export const metadata = {
-  title: 'About Us — Compassionate Home Healthcare | IMAC AT HOME',
-  description: 'Learn about IMAC AT HOME. Our mission is to make quality, dignified home healthcare accessible across Western Mumbai, Central Mumbai and Navi Mumbai.',
-  alternates: {
-    canonical: 'https://imacathome.co.in/about',
-  },
+  ...pageMeta({
+    path: '/about',
+    title: 'About Us — Compassionate Home Healthcare | IMAC AT HOME',
+    description:
+      'Learn about IMAC AT HOME. Our mission is to make quality, dignified home healthcare accessible across Western Mumbai, Central Mumbai and Navi Mumbai.',
+    imageKey: 'about_04',
+    imageAlt: 'Care assessment with the family',
+  }),
 };
 
 export default function AboutPage() {
@@ -61,9 +65,10 @@ export default function AboutPage() {
   return (
     <>
       <JsonLd
-        type="MedicalBusiness"
-        serviceName="About IMAC AT HOME"
-        serviceDescription="Professional home healthcare provider in Mumbai Metropolitan Region providing verified nurses, attendants, ICU setup and medical equipment."
+        breadcrumbs={[
+          { name: 'Home', url: 'https://imacathome.co.in' },
+          { name: 'About us', url: 'https://imacathome.co.in/about' }
+        ]}
       />
 
       <InnerHero

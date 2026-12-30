@@ -1,13 +1,15 @@
 import React from 'react';
 import Link from 'next/link';
+import { pageMeta } from '@/lib/seo';
 
 export const metadata = {
-  title: 'Terms & Conditions | IMAC AT HOME',
-  description:
-    'Terms of Use and conditions governing home healthcare, nursing, caregiver, physiotherapy, and medical equipment rental services provided by IMAC AT HOME.',
-  alternates: {
-    canonical: 'https://imacathome.co.in/terms-conditions',
-  },
+  ...pageMeta({
+    path: '/terms-conditions',
+    title: 'Terms & Conditions | IMAC AT HOME',
+    description:
+      'Terms of Use and conditions governing home healthcare, nursing, caregiver, physiotherapy, and medical equipment rental services provided by IMAC AT HOME.',
+    imageKey: 'home_11',
+  }),
 };
 
 export default function TermsConditionsPage() {

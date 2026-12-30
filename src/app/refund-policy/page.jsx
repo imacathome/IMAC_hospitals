@@ -1,13 +1,15 @@
 import React from 'react';
 import Link from 'next/link';
+import { pageMeta } from '@/lib/seo';
 
 export const metadata = {
-  title: 'Cancellation, Refund and Payment Policy | IMAC AT HOME',
-  description:
-    'Cancellation, refund, installment, and medical equipment deposit terms for IMAC AT HOME services.',
-  alternates: {
-    canonical: 'https://imacathome.co.in/refund-policy',
-  },
+  ...pageMeta({
+    path: '/refund-policy',
+    title: 'Cancellation, Refund and Payment Policy | IMAC AT HOME',
+    description:
+      'Cancellation, refund, installment, and medical equipment deposit terms for IMAC AT HOME services.',
+    imageKey: 'home_11',
+  }),
 };
 
 const LIST_STYLE = {

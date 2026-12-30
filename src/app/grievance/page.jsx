@@ -1,13 +1,15 @@
 import React from 'react';
 import Link from 'next/link';
+import { pageMeta } from '@/lib/seo';
 
 export const metadata = {
-  title: 'Grievance Officer and Data Protection Contact | IMAC AT HOME',
-  description:
-    'Contact details for the IMAC AT HOME Grievance Officer and Data Protection Contact, and how we acknowledge and resolve complaints.',
-  alternates: {
-    canonical: 'https://imacathome.co.in/grievance',
-  },
+  ...pageMeta({
+    path: '/grievance',
+    title: 'Grievance Officer and Data Protection Contact | IMAC AT HOME',
+    description:
+      'Contact details for the IMAC AT HOME Grievance Officer and Data Protection Contact, and how we acknowledge and resolve complaints.',
+    imageKey: 'home_11',
+  }),
 };
 
 const GRIEVANCE_DETAILS = [
